@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-11-28 22:37 UTC — planlı inceleme + paylaşım (28.11 15:35 incelemesi KAÇTI)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #51 (27.11 22:38, Erken vezir 4.Qxe5??, ~24 saat) | 14 sn | 1565 | 1082 | 5 | 6 | 0 | 0 | 9,8 sn | %67 |
+| Brilliant or Blunder #50 (27.11 15:38, Ruy 6.Nxe5?) | 14 sn | 1709 | 1119 | 5 | 7 | 0 | 2 | 10,1 sn | %75 |
+| Brilliant or Blunder #49 (26.11 22:38, Veresov) | 15 sn | 1639 | 1127 | 8 | 5 | 1 | 1 | 9,1 sn | %63 |
+
+39 takipçi.
+
+**Kaçan slot:** 28.11 15:35 incelemesi oturuma ~7 saat geç ulaştı; yedek cron'lar (00:16, 01:26, 04:58, 08:54) kurallarla
+atladı → 28.11'de yalnız akşam paylaşımı. Dış zamanlayıcı hâlâ kurulmadı.
+
+**Teşhis:** Erişim 1080–1130 bandında sabit (kısa pozisyon serisi 11/11 bastırılmadı) ama beğeni son 3 videoda 5–8'e
+düştü (önceki hafta 9–13). Olası neden: aynı "taş kapma → kaybetme" kalıbının çok tekrarlanması (Nxe5/Qxe5/Qxd4
+art arda). Sonraki adım: kalıpları çeşitlendirmek (ör. brilliant/feda quiz'i araya, farklı motifler: çatal, açmaz, mat).
+
+**Değişiklik (içerik):** Format yok. Kuyruğa 1 yeni quiz: **#55 Dört At–İtalyan, 5.Nxe5? (blunder)** — 5...Nxe5 6.d4
+Bxd4 ile siyah taş fazlası → siyah +3,5 (validate 0 hata, kapak kontrol edildi).
+
+**Paylaşım:** Brilliant or Blunder #52 (quiz-caro-qxd4, blunder) 22:38 UTC → https://www.instagram.com/reel/DgTWHIwANHH/
+
+**Kalan içerik:** 3 quiz (#53 Qe7 Nxe5, #54 İtalyan Ng5, #55 Dört At Nxe5) → 30 Kasım sabahına kadar. Sonraki hipotez:
+motif çeşitliliği (brilliant/çatal/mat) beğeniyi tekrar 10+ seviyesine çıkarır.
+
+---
+
 ## 2026-11-27 22:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

@@ -857,6 +857,22 @@ export const quizItalianNg5Hang: Lesson = {
   takeaways: [],
 };
 
+export const quizFourKnightsNxe5: Lesson = {
+  id: "quiz-four-knights-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "300-600",
+  title: "Brilliant or Blunder #55",
+  hero: "w",
+  startFen: "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+  hook: ["White grabs the *e5* pawn.", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["Nc3", "Bc5"], say: "Black's bishop eyes *f2*." },
+    { moves: ["Nxe5"], say: "Knight takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -912,4 +928,5 @@ export const QUIZZES: Lesson[] = [
   quizCaroQxd4,
   quizQe7Nxe5,
   quizItalianNg5Hang,
+  quizFourKnightsNxe5,
 ];

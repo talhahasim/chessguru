@@ -2211,6 +2211,28 @@
     "file": "voice/quiz-italian-ng5-hang/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-four-knights-nxe5": {
+   "hook": {
+    "text": "White grabs the e5 pawn. Brilliant or blunder?",
+    "file": "voice/quiz-four-knights-nxe5/hook-3221bea5.mp3",
+    "seconds": 2.978
+   },
+   "step-0": {
+    "text": "Black's bishop eyes f2.",
+    "file": "voice/quiz-four-knights-nxe5/step-0-9e6e51c0.mp3",
+    "seconds": 1.496
+   },
+   "step-1": {
+    "text": "Knight takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-four-knights-nxe5/step-1-a2b021c4.mp3",
+    "seconds": 2.625
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-four-knights-nxe5/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }
