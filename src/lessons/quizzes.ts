@@ -873,6 +873,22 @@ export const quizFourKnightsNxe5: Lesson = {
   takeaways: [],
 };
 
+export const quizFredG5: Lesson = {
+  id: "quiz-fred-g5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #56",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Black defends the *f5* pawn.", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "f5", "exf5"], say: "White takes on *f5*." },
+    { moves: ["g5"], say: "Pawn to g5 protects it. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -929,4 +945,5 @@ export const QUIZZES: Lesson[] = [
   quizQe7Nxe5,
   quizItalianNg5Hang,
   quizFourKnightsNxe5,
+  quizFredG5,
 ];

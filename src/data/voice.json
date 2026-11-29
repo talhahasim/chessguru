@@ -2233,6 +2233,28 @@
     "file": "voice/quiz-four-knights-nxe5/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-fred-g5": {
+   "hook": {
+    "text": "Black defends the f5 pawn. Brilliant or blunder?",
+    "file": "voice/quiz-fred-g5/hook-9376bf9b.mp3",
+    "seconds": 3.169
+   },
+   "step-0": {
+    "text": "White takes on f5.",
+    "file": "voice/quiz-fred-g5/step-0-6a12e8b7.mp3",
+    "seconds": 1.303
+   },
+   "step-1": {
+    "text": "Pawn to g5 protects it. Brilliant... Or blunder?",
+    "file": "voice/quiz-fred-g5/step-1-3cc445ce.mp3",
+    "seconds": 3.241
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-fred-g5/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }

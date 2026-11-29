@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-11-29 15:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #52 (28.11 22:38, Caro 5...Qxd4??, ~17 saat) | 14 sn | 1739 | **1191** | **10** | 4 | 0 | 1 | 9,6 sn | %68 |
+| Brilliant or Blunder #51 (27.11 22:38, Erken vezir 4.Qxe5??) | 14 sn | 1586 | 1092 | 5 | 7 | 0 | 0 | 9,8 sn | %68 |
+| Brilliant or Blunder #50 (27.11 15:38, Ruy 6.Nxe5?) | 14 sn | 1717 | 1121 | 5 | 7 | 0 | 2 | 10,1 sn | %75 |
+
+38 takipçi (−1).
+
+**Teşhis:** Erişim istikrarlı (1090–1190), seri 12/12 bastırılmadı. #52 beğenide toparlandı (10). İzlenme son 4 videoda
+%63–75 bandına indi (önceki hafta %72–88). Aynı motif tekrarı + takip durgunluğu → motif çeşitliliği gerekli.
+
+**Değişiklik (içerik):** Format yok. Motif çeşitliliği için ilk adım: kuyruğa **mat motifli** 1 quiz eklendi —
+**#56 1.e4 f5 2.exf5 g5?? (blunder)** — 3.Qh5# tek hamlede mat (validate 0 hata, kapak kontrol edildi). "Taş kapma"
+değil "mat ihmal" motifi; 2 hamlelik, en kısa pozisyon.
+
+**Paylaşım:** Brilliant or Blunder #53 (quiz-qe7-nxe5, blunder) 15:38 UTC → https://www.instagram.com/reel/DgVKzlZTjWO/
+
+**Kalan içerik:** 3 quiz (#54 İtalyan Ng5, #55 Dört At Nxe5, #56 Mat g5) → 30 Kasım akşamına kadar. Sonraki hipotez:
+mat motifli #56, taş kapma serisinden daha yüksek izlenme/beğeni alır.
+
+---
+
 ## 2026-11-28 22:37 UTC — planlı inceleme + paylaşım (28.11 15:35 incelemesi KAÇTI)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
