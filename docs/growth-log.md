@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-11-29 22:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #53 (29.11 15:38, 2...Qe7 3.Nxe5?, ~7 saat) | 14 sn | 1695 | 1133 | **11** | 3 | 0 | 1 | 10,0 sn | %73 |
+| Brilliant or Blunder #52 (28.11 22:38, Caro 5...Qxd4??) | 14 sn | 1743 | 1194 | 10 | 4 | 0 | 1 | 9,6 sn | %68 |
+| Brilliant or Blunder #51 (27.11 22:38, Erken vezir 4.Qxe5??) | 14 sn | 1588 | 1093 | 5 | 7 | 0 | 0 | 9,8 sn | %68 |
+
+38 takipçi.
+
+**Teşhis:** Erişim istikrarlı (1090–1190), seri 13/13 bastırılmadı; beğeni toparlandı (#52 10, #53 11). İzlenme
+%68–73. Yeni quiz adayları taranırken mat motifli pozisyonların çoğu eski quiz'lerle çakıştı (Çoban/Hollanda/Damiano)
+→ eklenmedi; #56 mat motifi testi sürüyor.
+
+**Değişiklik (içerik):** Yok (tek değişken: #56 mat motifi testi bekleniyor).
+
+**Paylaşım:** Brilliant or Blunder #54 (quiz-italian-ng5-hang, blunder) 22:38 UTC → https://www.instagram.com/reel/DgV66Z5hSJC/
+
+**Kalan içerik:** 2 quiz (#55 Dört At Nxe5, #56 Mat g5) → 30 Kasım akşamına kadar. **Bir sonraki incelemede en az 2
+yeni quiz eklenmeli** (farklı motif: çatal/açmaz/brilliant).
+
+---
+
 ## 2026-11-29 15:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
