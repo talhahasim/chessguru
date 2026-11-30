@@ -889,6 +889,22 @@ export const quizFredG5: Lesson = {
   takeaways: [],
 };
 
+export const quizBudapestNe3: Lesson = {
+  id: "quiz-budapest-ne3",
+  kind: "quiz",
+  answer: "brilliant",
+  band: "600-900",
+  title: "Brilliant or Blunder #57",
+  hero: "b",
+  startFen: "rnbqkb1r/pppp1ppp/5n2/4p3/3P4/8/PPPNPPPP/R1BQKBNR w KQkq - 0 3",
+  hook: ["Black drops a *knight*?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["dxe5", "Ng4", "h3"], say: "White kicks the knight with *h3*." },
+    { moves: ["Ne3"], say: "Knight jumps to e3! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -946,4 +962,5 @@ export const QUIZZES: Lesson[] = [
   quizItalianNg5Hang,
   quizFourKnightsNxe5,
   quizFredG5,
+  quizBudapestNe3,
 ];

@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-11-30 15:37 UTC — planlı inceleme + paylaşım (zamanında; GitHub erişimi artık `gh api`)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #54 (29.11 22:38, İtalyan 4.Ng5??, ~17 saat) | 15 sn | 1669 | 1079 | 10 | 6 | 0 | 1 | 10,7 sn | %74 |
+| Brilliant or Blunder #53 (29.11 15:38, 2...Qe7 3.Nxe5?) | 14 sn | 1701 | 1136 | 11 | 3 | 0 | 1 | 10,0 sn | %73 |
+
+38 takipçi.
+
+**Teşhis:** Erişim/izlenme istikrarlı (1080–1140, %73–74), beğeni 10–11'e toparlandı. Takip 38'de duruyor → en zayıf
+kaldıraç hâlâ takip/paylaşım. Motif çeşitliliği için brilliant geri getiriliyor.
+
+**Değişiklik (içerik):** Format yok. Kuyruğa 1 **brilliant** quiz: **#57 Budapeşte, 4...Ne3!! (brilliant)** — 1.d4 Nf6
+2.Nd2 e5 3.dxe5 Ng4 4.h3?? Ne3!! (5.fxe3 Qh4+ 6.g3 Qxg3#); Stockfish: Ne3 +8,3, en iyi alternatif −0,05 → "tek kazanç"
+kuralı geçti (validate 0 hata). Kapakta hook taşıyordu → "Black drops a *knight*?" olarak kısaltıldı, ses yenilendi.
+
+**Paylaşım:** Brilliant or Blunder #55 (quiz-four-knights-nxe5, blunder) 15:38 UTC → https://www.instagram.com/reel/DgXvpW2sYyd/
+
+**Kalan içerik:** 2 quiz (#56 Mat g5, #57 Budapeşte Ne3!!) → 1 Aralık akşamına kadar. Sonraki hipotez: mat (#56) ve
+brilliant (#57) motifleri taş-kapma serisinden daha çok yorum/paylaşım alır.
+
+---
+
 ## 2026-11-29 22:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

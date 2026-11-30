@@ -2255,6 +2255,28 @@
     "file": "voice/quiz-fred-g5/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-budapest-ne3": {
+   "hook": {
+    "text": "Black drops a knight? Brilliant or blunder?",
+    "file": "voice/quiz-budapest-ne3/hook-b552d8b1.mp3",
+    "seconds": 2.224
+   },
+   "step-0": {
+    "text": "White kicks the knight with h3.",
+    "file": "voice/quiz-budapest-ne3/step-0-e1d1d94f.mp3",
+    "seconds": 1.558
+   },
+   "step-1": {
+    "text": "Knight jumps to e3! Brilliant... Or blunder?",
+    "file": "voice/quiz-budapest-ne3/step-1-ff22e5b1.mp3",
+    "seconds": 2.692
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-budapest-ne3/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }
