@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-11-30 22:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #55 (30.11 15:38, Dört At–İtalyan 5.Nxe5?, **5 hamle**, ~7 saat) | 14 sn | 185 | **130** | 1 | 1 | 0 | 0 | 7,8 sn | **%57** |
+| Brilliant or Blunder #54 (29.11 22:38, İtalyan 4.Ng5??, 3 hamle) | 15 sn | 1675 | 1086 | 10 | 6 | 0 | 1 | 10,6 sn | %73 |
+| Brilliant or Blunder #53 (29.11 15:38, 2...Qe7 3.Nxe5?, 3 hamle) | 14 sn | 1701 | 1136 | 11 | 3 | 0 | 1 | 10,0 sn | %73 |
+
+38 takipçi.
+
+**Teşhis:** #55 bastırıldı (7 saatte 130 erişim, %57 izlenme). Kısa serinin ilk 5 hamlelik pozisyonu ve yine "Nxe5 taş
+kapma" kalıbı (6. kez). Uzun pozisyon = düşük ilk izlenme = bastırma deseni tekrar doğrulandı (#38, #41, #55). Kural
+sertleştirildi: **en fazla 4 hamle, kesin.**
+
+**Değişiklik (içerik):** Format yok. Bu kurala göre bu turda eklenen 5 hamlelik Philidor 6.Bxf7+? quiz'i geri alındı.
+Kuyruğa 1 yeni 2 hamlelik quiz: **#58 2.Qh5 Ke7?? (blunder)** — 3.Qxe5# tek hamlede mat (validate 0 hata, kapak kontrol
+edildi). Mat motifi serisi: #56, #58.
+
+**Paylaşım:** Brilliant or Blunder #56 (quiz-fred-g5, mat motifi) 22:39 UTC → https://www.instagram.com/reel/DgYfxZjR1Kg/
+
+**Kalan içerik:** 2 quiz (#57 Budapeşte Ne3!! brilliant, #58 Qh5 Ke7 mat) → 1 Aralık akşamına kadar. Bir sonraki
+incelemede ≤4 hamlelik, "Nxe5" dışı motiflerle yeni quiz'ler eklenecek.
+
+---
+
 ## 2026-11-30 15:37 UTC — planlı inceleme + paylaşım (zamanında; GitHub erişimi artık `gh api`)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
