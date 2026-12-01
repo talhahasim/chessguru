@@ -937,6 +937,38 @@ export const quizBudapestE4: Lesson = {
   takeaways: [],
 };
 
+export const quizQxf7NoBishop: Lesson = {
+  id: "quiz-qxf7-no-bishop",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #60",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["White takes *f7* with check!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Qh5", "Nc6"], say: "White's queen comes out early." },
+    { moves: ["Qxf7+"], say: "Queen takes f7, check! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizG5F6: Lesson = {
+  id: "quiz-g5-f6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #61",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Black builds a pawn *wall*.", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "g5", "d4"], say: "White takes the *centre*." },
+    { moves: ["f6"], say: "Pawn to f6. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -997,4 +1029,6 @@ export const QUIZZES: Lesson[] = [
   quizBudapestNe3,
   quizQh5Ke7,
   quizBudapestE4,
+  quizQxf7NoBishop,
+  quizG5F6,
 ];

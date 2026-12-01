@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-01 22:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #57** (01.12 15:38, Budapeşte 4...Ne3!! **brilliant**, 3 hamle, ~7 saat) | 14 sn | 1677 | 1089 | 6 | **13** | **12** | 0 | 10,3 sn | %75 |
+| Brilliant or Blunder #56 (30.11 22:39, 1.e4 f5 exf5 g5?? mat) | 15 sn | 1809 | 1184 | 15 | 10 | 0 | 0 | 10,9 sn | %74 |
+| Brilliant or Blunder #55 (30.11 15:38, Dört At 5.Nxe5?, 5 hamle) | 14 sn | 185 | 130 | 1 | 1 | 0 | 0 | 7,8 sn | %57 |
+
+38 takipçi.
+
+**Teşhis:** #57 (brilliant, at fedası) 7 saatte **12 paylaşım** — kanal rekoru (önceki en yüksek 5) — ve 13 yorum
+(etkileşim %1,8). En zayıf kaldıraç olan paylaşım ilk kez hareket etti. #56 (mat) da yüksek etkileşimdi. Sonuç:
+"taş kapma" blunder'ları yerine **brilliant fedalar ve mat motifleri** paylaşım/yorum getiriyor. Kısa pozisyon kuralı
+ile birleştiğinde en iyi formül: ≤4 hamle + şaşırtıcı feda/mat.
+
+**Değişiklik (içerik):** Format yok. Kuyruğa 2 yeni ≤4 hamlelik, farklı motifli quiz (validate 0 hata, kapaklar kontrol edildi):
+- **#60 2.Qh5 Nc6 3.Qxf7+?? (blunder)** — fil desteği yok, vezir bedava gider → siyah +9,6 ("çoban matı yanılgısı").
+- **#61 1.e4 g5 2.d4 f6?? (blunder)** — 3.Qh5# tek hamlede mat.
+
+**Paylaşım:** Brilliant or Blunder #58 (quiz-qh5-ke7, mat motifi) 22:38 UTC → https://www.instagram.com/reel/DgbEfA7NAYY/
+
+**Kalan içerik:** 3 quiz (#59 Budapeşte 4.e4??, #60 Qxf7+??, #61 g5 f6??) → 3 Aralık akşamına kadar. Sonraki hedef:
+daha fazla kısa **brilliant** bulmak (en çok paylaşım getiren tür).
+
+---
+
 ## 2026-12-01 15:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
