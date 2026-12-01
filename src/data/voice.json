@@ -2299,6 +2299,28 @@
     "file": "voice/quiz-qh5-ke7/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-budapest-e4": {
+   "hook": {
+    "text": "White grabs the centre. Brilliant or blunder?",
+    "file": "voice/quiz-budapest-e4/hook-700229c8.mp3",
+    "seconds": 2.503
+   },
+   "step-0": {
+    "text": "Black's bishop aims at f2.",
+    "file": "voice/quiz-budapest-e4/step-0-36ac7e8d.mp3",
+    "seconds": 1.546
+   },
+   "step-1": {
+    "text": "Pawn to e4. Brilliant... Or blunder?",
+    "file": "voice/quiz-budapest-e4/step-1-bf3db20d.mp3",
+    "seconds": 2.491
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-budapest-e4/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }

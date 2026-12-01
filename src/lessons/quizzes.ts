@@ -921,6 +921,22 @@ export const quizQh5Ke7: Lesson = {
   takeaways: [],
 };
 
+export const quizBudapestE4: Lesson = {
+  id: "quiz-budapest-e4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "300-600",
+  title: "Brilliant or Blunder #59",
+  hero: "w",
+  startFen: "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+  hook: ["White grabs the *centre*.", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["d5", "Bc5"], say: "Black's bishop aims at *f2*." },
+    { moves: ["e4"], say: "Pawn to e4. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -980,4 +996,5 @@ export const QUIZZES: Lesson[] = [
   quizFredG5,
   quizBudapestNe3,
   quizQh5Ke7,
+  quizBudapestE4,
 ];

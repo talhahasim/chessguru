@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-01 15:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #56** (30.11 22:39, 1.e4 f5 2.exf5 g5?? **mat motifi**, 2 hamle, ~17 saat) | 15 sn | 1805 | 1180 | **15** | **10** | 0 | 0 | 10,9 sn | %74 |
+| Brilliant or Blunder #55 (30.11 15:38, Dört At 5.Nxe5?, 5 hamle) | 14 sn | 185 | 130 | 1 | 1 | 0 | 0 | 7,8 sn | %57 |
+| Brilliant or Blunder #54 (29.11 22:38, İtalyan 4.Ng5??) | 15 sn | 1675 | 1086 | 10 | 6 | 0 | 1 | 10,6 sn | %73 |
+
+38 takipçi.
+
+**Teşhis:** Mat motifli #56, son bir haftanın en iyi etkileşimi (%1,4; 15 beğeni, 10 yorum) — "taş kapma" serisinin
+(5–11 beğeni, 3–7 yorum) üstünde. Motif çeşitliliği hipotezi destek buldu (1. veri noktası; #58 mat ile ikinci test).
+#55 bastırılmış kaldı (5 hamle).
+
+**Değişiklik (içerik):** Format yok. Kuyruğa ≤4 hamlelik, taş kapma dışı 1 quiz: **#59 1.d4 Nf6 2.c4 e5 3.d5 Bc5 4.e4??
+(blunder)** — 4...Nxe4! (Qh4/Bxf2+ tehditleri) → siyah +3,1 (validate 0 hata, kapak kontrol edildi).
+
+**Paylaşım:** Brilliant or Blunder #57 (quiz-budapest-ne3, **brilliant**) 15:38 UTC → https://www.instagram.com/reel/DgaUZZKAmj2/
+
+**Kalan içerik:** 2 quiz (#58 Qh5 Ke7 mat, #59 Budapeşte 4.e4??) → 2 Aralık akşamına kadar. Sonraki hipotez: #57
+(brilliant) ve #58 (mat) de taş kapma serisinden yüksek etkileşim alır.
+
+---
+
 ## 2026-11-30 22:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

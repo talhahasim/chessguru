@@ -6424,6 +6424,55 @@
     "type": "cp",
     "value": -25
    }
+  },
+  "quiz-budapest-e4": {
+   "line": "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3|d4d5 f8c5 e2e4",
+   "positions": [
+    {
+     "fen": "rnbqkb1r/pppp1ppp/5n2/4p3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": 75
+     },
+     "best": "d4e5",
+     "bestSan": "dxe5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkb1r/pppp1ppp/5n2/3Pp3/2P5/8/PP2PPPP/RNBQKBNR b KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": -35
+     },
+     "best": "f8b4",
+     "bestSan": "Bb4+",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk2r/pppp1ppp/5n2/2bPp3/2P5/8/PP2PPPP/RNBQKBNR w KQkq - 1 4",
+     "eval": {
+      "type": "cp",
+      "value": 3
+     },
+     "best": "b1c3",
+     "bestSan": "Nc3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk2r/pppp1ppp/5n2/2bPp3/2P1P3/8/PP3PPP/RNBQKBNR b KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": -306
+     },
+     "best": "f6e4",
+     "bestSan": "Nxe4",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": -6
+   }
   }
  }
 }
