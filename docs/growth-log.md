@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-02 22:37 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #59 (02.12 15:09, 1.d4 Nf6 2.c4 e5 3.d5 Bc5 4.e4??, ~7,5 saat) | 14 sn | 164 | **117** | 0 | 0 | 0 | 0 | 7,0 sn | **%52** |
+| **Brilliant or Blunder #58** (01.12 22:38, 2.Qh5 Ke7?? mat) | 14 sn | 1838 | 1172 | 18 | 9 | 0 | 2 | 12,2 sn | %87 |
+| Brilliant or Blunder #57 (01.12 15:38, Budapeşte Ne3!! brilliant) | 14 sn | 1708 | 1106 | 6 | 13 | 12 | 0 | 10,3 sn | %75 |
+
+37 takipçi (−1).
+
+**Teşhis:** #59 bastırıldı (117 erişim, %52 izlenme). 4 hamle kuralına uyuyordu ama **1.d4 açılışıydı** ve yine "taş
+kapma/merkez" tipi sessiz blunder. 1.d4 pozisyonlarının izlenmesi tutarlı biçimde düşük: #49 Veresov %63, #59 %52 —
+1.e4 pozisyonları %70–88. (Budapeşte brilliant #57 istisna: feda motifi izleyiciyi tuttu.) Kural eklendi: blunder
+quiz'leri 1.e4 açılışlarından; 1.d4 sadece brilliant/mat motifiyle.
+
+**Değişiklik (içerik):** Format yok. Kuyruğa 1 yeni **mat** quiz: **#62 1.e4 d5 2.exd5 Qxd5 3.Ke2?? (blunder)** — 3...Qe4#
+tek hamlede mat (validate 0 hata; kapakta hook taşıyordu → "The *king* steps up!" olarak kısaltıldı, ses yenilendi).
+
+**Paylaşım:** Brilliant or Blunder #60 (quiz-qxf7-no-bishop) 22:37 UTC dispatch edildi — link bir sonraki girişte.
+
+**Kalan içerik:** 2 quiz (#61 g5 f6?? mat, #62 Ke2?? mat) → 3 Aralık akşamına kadar.
+
+---
+
 ## 2026-12-02 15:37 UTC — planlı inceleme (paylaşım yedek cron'la 15:09'da gitti)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

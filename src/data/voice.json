@@ -2365,6 +2365,28 @@
     "file": "voice/quiz-g5-f6/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-scandi-ke2": {
+   "hook": {
+    "text": "The king steps up! Brilliant or blunder?",
+    "file": "voice/quiz-scandi-ke2/hook-d088c34e.mp3",
+    "seconds": 2.172
+   },
+   "step-0": {
+    "text": "Black's queen takes back on d5.",
+    "file": "voice/quiz-scandi-ke2/step-0-c8089841.mp3",
+    "seconds": 1.837
+   },
+   "step-1": {
+    "text": "King to e2. Brilliant... Or blunder?",
+    "file": "voice/quiz-scandi-ke2/step-1-84bf8c56.mp3",
+    "seconds": 2.277
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-scandi-ke2/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }

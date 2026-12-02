@@ -969,6 +969,22 @@ export const quizG5F6: Lesson = {
   takeaways: [],
 };
 
+export const quizScandiKe2: Lesson = {
+  id: "quiz-scandi-ke2",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #62",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["The *king* steps up!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "d5", "exd5", "Qxd5"], say: "Black's queen takes back on *d5*." },
+    { moves: ["Ke2"], say: "King to e2. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
@@ -1031,4 +1047,5 @@ export const QUIZZES: Lesson[] = [
   quizBudapestE4,
   quizQxf7NoBishop,
   quizG5F6,
+  quizScandiKe2,
 ];
