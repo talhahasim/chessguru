@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-02 15:37 UTC — planlı inceleme (paylaşım yedek cron'la 15:09'da gitti)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #58** (01.12 22:38, 2.Qh5 Ke7?? **mat**, 2 hamle, ~17 saat) | 14 sn | 1838 | 1171 | **18** | 9 | 0 | 2 | **12,2 sn** | **%87** |
+| Brilliant or Blunder #57 (01.12 15:38, Budapeşte Ne3!! brilliant) | 14 sn | 1706 | 1105 | 6 | 13 | **12** | 0 | 10,3 sn | %75 |
+
+38 takipçi.
+
+**Paylaşım notu:** 18:17 yedek cron'u bu kez erken (15:08) çalıştı; son paylaşımdan 6+ saat geçtiği için #59'u 15:09'da
+paylaştı → https://www.instagram.com/reel/Dgc18XAyvlp/ (quiz-budapest-e4). 15:37 dispatch "0,5 saat önce" diye atladı.
+
+**Teşhis:** Mat motifi ikinci kez kazandı: #58 **%87 izlenme** (#40 ile birlikte en yüksek), 18 beğeni (serinin en yüksek
+beğenisi), 9 yorum. #57 (brilliant) paylaşımda rekor (12). Sonuç net: **mat** → izlenme + beğeni, **brilliant feda** →
+paylaşım + yorum. Taş kapma blunder'ları her ikisinde de geride. Kural: kuyruk bundan sonra ağırlıklı mat/brilliant.
+
+**Değişiklik (içerik):** Yok — kuyrukta zaten 2 mat/yanılgı quiz'i var (#60 Qxf7+??, #61 g5 f6??). Kısa (≤4 hamle)
+brilliant aranıyor; bulunan Stafford 6...Bc5!! 6 hamle olduğu için kural gereği eklenmedi.
+
+**Kalan içerik:** 2 quiz (#60, #61) → 3 Aralık akşamına kadar.
+
+---
+
 ## 2026-12-01 22:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
