@@ -28,7 +28,7 @@ quiz'leri 1.e4 açılışlarından; 1.d4 sadece brilliant/mat motifiyle.
 **Değişiklik (içerik):** Format yok. Kuyruğa 1 yeni **mat** quiz: **#62 1.e4 d5 2.exd5 Qxd5 3.Ke2?? (blunder)** — 3...Qe4#
 tek hamlede mat (validate 0 hata; kapakta hook taşıyordu → "The *king* steps up!" olarak kısaltıldı, ses yenilendi).
 
-**Paylaşım:** Brilliant or Blunder #60 (quiz-qxf7-no-bishop) 22:37 UTC dispatch edildi — link bir sonraki girişte.
+**Paylaşım:** Brilliant or Blunder #60 (quiz-qxf7-no-bishop, blunder) 22:39 UTC → https://www.instagram.com/reel/DgdpcYyhqHr/
 
 **Kalan içerik:** 2 quiz (#61 g5 f6?? mat, #62 Ke2?? mat) → 3 Aralık akşamına kadar.
 
