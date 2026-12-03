@@ -76,6 +76,14 @@ The first frame of every video must be a finished cover that can be used as the 
   Only make a 3D version of a quiz that was NEVER posted in 2D (then drop the 2D one from `QUIZZES`): the 3D re-run
   of the already-posted Caro-Kann quiz, with the same voice clips, got 116 reach (duplicate-content suppression).
 
+## chessenpai.com (our AI-coach site)
+
+- `SITE` / `SITE_CTA` / `siteUrl()` in `src/brand.ts`. Quiz outros show "AI chess coach: chessenpai.com" + voice line;
+  quiz captions say "(link in bio)"; YouTube Shorts descriptions carry a clickable UTM link. Quizzes also show a
+  "3·2·1 DECIDE NOW!" countdown after the question move (`DecideCountdown`, second hook, never hints at the answer).
+- Per-Reel reposts / follows / profile visits and a per-second retention curve are NOT in the Instagram API;
+  `stats.ts` reports total watch time, per-1k-reach rates and account-level profile views / link taps.
+
 ## Free PDF via DM
 
 - A comment containing "TRAPS" (the CTA keyword; "PDF" works too, singular "trap" doesn't) on any Reel gets the
