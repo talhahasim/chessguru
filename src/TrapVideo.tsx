@@ -4,7 +4,7 @@ import { Board, type BoardArrow } from "./components/Board";
 import { Caption } from "./components/Caption";
 import { EvalBar } from "./components/EvalBar";
 import { PlayerBar } from "./components/PlayerBar";
-import { Header, HOOK_LAYOUT, HookOverlay, IntroCard, Outro, SendNudge } from "./components/Scenes";
+import { Header, HOOK_LAYOUT, HookOverlay, DecideCountdown, IntroCard, Outro, SendNudge } from "./components/Scenes";
 import { Watermark } from "./components/Watermark";
 import { engineDataFor } from "./lib/analysis";
 import { evalBarFill } from "./lib/evals";
@@ -89,6 +89,15 @@ export const TrapVideo: React.FC<TrapVideoProps> = ({ lessonId }) => {
     if (start + 60 > tl.outro.start && keyIndex > 0) start = tl.steps[keyIndex - 1].settled + 15;
     const duration = Math.min(105, tl.outro.start - start);
     return duration >= 45 ? { start, duration } : null;
+  })();
+
+  // Quizzes: a "decide now" countdown once the question move has landed (second hook, keeps viewers to the outro).
+  const countdown = (() => {
+    if (!quiz) return null;
+    const last = tl.steps[tl.steps.length - 1];
+    const start = last.settled + 4;
+    const duration = Math.min(90, tl.outro.start - start);
+    return duration >= 30 ? { start, duration } : null;
   })();
 
   // Markup of the current step (arrows etc. appear once its moves have landed).
@@ -272,8 +281,10 @@ export const TrapVideo: React.FC<TrapVideoProps> = ({ lessonId }) => {
       {/* Trap videos: "send this" sticker right after the key moment, where viewers still are. */}
       {nudge ? <SendNudge start={nudge.start} duration={nudge.duration} y={1588} /> : null}
 
-      {/* Watermark (also visible on the frame-0 cover); the send sticker briefly takes its place. */}
-      {nudge && frame >= nudge.start && frame < nudge.start + nudge.duration ? null : <Watermark y={1628} />}
+      {countdown ? <DecideCountdown start={countdown.start} duration={countdown.duration} y={1580} /> : null}
+
+      {/* Watermark (also visible on the frame-0 cover); the send / countdown sticker briefly takes its place. */}
+      {[nudge, countdown].some((x) => x && frame >= x.start && frame < x.start + x.duration) ? null : <Watermark y={1628} />}
 
       {/* Progress bar */}
       <div style={{ position: "absolute", left: 0, bottom: 0, height: 10, width: L.W * (frame / tl.duration), background: theme.green }} />

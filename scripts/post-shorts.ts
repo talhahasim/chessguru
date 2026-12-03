@@ -22,6 +22,7 @@ import type { Lesson } from "../src/types.ts";
 import { marker } from "./marker.ts";
 import { HASHTAGS, PRERENDERED, igUserId, recentPosts } from "./post-reel.ts";
 import { renderLesson } from "./render-lib.ts";
+import { SITE_CTA, siteUrl } from "../src/brand.ts";
 
 const DRY_RUN = process.env.DRY_RUN === "1" || process.env.DRY_RUN === "true";
 const MAX_UPLOADS = Number(process.env.MAX_UPLOADS ?? 1);
@@ -93,6 +94,8 @@ const shortDescription = (lesson: Lesson) => {
     "",
     ...lines,
     "",
+    // YouTube descriptions have clickable links (Instagram captions don't): send viewers to the site with UTM tags.
+    ...(SITE_CTA ? [`🤖 Train with an AI chess coach: ${siteUrl("youtube", lesson.kind === "quiz" ? "quiz" : "trap")}`, ""] : []),
     "Subscribe for a new chess trap or puzzle every day!",
     "",
     marker(lesson),

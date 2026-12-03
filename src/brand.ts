@@ -8,3 +8,10 @@ export const HANDLE = "checksmatedaily";
 export const GUIDE_CTA = false;
 /** What the free PDF is called in the videos and captions. */
 export const GUIDE_NAME = "30 traps + how to stop them";
+
+/** Our site (AI chess coach). Quiz videos end with it on screen + in the voice, captions point to the bio link. */
+export const SITE = "chessenpai.com";
+export const SITE_CTA = true;
+/** Site link with UTM tags, so visits from each platform show up separately in the site's analytics. */
+export const siteUrl = (source: "instagram" | "youtube", campaign: string) =>
+  `https://${SITE}/?utm_source=${source}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;

@@ -46,29 +46,17 @@ const insightsFor = async (id: string): Promise<Record<string, number> | string>
   }
 };
 
-/** Extra Reel metrics, asked one by one so an unsupported one (API version / permission) doesn't hide the others.
- * Instagram's API has no per-second retention curve; total watch time, reposts, follows and profile visits per Reel
- * are the closest funnel signals it exposes. */
-const EXTRA_METRICS = ["ig_reels_video_view_total_time", "reposts", "follows", "profile_visits", "profile_activity"];
-const extraFor = async (id: string) => {
-  const out: Record<string, number | string> = {};
-  for (const metric of EXTRA_METRICS) {
-    try {
-      const params: Record<string, string> = { metric };
-      if (metric === "profile_activity") params.breakdown = "action_type";
-      const res = await get(`${id}/insights`, params);
-      const m = res.data?.[0];
-      if (metric === "profile_activity") {
-        const br = m?.total_value?.breakdowns?.[0]?.results ?? [];
-        const bio = br.find((r: any) => /BIO_LINK/i.test(r.dimension_values?.join(",") ?? ""));
-        out.bio_link_clicked = bio?.value ?? 0;
-        out.profile_activity = m?.total_value?.value ?? 0;
-      } else out[metric] = m?.values?.[0]?.value ?? m?.total_value?.value ?? 0;
-    } catch (e) {
-      out[metric] = `n/a (${(e as Error).message.slice(0, 60)})`;
-    }
+/** Total watch time per Reel (asked separately so a failure doesn't hide the main table). Instagram's API has no
+ * per-second retention curve and no per-Reel reposts / follows / profile visits ("Media Insights API does not support"
+ * them, checked Dec 2026): those exist only in the app's Insights screen. */
+const totalWatchMin = async (id: string) => {
+  try {
+    const m = (await get(`${id}/insights`, { metric: "ig_reels_video_view_total_time" })).data?.[0];
+    const ms = m?.values?.[0]?.value ?? m?.total_value?.value;
+    return typeof ms === "number" ? (ms / 60000).toFixed(1) : "n/a";
+  } catch {
+    return "n/a";
   }
-  return out;
 };
 
 /** Account-level funnel for the last 7 days (profile views, link taps), each metric asked separately. */
@@ -146,16 +134,15 @@ const main = async () => {
       : "",
   ].join("\n");
 
-  // Funnel: extra per-Reel metrics for the newest posts + account-level link taps.
+  // Funnel: what each Reel turned reach into (per 1,000 accounts reached) + total watch time.
   const EXTRA_N = Number(process.env.EXTRA_N ?? 12);
-  const fh = ["Video", "Views", "Total watch (min)", "Reposts", "Follows", "Profile visits", "Profile actions", "Bio link clicks"];
+  const fh = ["Video", "Reach", "Total watch (min)", "Likes/1k", "Comments/1k", "Shares/1k", "Saves/1k"];
   const frows: string[] = [];
-  for (const m of (media.data ?? []).slice(0, EXTRA_N)) {
-    const x = await extraFor(m.id);
-    const v = (k: string) => (typeof x[k] === "number" ? String(x[k]) : String(x[k] ?? "–").startsWith("n/a") ? "n/a" : String(x[k] ?? "–"));
-    const tt = typeof x.ig_reels_video_view_total_time === "number" ? (x.ig_reels_video_view_total_time / 60000).toFixed(1) : "n/a";
-    frows.push(`| ${title(m.caption)} | ${rows.find((r) => r[1] === title(m.caption))?.[2] ?? "–"} | ${tt} | ${v("reposts")} | ${v("follows")} | ${v("profile_visits")} | ${v("profile_activity")} | ${v("bio_link_clicked")} |`);
-    if (m === media.data[0]) for (const [k, val] of Object.entries(x)) if (typeof val === "string") console.log(`(metric ${k}: ${val})`);
+  for (const [k, m] of (media.data ?? []).slice(0, EXTRA_N).entries()) {
+    const r = rows[k];
+    const reach = Number(r[3]);
+    const per1k = (v: string) => (reach > 0 && v !== "–" ? ((Number(v) / reach) * 1000).toFixed(1) : "–");
+    frows.push(`| ${r[1]} | ${r[3]} | ${await totalWatchMin(m.id)} | ${per1k(r[4])} | ${per1k(r[5])} | ${per1k(r[6])} | ${per1k(r[7])} |`);
   }
   const funnel = [
     "",

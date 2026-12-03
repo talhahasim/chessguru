@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-03 13:40 UTC — kullanıcı isteği: v2 quiz formatı + chessenpai.com yönlendirmesi
+
+Kullanıcının hedefi: izlenmeyi ~1500–1900 tavanından 10k+'ya çıkarmak ve izleyiciyi chessenpai.com'a (AI koç) yönlendirmek.
+
+**Huni verisi (yeni `stats.ts` bölümü):** son 7 günde ~12k erişime karşılık **39 profil ziyareti** (%0,3) ve **0 site
+tıklaması** (bio'da link yok). Erişim başına paylaşım ve kaydetme ≈ 0. Yani sorun yalnızca erişim değil; izleyici profile
+ve siteye geçmiyor. Reel başına toplam izlenme süresi API'den geliyor (#58: 236 dk, #60: 185 dk). Reel başına repost,
+takip ve profil ziyareti ise Instagram API'de **yok** ("Media Insights API does not support"); saniye saniye
+izleyici kaybı grafiği de yok (yalnızca uygulamadaki Insights ekranında var).
+
+**Değişiklikler (sonraki tüm quizler, #61'den itibaren):**
+1. **İkinci hook:** soru hamlesi oturunca alt kısımda sarı "⏱ 3·2·1 DECIDE NOW!" geri sayımı (yalnızca ekranda, cevabı
+   ele vermez). Amaç: son 2–3 saniyedeki kaybı azaltmak ve izleyiciyi outroya taşımak.
+2. **Site CTA'sı:** outroda "I reply to every answer" yerine "AI chess coach: chessenpai.com" yazıyor. Bu söz zaten
+   tutulamıyordu, çünkü Meta uygulaması Development modunda ve yorumlar okunamıyor. Seslendirme: "...Comment your answer!
+   Want an AI chess coach? chess senpai dot com." (video ~0,7 sn uzadı). Altyazı: "🤖 Train with an AI chess coach:
+   chessenpai.com (link in bio)". YouTube açıklamasında UTM'li tıklanabilir link var
+   (`utm_source=youtube&utm_medium=social&utm_campaign=quiz`).
+
+**Not:** bu sefer iki değişken aynı anda değişti (kullanıcı isteği). İzlenme oranını önceki 1.e4 quizleriyle (%70–87)
+karşılaştır. Oran düşerse önce seslendirmedeki site cümlesini kısalt. Site tıklamaları için kullanıcının bio'ya UTM'li
+link eklemesi gerekiyor (`?utm_source=instagram&utm_medium=social&utm_campaign=bio`).
+
+---
+
 ## 2026-12-02 22:37 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

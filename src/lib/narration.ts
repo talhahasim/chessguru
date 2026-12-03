@@ -1,4 +1,4 @@
-import { GUIDE_CTA } from "../brand";
+import { GUIDE_CTA, SITE_CTA } from "../brand";
 import { LESSONS } from "../lessons";
 import type { Lesson } from "../types";
 
@@ -12,6 +12,7 @@ const PRONUNCIATION: [RegExp, string][] = [
   [/\bKieninger\b/g, "Kee-ning-er"],
   [/\bRuy Lopez\b/g, "Roo-ee Lopez"],
   [/\bElo\b/g, "Ee-low"],
+  [/\bchessenpai\.com\b/gi, "chess senpai dot com"],
 ];
 
 /** Turns caption text into something a TTS reads naturally ("...Qe7" -> "queen e7", "*stars*" removed). */
@@ -42,7 +43,9 @@ export const narrationSegments = (lesson: Lesson): NarrationSegment[] => [
     key: "cta",
     text:
       lesson.kind === "quiz"
-        ? "Brilliant or blunder? Comment your answer. I reply to everyone!"
+        ? SITE_CTA
+          ? "Brilliant or blunder? Comment your answer! Want an AI chess coach? chess senpai dot com."
+          : "Brilliant or blunder? Comment your answer. I reply to everyone!"
         : GUIDE_CTA
           ? lesson.kind === "defense"
             ? "Comment traps and I'll send you a free PDF with 30 traps and their defenses!"

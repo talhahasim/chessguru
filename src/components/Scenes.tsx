@@ -3,7 +3,7 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import { theme } from "../theme";
 import type { Lesson } from "../types";
 import { LESSONS } from "../lessons";
-import { GUIDE_CTA, GUIDE_NAME } from "../brand";
+import { GUIDE_CTA, GUIDE_NAME, SITE, SITE_CTA } from "../brand";
 import { fontFamily } from "../fonts";
 import { RichText } from "./Caption";
 import { CLASS_INFO } from "../lib/classes";
@@ -412,7 +412,15 @@ const QuizOutro: React.FC<{ start: number; ctaAt: number; width: number }> = ({ 
           transform: `scale(${0.8 + 0.2 * cta})`,
         }}
       >
-        <div style={{ fontFamily, fontWeight: 800, fontSize: 38, color: theme.textMuted, flex: 1 }}>I reply to every answer</div>
+        {SITE_CTA ? (
+          <div style={{ fontFamily, fontWeight: 800, fontSize: 34, color: theme.textMuted, flex: 1, lineHeight: 1.25 }}>
+            AI chess coach:
+            <br />
+            <span style={{ color: "#fff", fontSize: 42 }}>{SITE}</span>
+          </div>
+        ) : (
+          <div style={{ fontFamily, fontWeight: 800, fontSize: 38, color: theme.textMuted, flex: 1 }}>I reply to every answer</div>
+        )}
         <div
           style={{
             background: theme.green,
@@ -428,6 +436,77 @@ const QuizOutro: React.FC<{ start: number; ctaAt: number; width: number }> = ({ 
         >
           FOLLOW
         </div>
+      </div>
+    </div>
+  );
+};
+
+/**
+ * Quiz re-hook: once the question move has landed, a "decide" countdown sticker gives viewers a reason to stay
+ * for the last seconds (a second hook mid-video; screen only, it never hints at the answer).
+ */
+export const DecideCountdown: React.FC<{ start: number; duration: number; y: number }> = ({ start, duration, y }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const local = frame - start;
+  if (local < 0 || local >= duration) return null;
+  const secs = Math.max(1, Math.ceil(duration / fps));
+  const n = Math.max(1, secs - Math.floor(local / fps));
+  const inSec = (local % fps) / fps;
+  const pop = spring({ frame: local % fps, fps, config: { damping: 9, stiffness: 200, mass: 0.5 } });
+  const enter = spring({ frame: local, fps, config: { damping: 11, stiffness: 170, mass: 0.6 } });
+  const out = interpolate(local, [duration - 8, duration], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const R = 34;
+  const C = 2 * Math.PI * R;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: y,
+        left: 0,
+        width: 1080,
+        display: "flex",
+        justifyContent: "center",
+        opacity: out,
+        transform: `scale(${0.6 + 0.4 * enter})`,
+      }}
+    >
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: 22,
+          background: "#ffe14d",
+          borderRadius: 999,
+          padding: "12px 40px 12px 14px",
+          boxShadow: "0 8px 0 rgba(0,0,0,0.35)",
+          fontFamily,
+          fontWeight: 900,
+          fontSize: 44,
+          color: "#1d1d1b",
+        }}
+      >
+        <div style={{ position: "relative", width: 84, height: 84 }}>
+          <svg viewBox="0 0 84 84" width={84} height={84} style={{ position: "absolute", inset: 0, transform: "rotate(-90deg)" }}>
+            <circle cx={42} cy={42} r={R} fill="#1d1d1b" />
+            <circle cx={42} cy={42} r={R} fill="none" stroke="#ffe14d" strokeWidth={7} strokeDasharray={C} strokeDashoffset={C * inSec} />
+          </svg>
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              color: "#ffe14d",
+              fontSize: 50,
+              transform: `scale(${0.7 + 0.3 * pop})`,
+            }}
+          >
+            {n}
+          </div>
+        </div>
+        DECIDE NOW!
       </div>
     </div>
   );

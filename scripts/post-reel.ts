@@ -23,7 +23,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
 import { BANDS, LESSONS, defenseOf, getLesson } from "../src/lessons/index.ts";
-import { GUIDE_CTA, GUIDE_NAME, HANDLE } from "../src/brand.ts";
+import { GUIDE_CTA, GUIDE_NAME, HANDLE, SITE, SITE_CTA } from "../src/brand.ts";
 import type { Lesson } from "../src/types.ts";
 import { marker } from "./marker.ts";
 import { renderLesson } from "./render-lib.ts";
@@ -80,8 +80,8 @@ export const buildCaption = (lesson: Lesson) => {
       marker(lesson),
       "",
       "🤔 Brilliant (!!) or blunder (??)? Comment your answer 👇",
-      "💬 I reply to every answer. No spoilers!",
       "📩 Send this to a friend and test them",
+      ...(SITE_CTA ? ["", `🤖 Train with an AI chess coach: ${SITE} (link in bio)`] : []),
       "",
       `Follow @${HANDLE} for a new chess puzzle and trap every day!`,
       "",
