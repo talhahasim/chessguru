@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-03 22:36 UTC — planlı inceleme (paylaşımı fallback cron yaptı)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #62 (03.12 22:21, Skandinav Ke2?? mat, **v2**, 15 dk) | 16 sn | 0 | 0 | – | – | – | – | – | – |
+| **Brilliant or Blunder #61** (03.12 15:37, 1.e4 g5 2.d4 f6?? mat, **v2 ilk**, ~7 saat) | 15 sn | 233 | **174** | 0 | 2 | 0 | 0 | 8,0 sn | **%52** |
+| Brilliant or Blunder #60 (02.12 22:39) | ~15 sn | 1683 | 1147 | 8 | 8 | 0 | 0 | 9,9 sn | – |
+
+37 takipçi (±0). 7 günde 39 profil ziyareti, 0 site tıklaması.
+
+**Paylaşım:** 16:47 cron'u gecikip 22:19'da çalıştı ve #62'yi 22:21'de paylaştı. 22:36 dispatch'i doğru şekilde atladı
+("0.3 h ago").
+
+**Teşhis:** v2'li ilk video #61 **bastırıldı**: 174 erişim, %52 izlenme. Aynı motifteki v1 mat quizleri #56 ve #58
+~1170 erişim ve %84–87 izlenme almıştı. Olası nedenler:
+(a) Instagram, platform dışına yönlendiren içeriği (ekranda/seste site adı, altyazıda "link in bio") geri planda tutuyor
+olabilir.
+(b) Geri sayım izleyiciyi tutmadı. Ancak ortalama 8,0 sn izlenme, geri sayımın başladığı ~6. saniyeden çok sonra değil;
+izleyici erken bırakıyor.
+(c) Rastgele bastırma: v1'de de ~5 videoda 1 oluyordu (#38, #41, #55, #59).
+Tek veri noktası olduğu için karar verilmedi.
+
+**Değişiklik:** yok. Kural gereği v2 en az 2 paylaşımda ölçülmeli; #62 de v2.
+
+**Sonraki adım (karar kuralı):** #62 de ~200'ün altında erişim alırsa, site CTA'sını videodan ve altyazıdan kaldır.
+YouTube açıklamasındaki link ve bio linki kalsın. Geri sayım kalsın ve ayrı test edilsin. #62 normal erişim alırsa
+(~1000+), #61 rastgele bastırma sayılır ve v2 devam eder.
+
+---
+
 ## 2026-12-03 15:36 UTC — planlı inceleme + paylaşım (zamanında)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | Toplam izlenme |
