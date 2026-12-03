@@ -10,6 +10,28 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-03 15:36 UTC — planlı inceleme + paylaşım (zamanında)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | Toplam izlenme |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #60 (02.12 22:39, Qxf7?? fil desteği yok, ~17 saat) | ~15 sn | 1680 | 1144 | 8 | 8 | 0 | 0 | 9,8 sn | 186 dk |
+| Brilliant or Blunder #59 (02.12 15:09, 1.d4 blunder) | 14 sn | 167 | 120 | 0 | 0 | 0 | 0 | 7,0 sn | 14 dk |
+
+37 takipçi (±0). 7 günde 39 profil ziyareti, 0 site tıklaması.
+
+**Teşhis:** #60 normal erişime döndü (1144) ama beğeni oranı düşük (7/1k; mat motifli #58'de 15/1k, #56'da 13/1k).
+"Taş kapma" tipi blunder'lar beğeni ve paylaşım getirmiyor, bu da önceki bulguyu doğruluyor. Bugün #61 (1.e4 g5 2.d4 f6??,
+mat motifi) **v2 formatıyla** paylaşıldı: geri sayımlı ikinci hook ve chessenpai.com CTA'sı.
+
+**Değişiklik:** yok. v2 değişikliği bugün 13:40'ta yapıldı ve henüz hiç ölçülmedi; kural gereği en az 2 paylaşım bekleniyor.
+Kuyruğa 1.e4 + ≤ 3 hamle + mat motifli iki quiz eklendi (Stockfish doğruladı, kapaklar kontrol edildi):
+#63 `quiz-qf3-nd4` (1.e4 e5 2.Bc4 Nc6 3.Qf3 Nd4?? 4.Qxf7#) ve #64 `quiz-f5-g5` (1.e4 f5 2.exf5 g5?? 3.Qh5#).
+
+**Sonraki hipotez:** v2'li #61 ve #62'nin izlenme oranı, önceki 1.e4 mat quizleriyle (%84–87) aynı kalmalı. Profil
+ziyareti ve site tıklaması artmalı (bio linki eklendiyse).
+
+---
+
 ## 2026-12-03 13:40 UTC — kullanıcı isteği: v2 quiz formatı + chessenpai.com yönlendirmesi
 
 Kullanıcının hedefi: izlenmeyi ~1500–1900 tavanından 10k+'ya çıkarmak ve izleyiciyi chessenpai.com'a (AI koç) yönlendirmek.
