@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-04 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #63** (04.12 15:41, Qf3 Nd4?? mat, geri sayım var, site yok, ~7 saat) | 15 sn | **0** | **0** | 0 | 0 | 0 | 0 | – | – |
+| Brilliant or Blunder #62 (03.12 22:21, v2) | 16 sn | 310 | 233 | 1 | 1 | 0 | 0 | 13,4 sn | %84 |
+| Brilliant or Blunder #61 (03.12 15:37, v2) | 15 sn | 268 | 199 | 0 | 3 | 0 | 0 | 8,1 sn | %54 |
+
+38 takipçi (±0). 7 günde 28 profil ziyareti, 0 site tıklaması.
+
+**Paylaşım:** #64 `quiz-f5-g5` → https://www.instagram.com/reel/DgiyyfYBNEQ/
+
+**Teşhis:** #63, 7 saat sonra **0 izlenme ve 0 erişim** gösteriyor. Bu daha önce hiç görülmedi: bastırılan videolar bile
+7 saatte ~120 erişim alıyordu. Ya Insights verisi gecikti ya da hesap/Reel öneri dışı kaldı. Üç video üst üste düşük
+erişim aldı (#61, #62, #63). Hesap durumunun kontrol edilmesi gerekiyor: Instagram → Ayarlar → Hesap durumu → "İçeriğin
+önerilebilir mi?" (kullanıcıdan istendi). Geri sayım tek ortak değişken değil, çünkü #63'te site adı yoktu.
+
+**Değişiklik:** yok. Site adını kaldırma değişikliği yalnızca 1 paylaşımda (#63) test edildi ve o videonun verisi
+şüpheli (0).
+
+**Sonraki adım:** 05.12 15:35'te #63 ve #64'ün verisine bak.
+- #63 hâlâ 0 ise: Reel'in yayın durumu veya hesap kısıtlaması var demektir; kullanıcıya hesap durumunu sor.
+- #63 ve #64 ~1000 erişim alırsa: sebep site adıydı.
+- ~200'de kalırsa: geri sayımı da kaldırıp tam v1'e dön.
+Kuyrukta yalnızca #65 var; 05.12 15:35 incelemesinde yeni quiz ekle. Konu çeşitliliği gerekiyor: #63 ve #65 de f7 matı.
+
+---
+
 ## 2026-12-04 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
