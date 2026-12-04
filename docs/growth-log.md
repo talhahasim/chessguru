@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-04 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #62** (03.12 22:21, Skandinav Ke2?? mat, **v2**, ~17 saat) | 16 sn | 297 | **225** | 1 | 1 | 0 | 0 | 13,5 sn | **%86** |
+| **Brilliant or Blunder #61** (03.12 15:37, 1.e4 g5 2.d4 f6?? mat, **v2**, ~24 saat) | 15 sn | 268 | **197** | 0 | 3 | 0 | 0 | 8,2 sn | %53 |
+| Brilliant or Blunder #60 (02.12 22:39, v1) | ~15 sn | 1684 | 1147 | 8 | 8 | 0 | 0 | 9,9 sn | – |
+
+38 takipçi (+1). 7 günde 28 profil ziyareti, 0 site tıklaması.
+
+**Teşhis:** v2'li iki video da bastırıldı (197 ve 225 erişim; v1 mat quizleri ~1150). #62 **%86 izlenmesine rağmen**
+dağıtılmadı. Yani sorun izleyici tutma değil, dağıtım. Bu iki videoda v1'den farklı olan şey, videoda (ekran + ses) ve
+altyazıda site adının geçmesi ("chessenpai.com", "link in bio"). Instagram, izleyiciyi uygulama dışına gönderen
+Reels'i daha az öneriyor gibi görünüyor. Geri sayım ise #62'de izleyiciyi iyi tutmuş görünüyor (%86).
+
+**Değişiklik (tek değişken, dünkü karar kuralı):** site adı Reels'ten kaldırıldı. Yeni `SITE_IN_REELS = false`: outro
+"I reply to every answer"a döndü, seslendirme v1 CTA'sına döndü, altyazıdan site satırı çıktı. **Geri sayım kaldı.**
+YouTube açıklamasındaki UTM'li link kaldı (`SITE_CTA`). Siteye yönlendirme Instagram'da artık yalnızca bio linkinden
+yapılacak. Not: "I reply to every answer" sözü, Meta uygulaması Live moda geçip yorum botu çalışana kadar tutulamıyor.
+
+**Sonraki hipotez:** #63 ve #64 (geri sayım var, site yok) yeniden ~1000+ erişim almalı. Alırsa neden site adıydı,
+geri sayım kalır. Yine ~200'de kalırsa geri sayımı da kaldır.
+
+---
+
 ## 2026-12-03 22:36 UTC — planlı inceleme (paylaşımı fallback cron yaptı)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

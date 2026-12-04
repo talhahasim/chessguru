@@ -3,7 +3,7 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import { theme } from "../theme";
 import type { Lesson } from "../types";
 import { LESSONS } from "../lessons";
-import { GUIDE_CTA, GUIDE_NAME, SITE, SITE_CTA } from "../brand";
+import { GUIDE_CTA, GUIDE_NAME, SITE, SITE_IN_REELS } from "../brand";
 import { fontFamily } from "../fonts";
 import { RichText } from "./Caption";
 import { CLASS_INFO } from "../lib/classes";
@@ -412,7 +412,7 @@ const QuizOutro: React.FC<{ start: number; ctaAt: number; width: number }> = ({ 
           transform: `scale(${0.8 + 0.2 * cta})`,
         }}
       >
-        {SITE_CTA ? (
+        {SITE_IN_REELS ? (
           <div style={{ fontFamily, fontWeight: 800, fontSize: 34, color: theme.textMuted, flex: 1, lineHeight: 1.25 }}>
             AI chess coach:
             <br />

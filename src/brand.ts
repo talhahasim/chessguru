@@ -12,6 +12,12 @@ export const GUIDE_NAME = "30 traps + how to stop them";
 /** Our site (AI chess coach). Quiz videos end with it on screen + in the voice, captions point to the bio link. */
 export const SITE = "chessenpai.com";
 export const SITE_CTA = true;
+/**
+ * Site name on screen / in the voice / in the IG caption of quiz Reels. OFF: the first two Reels with it (#61, #62,
+ * Dec 3) were held at ~200 reach (v1 quizzes ~1150) although #62 was watched 86%: Instagram seems to hold back Reels
+ * that send viewers off the app. The site stays in the YouTube descriptions (SITE_CTA) and the IG bio.
+ */
+export const SITE_IN_REELS = false;
 /** Site link with UTM tags, so visits from each platform show up separately in the site's analytics. */
 export const siteUrl = (source: "instagram" | "youtube", campaign: string) =>
   `https://${SITE}/?utm_source=${source}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;
