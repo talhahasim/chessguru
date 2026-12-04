@@ -30,6 +30,9 @@ Reels'i daha az öneriyor gibi görünüyor. Geri sayım ise #62'de izleyiciyi i
 YouTube açıklamasındaki UTM'li link kaldı (`SITE_CTA`). Siteye yönlendirme Instagram'da artık yalnızca bio linkinden
 yapılacak. Not: "I reply to every answer" sözü, Meta uygulaması Live moda geçip yorum botu çalışana kadar tutulamıyor.
 
+**Paylaşım:** #63 `quiz-qf3-nd4` (site adı yok, geri sayım var) → https://www.instagram.com/reel/DgiDJp_hK2H/
+Kuyruğa #65 `quiz-copycat-nf6` eklendi (1.e4 e5 2.Bc4 Bc5 3.Qh5 Nf6?? 4.Qxf7#; Stockfish doğruladı, kapak kontrol edildi).
+
 **Sonraki hipotez:** #63 ve #64 (geri sayım var, site yok) yeniden ~1000+ erişim almalı. Alırsa neden site adıydı,
 geri sayım kalır. Yine ~200'de kalırsa geri sayımı da kaldır.
 

@@ -1018,6 +1018,22 @@ export const quizF5G5: Lesson = {
   takeaways: [],
 };
 
+export const quizCopycatNf6: Lesson = {
+  id: "quiz-copycat-nf6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #65",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Black *copies* White!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "Bc5", "Qh5"], say: "Black copies every move. Then White's *queen* comes out." },
+    { moves: ["Nf6"], say: "Knight attacks the queen. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1082,4 +1098,5 @@ export const QUIZZES: Lesson[] = [
   quizScandiKe2,
   quizQf3Nd4,
   quizF5G5,
+  quizCopycatNf6,
 ];
