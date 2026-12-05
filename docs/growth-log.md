@@ -10,6 +10,35 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-05 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #64** (04.12 22:37, 1.e4 f5 2.exf5 g5?? mat, geri sayım, site yok, ~17 saat) | 14 sn | 468 | **309** | 6 | 4 | 1 | 0 | **16,8 sn** | **%120** |
+| Brilliant or Blunder #63 (04.12 15:41, ~24 saat) | 15 sn | **0** | **0** | 0 | 0 | 0 | 0 | – | – |
+| Brilliant or Blunder #62 (03.12 22:21) | 16 sn | 310 | 233 | 1 | 1 | 0 | 0 | 13,4 sn | %84 |
+
+38 takipçi (±0). 7 günde 18 profil ziyareti (önceki hafta 39), 0 site tıklaması.
+
+**Paylaşım:** #65 `quiz-copycat-nf6` → https://www.instagram.com/reel/DgknmmBRfS9/
+
+**Teşhis:** #64 hesabın şimdiye kadarki **en iyi etkileşim oranlarını** aldı: ortalama izlenme videonun uzunluğunu
+aşıyor (%120, izleyiciler tekrar izliyor), 1000 erişim başına 19 beğeni ve 3 paylaşım. Buna rağmen erişim yalnızca 309
+(v1 dönemi ~1150). Yani **sorun içerikte ya da geri sayımda değil.** 3 Aralık'tan beri hesap düzeyinde bir dağıtım
+düşüşü var: #61, #62, #64 ~200–300 erişim aldı, #63 hiç gösterilmedi (24 saatte 0).
+Olası neden: 3 Aralık'taki iki Reel'de site adının geçmesi hesabı bir süreliğine "önerilemez" duruma soktu, ya da #63
+yayınlanırken bir sorun oldu. Dünkü karar kuralı ("~200'de kalırsa geri sayımı kaldır") bu yüzden **uygulanmadı**:
+geri sayımlı #64'ün izlenmesi rekor, yani kaldırmak yanlış değişkeni değiştirmek olur.
+
+**Değişiklik:** yok. İçerik değişkeni değil, hesap durumu sorunu var. Kullanıcıdan Instagram → Ayarlar → Hesap durumu
+kontrolü ve #63'ün profilde oynatılıp oynatılmadığına bakması istendi. Kuyruğa farklı motifli #66 `quiz-greedy-nxf7`
+eklendi (1.e4 e5 2.Nf3 Bc5 3.Nxe5 Qh4 4.Nxf7?? Qxf2#; bu kez Siyah mat ediyor). Stockfish doğruladı, kapak kontrol edildi.
+
+**Sonraki hipotez:** dağıtım düşüşü geçiciyse #65 ve #66'nın erişimi kademeli olarak ~1000'e dönmeli. 3 paylaşım daha
+~300'de kalırsa sorun kalıcı demektir; kullanıcının hesap durumu ekranını kontrol etmesi şart.
+
+---
+
 ## 2026-12-04 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

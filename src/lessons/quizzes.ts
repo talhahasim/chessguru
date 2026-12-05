@@ -1034,6 +1034,22 @@ export const quizCopycatNf6: Lesson = {
   takeaways: [],
 };
 
+export const quizGreedyNxf7: Lesson = {
+  id: "quiz-greedy-nxf7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #66",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Grab the *f7* pawn?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Bc5", "Nxe5", "Qh4"], say: "White takes a pawn. Black's *queen* jumps out." },
+    { moves: ["Nxf7"], say: "Knight takes f7 and hits the rook. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1099,4 +1115,5 @@ export const QUIZZES: Lesson[] = [
   quizQf3Nd4,
   quizF5G5,
   quizCopycatNf6,
+  quizGreedyNxf7,
 ];

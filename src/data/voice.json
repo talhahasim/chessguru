@@ -2453,6 +2453,28 @@
     "file": "voice/quiz-copycat-nf6/cta-770325e1.mp3",
     "seconds": 3.615
    }
+  },
+  "quiz-greedy-nxf7": {
+   "hook": {
+    "text": "Grab the f7 pawn? Brilliant or blunder?",
+    "file": "voice/quiz-greedy-nxf7/hook-ae9e4303.mp3",
+    "seconds": 2.619
+   },
+   "step-0": {
+    "text": "White takes a pawn. Black's queen jumps out.",
+    "file": "voice/quiz-greedy-nxf7/step-0-6180b34d.mp3",
+    "seconds": 2.451
+   },
+   "step-1": {
+    "text": "Knight takes f7 and hits the rook. Brilliant... Or blunder?",
+    "file": "voice/quiz-greedy-nxf7/step-1-c21b7fed.mp3",
+    "seconds": 3.55
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer. I reply to everyone!",
+    "file": "voice/quiz-greedy-nxf7/cta-770325e1.mp3",
+    "seconds": 3.615
+   }
   }
  }
 }
