@@ -10,6 +10,35 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-05 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #65 (05.12 15:38, copycat Nf6?? mat, ~7 saat) | 15 sn | 171 | **136** | 0 | 1 | 0 | 0 | 7,2 sn | %48 |
+| Brilliant or Blunder #64 (04.12 22:37, ~24 saat) | 14 sn | 469 | 310 | 6 | 4 | 1 | 0 | 16,7 sn | %120 |
+| Brilliant or Blunder #63 (04.12 15:41, ~31 saat) | 15 sn | 0 | 1 | 0 | 0 | 0 | 0 | – | – |
+
+38 takipçi (±0). 7 günde 20 profil ziyareti, 0 site tıklaması.
+
+**Paylaşım:** #66 `quiz-greedy-nxf7` → https://www.instagram.com/reel/DglXld7NJPO/
+
+**Teşhis:** Dağıtım düşüşü sürüyor. 3 Aralık'tan beri 5 videonun hiçbiri 310 erişimi geçmedi (v1 dönemi ~1150). #64 yeni
+bir gün almadı (24 saatte 310). #65'in 7 saatteki %48 izlenmesi, düşük erişimli küçük ve soğuk bir kitleden geliyor;
+içerik sinyali olarak güvenilir değil. #63 hâlâ 1 erişimde: bu Reel fiilen gösterilmiyor.
+
+**Değişiklik:** yok (hesap düzeyinde sorun; içerik değişkeni test edilemez). Kuyruğa #67 `quiz-kick-queen-nf3` eklendi
+(1.e4 e5 2.Bc4 Bc5 3.d3 Qh4 4.Nf3?? Qxf2#). Kapak kontrol edildi.
+Denenen `quiz-damiano-ke7` (4.Qh5+ Ke7) **elendi**: Stockfish'e göre 4...Ke7 en iyi hamle. 5.Qxe5+ mat değil (Kf7),
+asıl kayıp hamle 3...fxe5'ti.
+
+**Sonraki adım:** kuyrukta yalnızca #67 var (06.12 15:35). 06.12 15:35'te yeni quiz ekle. Dağıtım düşüşü 06.12'de
+de sürerse kullanıcıya şunları öner:
+- (a) Instagram'da Hesap durumu ekranını kontrol etmek;
+- (b) #63'ü arşivlemek veya silmek;
+- (c) 1–2 gün paylaşıma ara vermek (`POSTING_PAUSED=true`). Bu son madde kullanıcının kararı.
+
+---
+
 ## 2026-12-05 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
