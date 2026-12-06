@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-06 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #66 (05.12 22:37, greedy Nxf7?? Qxf2#, ~17 saat) | 16 sn | 177 | **141** | 0 | 2 | 0 | 0 | 7,9 sn | %49 |
+| Brilliant or Blunder #65 (05.12 15:38, ~24 saat) | 15 sn | 173 | **138** | 0 | 1 | 0 | 0 | 7,1 sn | %47 |
+| Brilliant or Blunder #64 (04.12 22:37) | 14 sn | 469 | 310 | 6 | 4 | 1 | 0 | 16,7 sn | %120 |
+
+38 takipçi (±0). 7 günde 16 profil ziyareti, 128 etkileşen hesap (önceki hafta 184).
+
+**Paylaşım:** #67 `quiz-kick-queen-nf3` → https://www.instagram.com/reel/DgnMSVFh6s1/
+
+**Teşhis:** Dağıtım düşüşü 4. gününde ve derinleşiyor: #65 ve #66 ~140 erişimde kaldı. Bu, 2 Aralık öncesindeki
+"bastırılmış video" seviyesi (~120). Yani artık **her video** bastırılmış videolar gibi dağıtılıyor. İzlenme oranı
+%47–49; v1 döneminde bastırılan videolar da %39–63 almıştı, yani soğuk ve küçük bir kitle.
+İçerik tarafındaki son değişiklik (site adının çıkarılması) 4 paylaşımda test edildi ama hiçbir iyileşme yok. Site adı
+bir tetikleyici olduysa bile etkisi kalıcı oldu.
+
+**Değişiklik:** yok. Geriye kalan tek içerik farkı geri sayım; onu kaldırmak #64'ün %120 izlenmesine rağmen veriye
+aykırı olur. Sorun hesap düzeyinde.
+Kuyruğa #68 `quiz-d6-qh5-nf6` eklendi (1.e4 e5 2.Bc4 d6 3.Qh5 Nf6?? 4.Qxf7#). Denenen `quiz-bc5-nc3-qf6` elendi:
+4.Nf3 f-hattını kapatıyor, blunder değil.
+
+**Kullanıcıya önerilenler (karar onun):**
+- (a) Hesap durumu kontrolü;
+- (b) #63'ü arşivlemek;
+- (c) paylaşım sıklığını geçici olarak günde 1'e indirmek ya da 2–3 gün ara vermek.
+
+---
+
 ## 2026-12-05 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

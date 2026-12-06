@@ -1066,6 +1066,22 @@ export const quizKickQueenNf3: Lesson = {
   takeaways: [],
 };
 
+export const quizCopyQh5Nf6: Lesson = {
+  id: "quiz-d6-qh5-nf6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #68",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Hit the *queen*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "d6", "Qh5"], say: "White's *queen* comes out to h5." },
+    { moves: ["Nf6"], say: "Knight to f6 attacks the queen. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1133,4 +1149,5 @@ export const QUIZZES: Lesson[] = [
   quizCopycatNf6,
   quizGreedyNxf7,
   quizKickQueenNf3,
+  quizCopyQh5Nf6,
 ];
