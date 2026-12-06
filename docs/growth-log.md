@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-06 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #67** (06.12 15:37, Nf3?? Qxf2#, ~7 saat) | 16 sn | 307 | **226** | 4 | 4 | 0 | 0 | 8,9 sn | %56 |
+| Brilliant or Blunder #66 (05.12 22:37, ~24 saat) | 16 sn | 177 | 141 | 0 | 2 | 0 | 0 | 7,9 sn | %49 |
+| Brilliant or Blunder #65 (05.12 15:38) | 15 sn | 173 | 138 | 0 | 1 | 0 | 0 | 7,1 sn | %47 |
+
+38 takipçi (±0). 7 günde 16 profil ziyareti.
+
+**Paylaşım:** #68 `quiz-d6-qh5-nf6` → https://www.instagram.com/reel/Dgn8ZQoPBVV/
+
+**Teşhis:** #67, 7 saatte 226 erişim aldı (#65 ve #66 aynı sürede ~135). 1000 erişim başına 18 beğeni ve 18 yorum.
+Küçük bir toparlanma işareti olabilir ama hâlâ v1'in (~1150) çok altında.
+
+**Değişiklik:** yok (hesap düzeyinde dağıtım sorunu sürüyor; kullanıcının kararını bekleyen öneriler growth-log'da).
+Kuyruğa #69 `quiz-center-ke7` eklendi (1.e4 e5 2.d4 exd4 3.Qxd4 Ke7?? 4.Qe5#; şah yürüyüşü motifi, #62 gibi).
+Kapak kontrol edildi.
+
+**Sonraki hipotez:** #67'nin toparlanması gerçekse #68 de 7 saatte ≥ 200 erişim almalı.
+
+---
+
 ## 2026-12-06 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
