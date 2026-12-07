@@ -81,7 +81,9 @@ The first frame of every video must be a finished cover that can be used as the 
 - `SITE` / `SITE_CTA` / `SITE_IN_REELS` / `siteUrl()` in `src/brand.ts`. YouTube Shorts descriptions carry a clickable
   UTM link (`SITE_CTA`). The site in the Reel itself (outro + voice + IG caption, `SITE_IN_REELS`) is OFF: the two
   Reels with it (#61, #62) were held at ~200 reach vs ~1150, although #62 was watched 86%. Don't turn it back on
-  without a deliberate test; send Instagram viewers to the site via the bio link. Quizzes also show a
+  without a deliberate test; send Instagram viewers to the site via the bio link. Instead, quiz Reels carry a link-free
+  CTA "Want an AI chess coach? Tap my profile" (outro + voice + caption, `PROFILE_CTA`, user's request Dec 7).
+  Once the Meta app can read comments, the planned upgrade is "Comment COACH" → link by DM (`reply-comments.ts`). Quizzes also show a
   "3·2·1 DECIDE NOW!" countdown after the question move (`DecideCountdown`, second hook, never hints at the answer).
 - Per-Reel reposts / follows / profile visits and a per-second retention curve are NOT in the Instagram API;
   `stats.ts` reports total watch time, per-1k-reach rates and account-level profile views / link taps.

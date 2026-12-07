@@ -10,6 +10,25 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-07 — kullanıcı isteği: linksiz site CTA'sı ("Tap my profile")
+
+Kullanıcı, videoların sonunda bir CTA olmasını istiyor ("videolar düz olunca izleyip geçiyorlar"). Ancak link veya site
+adı videoya girmemeli. Yorum botu hâlâ hiçbir yorumu okuyamıyor (tüm Reels için "0 comments"; Meta uygulaması
+Development modunda). Bu yüzden "Comment COACH → DM" henüz çalışamaz.
+
+**Değişiklik (#69'dan itibaren):** `PROFILE_CTA = true`.
+- **Outro:** "I reply to every answer" yerine "Want an AI chess coach? / Tap my profile 👆". Eski söz zaten tutulamıyordu.
+- **Seslendirme:** "...Comment your answer! Want an AI chess coach? Tap my profile."
+- **Altyazı:** "🤖 Want an AI chess coach? Tap @checksmatedaily".
+
+URL ve site adı yok; siteye geçiş yalnızca bio linkinden olur.
+
+**Ölçüm:** profil ziyaretleri (7 günde 16) ve bio link tıklamaları (`profile_links_taps`, şu an 0) artmalı. Erişim de
+izlenmeli: bu CTA da erişimi düşürürse kaldırılır.
+**Sonraki adım:** Meta uygulaması Live moda geçince "Comment COACH" → DM ile link akışı kurulacak.
+
+---
+
 ## 2026-12-06 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

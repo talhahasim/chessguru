@@ -1,4 +1,4 @@
-import { GUIDE_CTA, SITE_IN_REELS } from "../brand";
+import { GUIDE_CTA, PROFILE_CTA, SITE_IN_REELS } from "../brand";
 import { LESSONS } from "../lessons";
 import type { Lesson } from "../types";
 
@@ -45,7 +45,9 @@ export const narrationSegments = (lesson: Lesson): NarrationSegment[] => [
       lesson.kind === "quiz"
         ? SITE_IN_REELS
           ? "Brilliant or blunder? Comment your answer! Want an AI chess coach? chess senpai dot com."
-          : "Brilliant or blunder? Comment your answer. I reply to everyone!"
+          : PROFILE_CTA
+            ? "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile."
+            : "Brilliant or blunder? Comment your answer. I reply to everyone!"
         : GUIDE_CTA
           ? lesson.kind === "defense"
             ? "Comment traps and I'll send you a free PDF with 30 traps and their defenses!"

@@ -18,6 +18,11 @@ export const SITE_CTA = true;
  * that send viewers off the app. The site stays in the YouTube descriptions (SITE_CTA) and the IG bio.
  */
 export const SITE_IN_REELS = false;
+/**
+ * Link-free call to action in quiz Reels: "Want an AI chess coach? Tap my profile" (outro + voice + caption).
+ * No URL or site name, so the Reel doesn't send viewers off the app; the profile's bio link does that.
+ */
+export const PROFILE_CTA = true;
 /** Site link with UTM tags, so visits from each platform show up separately in the site's analytics. */
 export const siteUrl = (source: "instagram" | "youtube", campaign: string) =>
   `https://${SITE}/?utm_source=${source}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;
