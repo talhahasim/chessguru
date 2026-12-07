@@ -10,6 +10,28 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-07 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #69 (07.12 15:49, Qxd4 Ke7?? mat, **ilk "Tap my profile" CTA'lı**, ~7 saat) | 16 sn | 167 | **129** | 0 | 1 | 0 | 0 | 8,3 sn | %53 |
+| Brilliant or Blunder #68 (06.12 22:37, ~24 saat) | ~16 sn | 450 | 320 | 5 | 3 | 0 | 0 | 9,6 sn | ~%60 |
+| Brilliant or Blunder #67 (06.12 15:37, 7 saatte 226) | ~16 sn | 438 | 303 | 6 | 4 | 0 | 0 | 10,1 sn | ~%63 |
+
+38 takipçi (±0). 7 günde 12 profil ziyareti, 0 bio link tıklaması.
+
+**Paylaşım:** #70 `quiz-kg-fxe5` (CTA'lı) → https://www.instagram.com/reel/DgqhMkXOyaU/
+
+**Teşhis:** #69, 7 saatte 129 erişim aldı (#67 aynı sürede 226). CTA'lı ilk video zayıf başladı. Tek veri noktası:
+#61, #65 ve #66 da CTA'sız bu seviyede kalmıştı, ve #69'un konusu (garip bir şah hamlesi) da etkili olabilir.
+
+**Değişiklik:** yok. Kural gereği CTA en az 2 paylaşımda ölçülür; #70 de CTA'lı.
+**Karar kuralı:** #70 de 7 saatte ≤ 150 erişim alırsa ve CTA'sız #67–68 seviyesine (~300) çıkamazsa `PROFILE_CTA`
+kapatılır (CTA olarak "I reply to every answer" yerine nötr bir "Follow for daily puzzles" konur). Kuyrukta #71 var;
+08.12 15:35'te yeni quiz ekle.
+
+---
+
 ## 2026-12-07 15:36 UTC — planlı inceleme + paylaşım (ilk deneme zaman aşımı, ikinci deneme başarılı)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
