@@ -1098,6 +1098,38 @@ export const quizCenterKe7: Lesson = {
   takeaways: [],
 };
 
+export const quizKgFxe5: Lesson = {
+  id: "quiz-kg-fxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #70",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Free *pawn* on e5?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "f4", "Bc5"], say: "White offers a pawn. Black's *bishop* comes out." },
+    { moves: ["fxe5"], say: "Pawn takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizQh5G6: Lesson = {
+  id: "quiz-qh5-g6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #71",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Stop the *queen*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Qh5"], say: "White's *queen* comes out on move two." },
+    { moves: ["g6"], say: "Pawn to g6 attacks the queen. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1167,4 +1199,6 @@ export const QUIZZES: Lesson[] = [
   quizKickQueenNf3,
   quizCopyQh5Nf6,
   quizCenterKe7,
+  quizKgFxe5,
+  quizQh5G6,
 ];

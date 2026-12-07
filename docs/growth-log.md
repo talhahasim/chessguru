@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-07 15:36 UTC — planlı inceleme + paylaşım (ilk deneme zaman aşımı, ikinci deneme başarılı)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #68** (06.12 22:37, d6 Qh5 Nf6?? mat, ~17 saat) | ~16 sn | 450 | **320** | 5 | 3 | 0 | 0 | 9,6 sn | ~%60 |
+| **Brilliant or Blunder #67** (06.12 15:37, Nf3?? Qxf2#, ~24 saat) | ~16 sn | 438 | **303** | 6 | 4 | 0 | 0 | 10,1 sn | ~%63 |
+| Brilliant or Blunder #66 (05.12 22:37) | 16 sn | 177 | 141 | 0 | 2 | 0 | 0 | 7,9 sn | %49 |
+
+38 takipçi (±0). 7 günde 12 profil ziyareti, 0 bio link tıklaması.
+
+**Paylaşım:** #69 `quiz-center-ke7` (ilk "Tap my profile" CTA'lı video) → https://www.instagram.com/reel/DgpyeQiBwJi/
+İlk dispatch'te Instagram videoyu 10 dakikada işleyemedi ("Timed out waiting for Instagram to process the video").
+Container yayınlanmadı ve Supabase temizlendi. İkinci dispatch hemen başarılı oldu. Geçici Instagram sorunuydu.
+
+**Teşhis:** Kademeli toparlanma var: #65 ve #66 ~140, #67 ve #68 ~300–320 erişim. 1000 erişim başına 16–20 beğeni.
+Henüz v1'in ~1150 seviyesinden uzak, ama yön doğru.
+
+**Değişiklik:** yok. "Tap my profile" CTA'sı (07.12, kullanıcı isteği) bu paylaşımla ilk kez ölçülmeye başlıyor.
+Kuyruğa iki quiz eklendi (Stockfish doğruladı, kapaklar kontrol edildi):
+- #70 `quiz-kg-fxe5` (1.e4 e5 2.f4 Bc5 3.fxe5?? Qh4+, Şah Gambiti);
+- #71 `quiz-qh5-g6` (1.e4 e5 2.Qh5 g6?? 3.Qxe5+ çatal).
+
+**Sonraki hipotez:** #69 ve #70'te CTA'ya rağmen erişim ≥ 300 kalmalı; profil ziyaretleri ve bio tıklamaları artmalı
+(bio linki eklendiyse).
+
+---
+
 ## 2026-12-07 — kullanıcı isteği: linksiz site CTA'sı ("Tap my profile")
 
 Kullanıcı, videoların sonunda bir CTA olmasını istiyor ("videolar düz olunca izleyip geçiyorlar"). Ancak link veya site

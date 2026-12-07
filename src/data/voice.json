@@ -2541,6 +2541,50 @@
     "file": "voice/quiz-center-ke7/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-kg-fxe5": {
+   "hook": {
+    "text": "Free pawn on e5? Brilliant or blunder?",
+    "file": "voice/quiz-kg-fxe5/hook-41e20dbf.mp3",
+    "seconds": 2.535
+   },
+   "step-0": {
+    "text": "White offers a pawn. Black's bishop comes out.",
+    "file": "voice/quiz-kg-fxe5/step-0-5deb6db4.mp3",
+    "seconds": 2.608
+   },
+   "step-1": {
+    "text": "Pawn takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-kg-fxe5/step-1-c694a7a1.mp3",
+    "seconds": 2.685
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-kg-fxe5/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-qh5-g6": {
+   "hook": {
+    "text": "Stop the queen! Brilliant or blunder?",
+    "file": "voice/quiz-qh5-g6/hook-bcd49a32.mp3",
+    "seconds": 2.078
+   },
+   "step-0": {
+    "text": "White's queen comes out on move two.",
+    "file": "voice/quiz-qh5-g6/step-0-410c0d09.mp3",
+    "seconds": 1.714
+   },
+   "step-1": {
+    "text": "Pawn to g6 attacks the queen. Brilliant... Or blunder?",
+    "file": "voice/quiz-qh5-g6/step-1-2e1d5409.mp3",
+    "seconds": 3.436
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-qh5-g6/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }
