@@ -10,6 +10,27 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-08 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #71** (08.12 15:39, Qh5 g6?? çatal, CTA'lı, ~7 saat) | 16 sn | 269 | **195** | 4 | 2 | 0 | 0 | 10,0 sn | %63 |
+| Brilliant or Blunder #70 (07.12 22:38, ~24 saat) | 16 sn | 322 | 254 | 1 | 1 | 0 | 0 | 8,6 sn | %54 |
+| Brilliant or Blunder #69 (07.12 15:49) | 16 sn | 167 | 130 | 0 | 1 | 0 | 0 | 8,3 sn | %53 |
+
+37 takipçi (−1). 7 günde 11 profil ziyareti, 0 bio link tıklaması.
+
+**Paylaşım:** #72 `quiz-ruy-nd4-nxe5` → https://www.instagram.com/reel/DgtF9JTRXzv/
+
+**Teşhis:** #71, 7 saatte 195 erişim aldı (#67 aynı sürede 226). 1000 erişim başına 20 beğeni ve %63 izlenme: CTA'lı
+videolar arasında en iyisi. Klasik ve tanıdık motif (Qh5'e g6 ile saldırmak) yine işe yaradı. Şah Gambiti ve garip şah
+hamlesi zayıf kalmıştı. Dağıtım ~200–300 seviyesinde sabitlendi.
+
+**Değişiklik:** yok (CTA'nın etkisi bio linki eklenene kadar ölçülemez; içerik formülü aynı). Kuyrukta #73 var
+(09.12 15:35); 09.12 15:35'te yeni quiz ekle.
+
+---
+
 ## 2026-12-08 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
