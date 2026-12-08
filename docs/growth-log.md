@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-08 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #70 (07.12 22:38, Şah Gambiti fxe5??, CTA'lı, ~17 saat) | 16 sn | 300 | **238** | 1 | 0 | 0 | 0 | 8,6 sn | %54 |
+| Brilliant or Blunder #69 (07.12 15:49, CTA'lı, ~24 saat) | 16 sn | 167 | 130 | 0 | 1 | 0 | 0 | 8,3 sn | %53 |
+| Brilliant or Blunder #68 (06.12 22:37, CTA'sız) | ~16 sn | 450 | 320 | 5 | 3 | 0 | 0 | 9,6 sn | ~%60 |
+
+38 takipçi (±0). 7 günde 11 profil ziyareti, **0 bio link tıklaması**, 60 etkileşen hesap (önceki hafta 115).
+
+**Paylaşım:** #71 `quiz-qh5-g6` → https://www.instagram.com/reel/DgsWIBvopEq/
+
+**Teşhis:** #70, karar kuralının eşiğinin (≤ 150) üstünde kaldı: 238 erişim, CTA'sız #67–68'e (~300–320) yakın. Ama
+CTA'nın hedefi tutmuyor: profil ziyaretleri artmadı (11), bio tıklaması 0. Büyük olasılıkla bio'da hâlâ link yok.
+CTA'lı iki videonun beğeni oranı düşük (#69: 0, #70: 4/1k; CTA'sız #67–68: 16–20/1k). Bu konuyla da ilgili olabilir:
+Şah Gambiti ve garip bir şah hamlesi.
+
+**Değişiklik:** yok. Karar kuralı tetiklenmedi. CTA, bio linki eklenene kadar ölçülemez; kullanıcıya tekrar
+hatırlatılacak.
+Kuyruğa iki quiz eklendi (Stockfish doğruladı, kapaklar kontrol edildi):
+- #72 `quiz-ruy-nd4-nxe5` (1.e4 e5 2.Nf3 Nc6 3.Bb5 Nd4 4.Nxe5?? Qg5);
+- #73 `quiz-italian-nxc2` (3.Bc4 Nd4 4.Nxe5 Nxc2+??).
+
+**Sonraki hipotez:** #71 (Qh5 g6?? çatalı) ≥ 250 erişim alırsa toparlanma sürüyor demektir.
+
+---
+
 ## 2026-12-07 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

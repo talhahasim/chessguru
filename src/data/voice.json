@@ -2585,6 +2585,50 @@
     "file": "voice/quiz-qh5-g6/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-ruy-nd4-nxe5": {
+   "hook": {
+    "text": "A free pawn? Brilliant or blunder?",
+    "file": "voice/quiz-ruy-nd4-nxe5/hook-688c9e08.mp3",
+    "seconds": 1.966
+   },
+   "step-0": {
+    "text": "Black's knight jumps to d4.",
+    "file": "voice/quiz-ruy-nd4-nxe5/step-0-1cfddfcc.mp3",
+    "seconds": 1.58
+   },
+   "step-1": {
+    "text": "Knight takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-ruy-nd4-nxe5/step-1-a2b021c4.mp3",
+    "seconds": 2.625
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-ruy-nd4-nxe5/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-italian-nxc2": {
+   "hook": {
+    "text": "Grab with check! Brilliant or blunder?",
+    "file": "voice/quiz-italian-nxc2/hook-288db26e.mp3",
+    "seconds": 2.085
+   },
+   "step-0": {
+    "text": "White takes the e5 pawn.",
+    "file": "voice/quiz-italian-nxc2/step-0-532f73c6.mp3",
+    "seconds": 1.567
+   },
+   "step-1": {
+    "text": "Knight takes c2 with check. Brilliant... Or blunder?",
+    "file": "voice/quiz-italian-nxc2/step-1-06d36070.mp3",
+    "seconds": 2.877
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-italian-nxc2/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

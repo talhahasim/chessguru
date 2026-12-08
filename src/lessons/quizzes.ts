@@ -1130,6 +1130,38 @@ export const quizQh5G6: Lesson = {
   takeaways: [],
 };
 
+export const quizRuyNd4Nxe5: Lesson = {
+  id: "quiz-ruy-nd4-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #72",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["A free *pawn*?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nd4"], say: "Black's knight jumps to *d4*." },
+    { moves: ["Nxe5"], say: "Knight takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizItalianNxc2: Lesson = {
+  id: "quiz-italian-nxc2",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #73",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Grab with *check*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nd4", "Nxe5"], say: "White takes the *e5* pawn." },
+    { moves: ["Nxc2+"], say: "Knight takes c2 with check. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1201,4 +1233,6 @@ export const QUIZZES: Lesson[] = [
   quizCenterKe7,
   quizKgFxe5,
   quizQh5G6,
+  quizRuyNd4Nxe5,
+  quizItalianNxc2,
 ];
