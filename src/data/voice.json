@@ -2651,6 +2651,50 @@
     "file": "voice/quiz-qh5-nd4/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-bc5-qf3-nc6": {
+   "hook": {
+    "text": "Develop a piece! Brilliant or blunder?",
+    "file": "voice/quiz-bc5-qf3-nc6/hook-b802f7d6.mp3",
+    "seconds": 2.169
+   },
+   "step-0": {
+    "text": "Both bishops come out. White's queen jumps to f3.",
+    "file": "voice/quiz-bc5-qf3-nc6/step-0-0dfe67fa.mp3",
+    "seconds": 2.931
+   },
+   "step-1": {
+    "text": "Knight to c6. Brilliant... Or blunder?",
+    "file": "voice/quiz-bc5-qf3-nc6/step-1-7671e961.mp3",
+    "seconds": 2.416
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-bc5-qf3-nc6/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-d6-qf3-bg4": {
+   "hook": {
+    "text": "Bishop versus queen! Brilliant or blunder?",
+    "file": "voice/quiz-d6-qf3-bg4/hook-ccc07efd.mp3",
+    "seconds": 2.494
+   },
+   "step-0": {
+    "text": "White's queen comes out to f3.",
+    "file": "voice/quiz-d6-qf3-bg4/step-0-4376dae7.mp3",
+    "seconds": 1.762
+   },
+   "step-1": {
+    "text": "Bishop to g4 attacks the queen. Brilliant... Or blunder?",
+    "file": "voice/quiz-d6-qf3-bg4/step-1-ff330940.mp3",
+    "seconds": 3.547
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-d6-qf3-bg4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

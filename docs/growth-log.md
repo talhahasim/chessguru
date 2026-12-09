@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-09 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #73** (09.12 15:37, Italian Nxc2+, ~7 saat) | 17 sn | **1535** | **1100** | 6 | 7 | 0 | 1 | 9,8 sn | %57 |
+| Brilliant or Blunder #72 (08.12 22:37, ~24 saat) | 17 sn | 453 | 320 | 4 | 1 | 0 | 0 | 10,7 sn | %65 |
+| Brilliant or Blunder #71 (08.12 15:39) | 16 sn | 332 | 230 | 5 | 2 | 0 | 0 | 10,6 sn | %67 |
+
+37 takipçi (±0). 7 günde 9 profil ziyareti (önceki kontrolde 7), 0 bio link tıklaması.
+#73 toplam izlenme süresi ~184 dk (#72: ~58 dk).
+
+**Paylaşım:** #74 `quiz-qh5-nd4` → https://www.instagram.com/reel/Dgvq4ATBWzI/
+
+**Teşhis:** 3 Aralık'tan beri ilk kez bir Reel eski seviyeye döndü: #73 **1100 erişim** (3–4 kat). İçerikte değişiklik
+yoktu (PROFILE_CTA ve geri sayım aynı), yani hesap düzeyindeki baskı gevşiyor gibi görünüyor ya da konu (kale çatalı,
+şahla birlikte alma) daha geniş kitleye gitti. İzlenme oranı yüksek erişimde %57'ye düştü (geniş kitlede normal).
+Yorumlar 7'ye çıktı (quiz formatı çalışıyor). Tek veri noktası, bu yüzden değişiklik yok.
+
+**Değişiklik:** yok (bilerek; toparlanmayı bozmamak için en az 2 paylaşım daha aynı formatla izlenecek).
+
+**Kuyruk:** iki yeni quiz eklendi ve doğrulandı (Stockfish M1, tekrar kontrolü temiz, kapaklar 3:4 alanda):
+- #75 `quiz-bc5-qf3-nc6` — 1.e4 e5 2.Bc4 Bc5 3.Qf3 Nc6?? (Qxf7#), kanca "*Develop* a piece!"
+- #76 `quiz-d6-qf3-bg4` — 1.e4 e5 2.Bc4 d6 3.Qf3 Bg4?? (Qxf7#), kanca "Bishop vs *queen*!"
+
+**Sonraki karar:** #74 ve #75 de ~1000 civarında kalırsa hesap toparlanmış sayılır. PROFILE_CTA hâlâ bio linki olmadan
+profil ziyaretini artırmıyor; kullanıcı bio linkini eklemezse nötr "Follow for a daily chess puzzle" ile değiştirmek
+sıradaki tek değişken adayı.
+
+---
+
 ## 2026-12-09 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

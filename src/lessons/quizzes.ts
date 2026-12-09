@@ -1178,6 +1178,38 @@ export const quizQh5Nd4: Lesson = {
   takeaways: [],
 };
 
+export const quizQf3Nc6: Lesson = {
+  id: "quiz-bc5-qf3-nc6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #75",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["*Develop* a piece!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "Bc5", "Qf3"], say: "Both bishops come out. White's *queen* jumps to f3." },
+    { moves: ["Nc6"], say: "Knight to c6. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizQf3Bg4: Lesson = {
+  id: "quiz-d6-qf3-bg4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #76",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Bishop vs *queen*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "d6", "Qf3"], say: "White's *queen* comes out to f3." },
+    { moves: ["Bg4"], say: "Bishop to g4 attacks the queen. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1252,4 +1284,6 @@ export const QUIZZES: Lesson[] = [
   quizRuyNd4Nxe5,
   quizItalianNxc2,
   quizQh5Nd4,
+  quizQf3Nc6,
+  quizQf3Bg4,
 ];
