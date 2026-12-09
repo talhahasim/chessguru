@@ -2629,6 +2629,28 @@
     "file": "voice/quiz-italian-nxc2/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-qh5-nd4": {
+   "hook": {
+    "text": "Knight to d4! Brilliant or blunder?",
+    "file": "voice/quiz-qh5-nd4/hook-df7f64f5.mp3",
+    "seconds": 2.257
+   },
+   "step-0": {
+    "text": "White's queen jumps to h5.",
+    "file": "voice/quiz-qh5-nd4/step-0-55174ee7.mp3",
+    "seconds": 1.66
+   },
+   "step-1": {
+    "text": "Knight to d4 attacks c2. Brilliant... Or blunder?",
+    "file": "voice/quiz-qh5-nd4/step-1-52a8ed83.mp3",
+    "seconds": 3.245
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-qh5-nd4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

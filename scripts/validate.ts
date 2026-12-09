@@ -136,5 +136,17 @@ for (const lesson of LESSONS) {
     .join(" ");
   console.log(`✓ ${compositionId(lesson)}  ${line.moves.length} plies  ${secs.toFixed(1)}s\n    ${review}`);
 }
+// The same quiz twice (same position before the question + same question move) is duplicate content.
+// #38 repeated #25, #64 repeated #56 and #72 repeated #42 before this check existed; they were posted, so they are tolerated.
+const POSTED_DUPLICATES = new Set(["quiz-french-adv-nxd4", "quiz-f5-g5", "quiz-ruy-nd4-nxe5"]);
+const seenQuiz = new Map<string, string>();
+for (const lesson of LESSONS.filter((l) => l.kind === "quiz")) {
+  const line = replayLesson(lesson);
+  const last = line.moves[line.moves.length - 1];
+  const key = `${line.fens[line.fens.length - 2].split(" ").slice(0, 4).join(" ")} ${last.move.san}`;
+  const first = seenQuiz.get(key);
+  if (first && !POSTED_DUPLICATES.has(lesson.id)) err(lesson.id, `same quiz as ${first} (same position and question move)`);
+  if (!first) seenQuiz.set(key, lesson.id);
+}
 console.log(`\n${LESSONS.length} lessons, ${errors} errors, ${warnings} warnings (engine: ${a.engine}, depth ${a.depth})`);
 process.exit(errors ? 1 : 0);

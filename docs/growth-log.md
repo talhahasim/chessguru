@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-09 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #72** (08.12 22:37, Bb5 Nd4 Nxe5??, ~17 saat) | 17 sn | 444 | **310** | 4 | 1 | 0 | 0 | 10,9 sn | %66 |
+| Brilliant or Blunder #71 (08.12 15:39, Qh5 g6??, ~24 saat) | 16 sn | 328 | 228 | 5 | 2 | 0 | 0 | 10,6 sn | %67 |
+| Brilliant or Blunder #70 (07.12 22:38) | 16 sn | – | 256 | 1 | 1 | 0 | 0 | 8,6 sn | %54 |
+
+37 takipçi (±0). 7 günde 7 profil ziyareti, 0 bio link tıklaması.
+
+**Paylaşım:** #73 `quiz-italian-nxc2` → https://www.instagram.com/reel/Dgu6t9IhqDw/
+
+**Teşhis:** Erişim ~230–310 bandında sabit. İzlenme oranı toparlanıyor (%66–67). Profil ziyareti azalıyor (7):
+"Tap my profile" CTA'sı profil ziyaretini artırmadı.
+
+**Önemli bulgu (hata):** yeni yazılan tekrar kontrolü, aynı quiz'in (aynı pozisyon ve aynı soru hamlesi) daha önce
+paylaşıldığı üç vaka buldu: **#64 = #56**, **#72 = #42** ve **#38 = #25**. Hepsi farklı numara ve seslendirmeyle
+yeniden paylaşılmış. `npm run validate` artık tekrar eden bir quiz'i **hata** sayıyor; paylaşılmış üç video izin
+listesinde (`POSTED_DUPLICATES`).
+
+**Değişiklik:** yok (içerik). Kuyruğa #74 `quiz-qh5-nd4` eklendi (1.e4 e5 2.Bc4 Nc6 3.Qh5 Nd4?? 4.Qxf7#; tekrar kontrolünden
+geçti). Denenen `quiz-ng5-h6`, #32'nin tekrarıydı; elendi.
+
+**Sonraki adım:** CTA 5 paylaşımdır profil ziyaretini artırmıyor. Kullanıcı bio linkini eklemezse 10.12'de CTA'yı nötr
+bir "Follow for a daily chess puzzle" ile değiştirmeyi düşün (tek değişken).
+
+---
+
 ## 2026-12-08 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

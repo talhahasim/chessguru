@@ -1162,6 +1162,22 @@ export const quizItalianNxc2: Lesson = {
   takeaways: [],
 };
 
+export const quizQh5Nd4: Lesson = {
+  id: "quiz-qh5-nd4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #74",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Knight to *d4*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "Nc6", "Qh5"], say: "White's *queen* jumps to h5." },
+    { moves: ["Nd4"], say: "Knight to d4 attacks c2. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1235,4 +1251,5 @@ export const QUIZZES: Lesson[] = [
   quizQh5G6,
   quizRuyNd4Nxe5,
   quizItalianNxc2,
+  quizQh5Nd4,
 ];
