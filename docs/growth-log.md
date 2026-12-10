@@ -10,6 +10,37 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-10 22:36 UTC — planlı inceleme + paylaşım (+ boş kuyruk düzeltildi)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #75** (10.12 15:25, Bc5 Qf3 Nc6??, ~7 saat) | 16 sn | 183 | **136** | 3 | 2 | 0 | 0 | 9,2 sn | %57 |
+| Brilliant or Blunder #74 (09.12 22:38) | 17 sn | 250 | 198 | 2 | 1 | 0 | 0 | 8,2 sn | %49 |
+| Brilliant or Blunder #73 (09.12 15:37) | 17 sn | 1559 | 1114 | 6 | 9 | 0 | 1 | 9,8 sn | %57 |
+
+39 takipçi (+1). 7 günde 6 profil ziyareti, 0 bio link tıklaması, 70 etkileşen hesap.
+
+**Paylaşım:** #76 `quiz-d6-qf3-bg4` → https://www.instagram.com/reel/DgyPlYgi8Px/
+
+**Teşhis:** f7/Qf3 motifli quiz'ler (#74 198, #75 136) düşük kalmaya devam ediyor; yeni motifli #73 1114 idi.
+"Alışılmış Qxf7# quiz'leri doydu" hipotezi güçleniyor (2 veri noktası daha).
+
+**ACİL bulgu:** dry-run, **99 dersin hepsinin paylaşıldığını** gösterdi ("All 99 lessons are already posted").
+Yarın 16:00'daki paylaşım hata verecekti.
+
+**Değişiklik (tek değişken: quiz motifi):** f7 dışı, "açgözlü alma cezalandırılır" motifli **3 yeni quiz** eklendi.
+Stockfish taramasıyla bulundu: 36 popüler açılış çizgisinde, cazip alma/şah hamlelerinden kaybettirenler.
+Hepsi blunder (derinlik 20), tekrar kontrolü temiz, kapaklar 3:4 alanda, ses af_heart 1.1:
+- #77 `quiz-scotch-nxe4`: Scotch, 5.Nxc6 Nxe4?? → 6.Nxd8 (vezir gider). Kanca "Grab the *pawn*!"
+- #78 `quiz-alapin-dxc3`: Alapin, 5.Nf3 dxc3?? → 6.Qxd5 (at gider). Kanca "Take *another* pawn!"
+- #79 `quiz-vienna-dxe4`: Vienna Gambit, 4.fxe5 dxe4?? → 5.exf6 (at gider). Kanca "Pawn takes *pawn*!"
+
+**Sonraki hipotez:** yeni motifli quiz'ler (#77–#79) ~200 bandının belirgin üstüne çıkarsa (≥ 500 erişim), quiz seçiminde
+f7 matlarını bırakıp çeşitli taktik motiflere geçilecek. Kuyruk hâlâ ince (3 video ≈ 1,5 gün): sonraki incelemelerde aynı
+tarama yöntemiyle yeni quiz'ler eklenmeli. Not: konteyner yenilenirse `.venv` + `models/` (Kokoro) yeniden kurulmalı.
+
+---
+
 ## 2026-12-10 15:36 UTC — planlı inceleme (paylaşım yedek cron'la gitti)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
