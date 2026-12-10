@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-10 15:36 UTC — planlı inceleme (paylaşım yedek cron'la gitti)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Brilliant or Blunder #75 (10.12 15:25, Bc5 Qf3 Nc6??, ~10 dk) | 16 sn | 0 | 0 | 0 | 0 | 0 | 0 | – | – |
+| **Brilliant or Blunder #74** (09.12 22:38, Qh5 Nd4??, ~17 saat) | 17 sn | 249 | **197** | 2 | 1 | 0 | 0 | 8,2 sn | **%49** |
+| Brilliant or Blunder #73 (09.12 15:37, ~24 saat) | 17 sn | 1559 | 1114 | 6 | 9 | 0 | 1 | 9,8 sn | %57 |
+
+38 takipçi (+1). 7 günde 6 profil ziyareti, 0 bio link tıklaması, 65 etkileşen hesap.
+
+**Paylaşım:** #75 `quiz-bc5-qf3-nc6` geç çalışan bir yedek cron ile 15:23'te gitti → https://www.instagram.com/reel/DgxeJLfJxDu/
+(planlı dispatch 15:35'te "0.2 h ago, skipping" dedi; çift paylaşım yok).
+
+**Teşhis:** #73'ün 1100 erişimi tek seferlik çıktı; #74 yine ~200 bandına döndü ve izlenme oranı %49'a düştü.
+"Knight to *d4*!" kancası #63'le (Qf3 Nd4, 0 erişim) aynı motif, yani tekrar eden fikir izleyiciyi tutmuyor olabilir.
+#73'ün farkı: yeni bir motif (şahla birlikte çatal) ve daha uzun bir çizgi. Hipotez: **alışılmış Qxf7# quiz'leri doydu,
+yeni motifler daha geniş kitleye gidiyor.**
+
+**Değişiklik:** yok. #74 tek veri noktası; #75 ve #76 de aynı Qf3/f7 motifi, sonuçlarını görmeden karar vermiyorum.
+
+**Kuyruk:** iki yeni aday denendi ve **düşürüldü**: Stockfish ikisini de "mistake" sayıyor, blunder değil (kural):
+Mortimer `Ba4` (Ruy, Nxe5 c6 Ba4 Qa5+) ve Philidor `Be7` (d4 Nd7 Bc4 Be7). Kuyrukta sadece #76 `quiz-d6-qf3-bg4` kaldı.
+Bir sonraki incelemede yeni motifli (f7 dışı) aday quiz'ler eklenecek. Not: yeni konteynerde `.venv` (Kokoro TTS)
+yok; ses üretmek için önce kurulumu gerekecek.
+
+**Sonraki hipotez:** #75/#76 (yine f7 motifi) ~200'de kalırsa, sıradaki quiz'leri farklı motiflerle (çatal, açmaz,
+vezir tuzağı) seçmek tek değişken olarak denenecek.
+
+---
+
 ## 2026-12-09 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
