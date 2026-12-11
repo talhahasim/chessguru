@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-11 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #76** (10.12 22:37, d6 Qf3 Bg4??, ~17 saat) | 17 sn | 146 | **118** | 0 | 0 | 0 | 1 | 7,5 sn | **%44** |
+| Brilliant or Blunder #75 (10.12 15:25, Bc5 Qf3 Nc6??) | 16 sn | 211 | 158 | 3 | 2 | 0 | 0 | 9,1 sn | %56 |
+| Brilliant or Blunder #74 (09.12 22:38, Qh5 Nd4??) | 17 sn | 250 | 198 | 2 | 1 | 0 | 0 | 8,2 sn | %49 |
+
+39 takipçi (±0). 7 günde 7 profil ziyareti, 0 bio link tıklaması, 62 etkileşen hesap.
+
+**Paylaşım:** #77 `quiz-scotch-nxe4` (ilk yeni motifli quiz) → https://www.instagram.com/reel/Dg0EUYeNko3/
+
+**Teşhis:** f7/Qf3 motifli son üç quiz giderek düşüyor: erişim 198 → 158 → 118, izlenme oranı %44'e indi.
+"f7 matı doydu" hipotezi 3 veri noktasıyla tutarlı. Test şimdi başladı: #77–#79 yeni motif (açgözlü almanın cezası).
+
+**Değişiklik:** yok. Bir önceki değişiklik (quiz motifi) daha ilk paylaşımında; en az 2 paylaşımla ölçülecek.
+
+**Kuyruk:** yeni bir Stockfish taraması 40 farklı açılış çizgisinde çalıştırıldı (sonuç aşağıda / sonraki commit'te).
+
+**Sonraki hipotez:** #77 ve #78 ≥ 300 erişim alırsa motif değişikliği işe yarıyor; alamazsa sorun motif değil
+hesap düzeyinde dağıtım (o zaman paylaşım sıklığını 1/güne indirmeyi kullanıcıya önermek).
+
+---
+
 ## 2026-12-10 22:36 UTC — planlı inceleme + paylaşım (+ boş kuyruk düzeltildi)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
