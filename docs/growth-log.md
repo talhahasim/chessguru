@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-11 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #77** (11.12 15:38, Scotch Nxe4??, yeni motif, ~7 saat) | 17 sn | 420 | **311** | 3 | 1 | **1** | 0 | 9,9 sn | %58 |
+| Brilliant or Blunder #76 (10.12 22:37, f7 motifi) | 17 sn | 146 | 118 | 0 | 0 | 0 | 1 | 7,5 sn | %44 |
+| Brilliant or Blunder #75 (10.12 15:25, f7 motifi) | 16 sn | 211 | 158 | 3 | 2 | 0 | 0 | 9,1 sn | %56 |
+
+39 takipçi (±0). 7 günde 7 profil ziyareti, 0 bio link tıklaması, 69 etkileşen hesap.
+
+**Paylaşım:** #78 `quiz-alapin-dxc3` → https://www.instagram.com/reel/Dg00VAqAXKk/
+
+**Teşhis:** yeni motifli ilk quiz #77, 7 saatte **311 erişim** aldı. Bu, son üç f7 quiz'inin (118–198) 1,6–2,6 katı.
+İzlenme oranı %58'e çıktı (#76: %44) ve 4 gündür ilk paylaşım (send) geldi. "f7 motifi doydu" hipotezini destekliyor,
+ama henüz tek veri noktası.
+
+**Değişiklik:** yok. Motif testi 2. paylaşımında (#78).
+
+**Sonraki hipotez:** #78 de ≥ 300 alırsa motif değişikliği kalıcı olur (quiz seçimi: Stockfish taramasıyla çeşitli
+açılışlardan "açgözlü alma" ve vezir kaybı). Kuyruk: #79–#82 (2 gün); sonraki incelemelerde tarama tekrarlanacak.
+
+---
+
 ## 2026-12-11 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
