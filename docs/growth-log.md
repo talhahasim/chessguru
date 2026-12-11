@@ -27,7 +27,12 @@ Kurallar (inceleme oturumu için):
 
 **Değişiklik:** yok. Bir önceki değişiklik (quiz motifi) daha ilk paylaşımında; en az 2 paylaşımla ölçülecek.
 
-**Kuyruk:** yeni bir Stockfish taraması 40 farklı açılış çizgisinde çalıştırıldı (sonuç aşağıda / sonraki commit'te).
+**Kuyruk:** yeni Stockfish taraması (40 açılış çizgisi) ile aynı "açgözlü alma" motifinden **3 quiz daha** eklendi.
+Hepsi derinlik 20'de blunder; doğrulama 105 ders, 0 hata; kapaklar kontrol edildi:
+- #80 `quiz-caro-exd5`: Caro-Kann, 4...Bxf3 5.exd5?? Bxd1 (vezir gider). Kanca "Pawn takes *d5*!"
+- #81 `quiz-danish-bxb7`: Danish Gambit, 7.Bxb7?? Qxd1+ (klasik tuzak). Kanca "Take *b7* too!"
+- #82 `quiz-colle-bxh7`: Colle, 5...Bg4 6.Bxh7?? Bxd1. Kanca "Bishop takes *h7*!"
+Kuyruk: #78, #79, #80, #81, #82 (yaklaşık 2,5 gün).
 
 **Sonraki hipotez:** #77 ve #78 ≥ 300 erişim alırsa motif değişikliği işe yarıyor; alamazsa sorun motif değil
 hesap düzeyinde dağıtım (o zaman paylaşım sıklığını 1/güne indirmeyi kullanıcıya önermek).

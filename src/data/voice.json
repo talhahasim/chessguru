@@ -2761,6 +2761,72 @@
     "file": "voice/quiz-vienna-dxe4/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-caro-exd5": {
+   "hook": {
+    "text": "Pawn takes d5! Brilliant or blunder?",
+    "file": "voice/quiz-caro-exd5/hook-49435baf.mp3",
+    "seconds": 2.484
+   },
+   "step-0": {
+    "text": "Black's bishop takes our knight.",
+    "file": "voice/quiz-caro-exd5/step-0-a5c22f75.mp3",
+    "seconds": 1.414
+   },
+   "step-1": {
+    "text": "Pawn takes d5. Brilliant... Or blunder?",
+    "file": "voice/quiz-caro-exd5/step-1-367c005d.mp3",
+    "seconds": 2.712
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-caro-exd5/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-danish-bxb7": {
+   "hook": {
+    "text": "Take b7 too! Brilliant or blunder?",
+    "file": "voice/quiz-danish-bxb7/hook-428905a4.mp3",
+    "seconds": 2.336
+   },
+   "step-0": {
+    "text": "We gave two pawns for fast pieces.",
+    "file": "voice/quiz-danish-bxb7/step-0-8fee5e35.mp3",
+    "seconds": 1.897
+   },
+   "step-1": {
+    "text": "Bishop grabs b7. Brilliant... Or blunder?",
+    "file": "voice/quiz-danish-bxb7/step-1-979fb5dd.mp3",
+    "seconds": 2.769
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-danish-bxb7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-colle-bxh7": {
+   "hook": {
+    "text": "Bishop takes h7! Brilliant or blunder?",
+    "file": "voice/quiz-colle-bxh7/hook-15088b44.mp3",
+    "seconds": 2.594
+   },
+   "step-0": {
+    "text": "Black's bishop comes to g4.",
+    "file": "voice/quiz-colle-bxh7/step-0-551d70ce.mp3",
+    "seconds": 1.742
+   },
+   "step-1": {
+    "text": "Bishop takes h7. Brilliant... Or blunder?",
+    "file": "voice/quiz-colle-bxh7/step-1-83f04bec.mp3",
+    "seconds": 2.805
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-colle-bxh7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }
