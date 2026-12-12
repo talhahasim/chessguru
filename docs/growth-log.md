@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-12 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #79** (12.12 15:37, Vienna dxe4??, ~7 saat) | 17 sn | 203 | **162** | 1 | 1 | 0 | 0 | 6,7 sn | **%39** |
+| Brilliant or Blunder #78 (11.12 22:37, Alapin dxc3??) | 17 sn | 293 | 219 | 1 | 1 | 0 | 0 | 8,4 sn | %51 |
+| Brilliant or Blunder #77 (11.12 15:38, Scotch Nxe4??) | 17 sn | 421 | 312 | 3 | 1 | 1 | 0 | 9,9 sn | %58 |
+
+39 takipçi (+1). 7 günde 5 profil ziyareti, 0 bio link tıklaması, 71 etkileşen hesap.
+
+**Paylaşım:** #80 `quiz-caro-exd5` → https://www.instagram.com/reel/Dg3ZJjtB6d0/
+
+**Teşhis:** yeni motifli üç quiz'de düşüş var: erişim 312 → 219 → 162, izlenme oranı %58 → %51 → %39.
+#79'un kancası "Pawn takes *pawn*!" en sönük olanıydı ve ortalama izlenme 6,7 sn. İzleyici soru hamlesinden önce
+ayrılıyor olabilir: #79'da soru öncesi 7 hamle ve bir cümle var. Yeni motif ilk paylaşımda iyi başladı ama etkisi
+sürmedi. Bu yüzden motif tek başına çözüm değil, asıl sorun ilk saniyelerde tutma.
+
+**Değişiklik:** yok. #79 tek düşük veri noktası (henüz 7 saatlik); bir sonraki incelemede #79'un 24 saatlik
+değeri ve #80 ile birlikte karar verilecek.
+
+**Sonraki hipotez (tek değişken adayı):** kanca daha "merak" uyandırmalı. Hamleyi tarif etmek yerine soru sormalı,
+örneğin "Would you take it?" ya da "Free pawn?". Bu yalnızca sıradaki quiz'lerin kanca 1. satırını değiştirir.
+#80 de %45'in altında kalırsa uygulanacak.
+
+---
+
 ## 2026-12-12 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
