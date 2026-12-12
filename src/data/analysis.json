@@ -8500,6 +8500,452 @@
     "type": "cp",
     "value": -83
    }
+  },
+  "quiz-vienna-qxg7": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|e2e4 e7e5 b1c3 f8c5 d1g4 d8f6 g4g7",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 32
+     },
+     "best": "c7c5",
+     "bestSan": "c5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 34
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 2",
+     "eval": {
+      "type": "cp",
+      "value": 17
+     },
+     "best": "g8f6",
+     "bestSan": "Nf6",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 3",
+     "eval": {
+      "type": "cp",
+      "value": 24
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/4P1Q1/2N5/PPPP1PPP/R1B1KBNR b KQkq - 3 3",
+     "eval": {
+      "type": "cp",
+      "value": -52
+     },
+     "best": "g8f6",
+     "bestSan": "Nf6",
+     "depth": 20
+    },
+    {
+     "fen": "rnb1k1nr/pppp1ppp/5q2/2b1p3/4P1Q1/2N5/PPPP1PPP/R1B1KBNR w KQkq - 4 4",
+     "eval": {
+      "type": "cp",
+      "value": 10
+     },
+     "best": "g4f3",
+     "bestSan": "Qf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnb1k1nr/pppp1pQp/5q2/2b1p3/4P3/2N5/PPPP1PPP/R1B1KBNR b KQkq - 0 4",
+     "eval": {
+      "type": "mate",
+      "value": -2
+     },
+     "best": "f6f2",
+     "bestSan": "Qxf2+",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": 7
+   }
+  },
+  "quiz-wing-axb4": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|e2e4 c7c5 b2b4 c5b4 a2a3 d7d5 e4d5 d8d5 a3b4",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 32
+     },
+     "best": "c7c5",
+     "bestSan": "c5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 29
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp1ppppp/8/2p5/1P2P3/8/P1PP1PPP/RNBQKBNR b KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": -38
+     },
+     "best": "c5b4",
+     "bestSan": "cxb4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp1ppppp/8/8/1p2P3/8/P1PP1PPP/RNBQKBNR w KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": -26
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp1ppppp/8/8/1p2P3/P7/2PP1PPP/RNBQKBNR b KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": -30
+     },
+     "best": "d7d5",
+     "bestSan": "d5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp2pppp/8/3p4/1p2P3/P7/2PP1PPP/RNBQKBNR w KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": -34
+     },
+     "best": "e4d5",
+     "bestSan": "exd5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pp2pppp/8/3P4/1p6/P7/2PP1PPP/RNBQKBNR b KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": -33
+     },
+     "best": "d8d5",
+     "bestSan": "Qxd5",
+     "depth": 20
+    },
+    {
+     "fen": "rnb1kbnr/pp2pppp/8/3q4/1p6/P7/2PP1PPP/RNBQKBNR w KQkq - 0 5",
+     "eval": {
+      "type": "cp",
+      "value": -27
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnb1kbnr/pp2pppp/8/3q4/1P6/8/2PP1PPP/RNBQKBNR b KQkq - 0 5",
+     "eval": {
+      "type": "cp",
+      "value": -558
+     },
+     "best": "d5e5",
+     "bestSan": "Qe5+",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": -31
+   }
+  },
+  "quiz-englund-bxg3": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|d2d4 e7e5 d4e5 b8c6 g1f3 d7d6 e5d6 f8d6 g2g3 d6g3",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 19
+     },
+     "best": "g8f6",
+     "bestSan": "Nf6",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 151
+     },
+     "best": "d4e5",
+     "bestSan": "dxe5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4P3/8/8/PPP1PPPP/RNBQKBNR b KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 148
+     },
+     "best": "b8c6",
+     "bestSan": "Nc6",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/pppp1ppp/2n5/4P3/8/8/PPP1PPPP/RNBQKBNR w KQkq - 1 3",
+     "eval": {
+      "type": "cp",
+      "value": 150
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/pppp1ppp/2n5/4P3/8/5N2/PPP1PPPP/RNBQKB1R b KQkq - 2 3",
+     "eval": {
+      "type": "cp",
+      "value": 147
+     },
+     "best": "d7d5",
+     "bestSan": "d5",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/ppp2ppp/2np4/4P3/8/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": 157
+     },
+     "best": "c1g5",
+     "bestSan": "Bg5",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/ppp2ppp/2nP4/8/8/5N2/PPP1PPPP/RNBQKB1R b KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": 122
+     },
+     "best": "f8d6",
+     "bestSan": "Bxd6",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqk1nr/ppp2ppp/2nb4/8/8/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 5",
+     "eval": {
+      "type": "cp",
+      "value": 113
+     },
+     "best": "b1c3",
+     "bestSan": "Nc3",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqk1nr/ppp2ppp/2nb4/8/8/5NP1/PPP1PP1P/RNBQKB1R b KQkq - 0 5",
+     "eval": {
+      "type": "cp",
+      "value": 78
+     },
+     "best": "g8f6",
+     "bestSan": "Nf6",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqk1nr/ppp2ppp/2n5/8/8/5Nb1/PPP1PP1P/RNBQKB1R w KQkq - 0 6",
+     "eval": {
+      "type": "cp",
+      "value": 764
+     },
+     "best": "d1d8",
+     "bestSan": "Qxd8+",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": 73
+   }
+  },
+  "quiz-adv-cxd4": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|e2e4 d7d5 e4e5 d5d4 c2c3 b8c6 g1f3 c8f5 f1b5 d8d5 c3d4",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 32
+     },
+     "best": "c7c5",
+     "bestSan": "c5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 58
+     },
+     "best": "e4d5",
+     "bestSan": "exd5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/3pP3/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": -6
+     },
+     "best": "c7c5",
+     "bestSan": "c5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/4P3/3p4/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": 11
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/4P3/3p4/2P5/PP1P1PPP/RNBQKBNR b KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": -31
+     },
+     "best": "b8c6",
+     "bestSan": "Nc6",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/ppp1pppp/2n5/4P3/3p4/2P5/PP1P1PPP/RNBQKBNR w KQkq - 1 4",
+     "eval": {
+      "type": "cp",
+      "value": -41
+     },
+     "best": "c3d4",
+     "bestSan": "cxd4",
+     "depth": 20
+    },
+    {
+     "fen": "r1bqkbnr/ppp1pppp/2n5/4P3/3p4/2P2N2/PP1P1PPP/RNBQKB1R b KQkq - 2 4",
+     "eval": {
+      "type": "cp",
+      "value": -36
+     },
+     "best": "c8g4",
+     "bestSan": "Bg4",
+     "depth": 20
+    },
+    {
+     "fen": "r2qkbnr/ppp1pppp/2n5/4Pb2/3p4/2P2N2/PP1P1PPP/RNBQKB1R w KQkq - 3 5",
+     "eval": {
+      "type": "cp",
+      "value": 44
+     },
+     "best": "d1b3",
+     "bestSan": "Qb3",
+     "depth": 20
+    },
+    {
+     "fen": "r2qkbnr/ppp1pppp/2n5/1B2Pb2/3p4/2P2N2/PP1P1PPP/RNBQK2R b KQkq - 4 5",
+     "eval": {
+      "type": "cp",
+      "value": 7
+     },
+     "best": "d8d5",
+     "bestSan": "Qd5",
+     "depth": 20
+    },
+    {
+     "fen": "r3kbnr/ppp1pppp/2n5/1B1qPb2/3p4/2P2N2/PP1P1PPP/RNBQK2R w KQkq - 5 6",
+     "eval": {
+      "type": "cp",
+      "value": 4
+     },
+     "best": "f3d4",
+     "bestSan": "Nxd4",
+     "depth": 20
+    },
+    {
+     "fen": "r3kbnr/ppp1pppp/2n5/1B1qPb2/3P4/5N2/PP1P1PPP/RNBQK2R b KQkq - 0 6",
+     "eval": {
+      "type": "cp",
+      "value": -696
+     },
+     "best": "d5b5",
+     "bestSan": "Qxb5",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": 8
+   }
   }
  }
 }

@@ -2827,6 +2827,94 @@
     "file": "voice/quiz-colle-bxh7/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-vienna-qxg7": {
+   "hook": {
+    "text": "Grab g7! Brilliant or blunder?",
+    "file": "voice/quiz-vienna-qxg7/hook-74a77aaa.mp3",
+    "seconds": 2.316
+   },
+   "step-0": {
+    "text": "Black's queen comes out to f6.",
+    "file": "voice/quiz-vienna-qxg7/step-0-cb32e131.mp3",
+    "seconds": 1.806
+   },
+   "step-1": {
+    "text": "Queen grabs g7. Brilliant... Or blunder?",
+    "file": "voice/quiz-vienna-qxg7/step-1-65b63f8f.mp3",
+    "seconds": 2.911
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-vienna-qxg7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-wing-axb4": {
+   "hook": {
+    "text": "Win the pawn back! Brilliant or blunder?",
+    "file": "voice/quiz-wing-axb4/hook-e7767b02.mp3",
+    "seconds": 2.152
+   },
+   "step-0": {
+    "text": "Black's queen takes back on d5.",
+    "file": "voice/quiz-wing-axb4/step-0-c8089841.mp3",
+    "seconds": 1.837
+   },
+   "step-1": {
+    "text": "Pawn takes b4. Brilliant... Or blunder?",
+    "file": "voice/quiz-wing-axb4/step-1-a2c05d25.mp3",
+    "seconds": 2.673
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-wing-axb4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-englund-bxg3": {
+   "hook": {
+    "text": "Bishop takes g3! Brilliant or blunder?",
+    "file": "voice/quiz-englund-bxg3/hook-c82184e1.mp3",
+    "seconds": 2.494
+   },
+   "step-0": {
+    "text": "White plays g3.",
+    "file": "voice/quiz-englund-bxg3/step-0-96baa30e.mp3",
+    "seconds": 1.219
+   },
+   "step-1": {
+    "text": "Bishop takes g3. Brilliant... Or blunder?",
+    "file": "voice/quiz-englund-bxg3/step-1-0ef1fb72.mp3",
+    "seconds": 2.699
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-englund-bxg3/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-adv-cxd4": {
+   "hook": {
+    "text": "Pawn takes d4! Brilliant or blunder?",
+    "file": "voice/quiz-adv-cxd4/hook-36022225.mp3",
+    "seconds": 2.409
+   },
+   "step-0": {
+    "text": "Black's queen comes to d5.",
+    "file": "voice/quiz-adv-cxd4/step-0-6415b33a.mp3",
+    "seconds": 1.627
+   },
+   "step-1": {
+    "text": "Pawn takes d4. Brilliant... Or blunder?",
+    "file": "voice/quiz-adv-cxd4/step-1-09e46cd0.mp3",
+    "seconds": 2.671
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-adv-cxd4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

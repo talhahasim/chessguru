@@ -10,6 +10,37 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-12 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #78** (11.12 22:37, Alapin dxc3??, yeni motif, ~17 saat) | 17 sn | 289 | **215** | 1 | 1 | 0 | 0 | 8,5 sn | %51 |
+| Brilliant or Blunder #77 (11.12 15:38, Scotch Nxe4??, yeni motif, ~24 saat) | 17 sn | 421 | 312 | 3 | 1 | 1 | 0 | 9,9 sn | %58 |
+| Brilliant or Blunder #76 (10.12 22:37, f7 motifi) | 17 sn | 146 | 118 | 0 | 0 | 0 | 1 | 7,5 sn | %44 |
+| Brilliant or Blunder #75 (10.12 15:25, f7 motifi) | 16 sn | 211 | 158 | 3 | 2 | 0 | 0 | 9,1 sn | %56 |
+
+38 takipçi (−1). 7 günde 4 profil ziyareti, 0 bio link tıklaması, 68 etkileşen hesap.
+
+**Paylaşım:** #79 `quiz-vienna-dxe4` → https://www.instagram.com/reel/Dg2pFsFBtwJ/
+
+**Teşhis:** yeni motif (açgözlü alma) 2 paylaşımda ortalama **~264 erişim, %55 izlenme**; son üç f7 quiz'i ortalama
+~158 erişim, %50. Yaklaşık %65 daha iyi ama hedeften (1000+) çok uzak. #78, #77'nin gerisinde (215 vs 312).
+Motif yardımcı oluyor; asıl tavan hesap düzeyinde dağıtım ve çok düşük paylaşım/kaydetme oranı (neredeyse 0).
+
+**Değişiklik:** yok. Motif değişikliği kalıcı (yeni quiz'ler aynı taramayla seçiliyor). Sıradaki tek değişken adayı:
+paylaşma isteğini güçlendirmek. Örnek: quiz sonunda "Tag a friend who'd take it" (yorum + etiket = erişim).
+#79–#80 sonuçlarına göre karar verilecek.
+
+**Kuyruk:** yeni Stockfish taraması (36 yeni çizgi) ile **4 quiz daha** eklendi. Hepsi derinlik 20'de blunder,
+doğrulama 109 ders / 0 hata, kapaklar kontrol edildi:
+- #83 `quiz-vienna-qxg7`: 1.e4 e5 2.Nc3 Bc5 3.Qg4 Qf6 4.Qxg7?? Qxf2+ 5.Kd1 Qf1#. Kanca "Grab *g7*!"
+- #84 `quiz-wing-axb4`: Sicilian Wing Gambit 5.axb4?? Qe5+ ve Qxa1 (kale gider). Kanca "Win the pawn *back*!"
+- #85 `quiz-englund-bxg3`: 5...Bxg3?? 6.Qxd8+ (d-hattı açılır, vezir gider). Kanca "Bishop takes *g3*!"
+- #86 `quiz-adv-cxd4`: Scandinavian, 5...Qd5 6.cxd4?? Qxb5 (fil gider). Kanca "Pawn takes *d4*!"
+Kuyruk: #80–#86 (yaklaşık 3,5 gün).
+
+---
+
 ## 2026-12-11 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

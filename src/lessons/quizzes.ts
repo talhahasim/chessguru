@@ -1306,6 +1306,70 @@ export const quizColleBxh7: Lesson = {
   takeaways: [],
 };
 
+export const quizViennaQxg7: Lesson = {
+  id: "quiz-vienna-qxg7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #83",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Grab *g7*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nc3", "Bc5", "Qg4", "Qf6"], say: "Black's queen comes out to *f6*." },
+    { moves: ["Qxg7"], say: "Queen grabs g7. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizWingAxb4: Lesson = {
+  id: "quiz-wing-axb4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #84",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Win the pawn *back*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "c5", "b4", "cxb4", "a3", "d5", "exd5", "Qxd5"], say: "Black's queen takes back on *d5*." },
+    { moves: ["axb4"], say: "Pawn takes b4. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizEnglundBxg3: Lesson = {
+  id: "quiz-englund-bxg3",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #85",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Bishop takes *g3*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["d4", "e5", "dxe5", "Nc6", "Nf3", "d6", "exd6", "Bxd6", "g3"], say: "White plays *g3*." },
+    { moves: ["Bxg3"], say: "Bishop takes g3. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizAdvCxd4: Lesson = {
+  id: "quiz-adv-cxd4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #86",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Pawn takes *d4*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "d5", "e5", "d4", "c3", "Nc6", "Nf3", "Bf5", "Bb5", "Qd5"], say: "Black's queen comes to *d5*." },
+    { moves: ["cxd4"], say: "Pawn takes d4. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1388,4 +1452,8 @@ export const QUIZZES: Lesson[] = [
   quizCaroExd5,
   quizDanishBxb7,
   quizColleBxh7,
+  quizViennaQxg7,
+  quizWingAxb4,
+  quizEnglundBxg3,
+  quizAdvCxd4,
 ];
