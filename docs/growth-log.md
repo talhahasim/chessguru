@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-13 15:37 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #80** (12.12 22:37, Caro exd5?? Bxd1, ~17 saat) | 18 sn | 418 | **313** | 4 | **4** | 0 | 0 | 9,3 sn | %53 |
+| Brilliant or Blunder #79 (12.12 15:37, Vienna dxe4??, ~24 saat) | 17 sn | 243 | 189 | 1 | 1 | 0 | 0 | 7,3 sn | %43 |
+| Brilliant or Blunder #78 (11.12 22:37) | 17 sn | 293 | 219 | 1 | 1 | 0 | 0 | 8,4 sn | %51 |
+| Brilliant or Blunder #77 (11.12 15:38) | 17 sn | 421 | 312 | 3 | 1 | 1 | 0 | 9,9 sn | %58 |
+
+39 takipçi (±0). 7 günde 6 profil ziyareti, 0 bio link tıklaması, 64 etkileşen hesap.
+
+**Paylaşım:** #81 `quiz-danish-bxb7` → https://www.instagram.com/reel/Dg5N8WGzk84/
+
+**Teşhis:** #80 toparladı: 313 erişim, %53 izlenme, 4 yorum. Yeni motifli dört quiz'in ortalaması ~258 erişim ve
+%51 izlenme; f7 dönemi ~158 ve %50 idi. #79 (%43) tek zayıf video, kancası "Pawn takes *pawn*!" en sönüğüydü.
+Kural (#80 < %45 ise kanca değişikliği) tetiklenmedi.
+
+**Değişiklik:** yok.
+
+**Gözlem:** en iyi iki video (#77 312, #80 313) "vezir/çatal" gibi büyük bir kaybı gösteren çizgiler; piyonla piyon
+alma (#79) en zayıfı. Sonraki quiz seçiminde vezir/kale kaybı ya da mat olan adaylara öncelik verilecek
+(seçim kriteri, video formatı değil).
+
+**Sonraki hipotez:** kanca tarzı ("Would you take it?" gibi soru) hâlâ aday; iki video üst üste %45'in altına düşerse
+uygulanacak. Kuyruk: #82–#86 (2,5 gün).
+
+---
+
 ## 2026-12-12 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
