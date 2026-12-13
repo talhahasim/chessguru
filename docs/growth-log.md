@@ -10,6 +10,29 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-13 22:37 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #81** (13.12 15:38, Danish Bxb7?? Qxd1+, ~7 saat) | 18 sn | 471 | **329** | 3 | 2 | 0 | 0 | **11,7 sn** | **%66** |
+| Brilliant or Blunder #80 (12.12 22:37, Caro exd5?? Bxd1) | 18 sn | 426 | 315 | 4 | 4 | 0 | 0 | 9,5 sn | %54 |
+| Brilliant or Blunder #79 (12.12 15:37, Vienna dxe4??) | 17 sn | 243 | 189 | 1 | 1 | 0 | 0 | 7,3 sn | %43 |
+
+39 takipçi (±0). 7 günde **10** profil ziyareti (önceki 6), 0 bio link tıklaması, 69 etkileşen hesap.
+
+**Paylaşım:** #82 `quiz-colle-bxh7` → https://www.instagram.com/reel/Dg5-FhxgO24/
+
+**Teşhis:** #81, 7 saatte 329 erişim ve **%66 izlenme** aldı. Bu, 3 Aralık'tan beri en iyi izlenme oranı (#73 hariç).
+Vezir kaybı gösteren çizgiler (#77 312, #80 315, #81 329) piyon almalarından (#78 219, #79 189) açıkça iyi.
+Bu, önceki incelemedeki gözlemi doğruluyor. Profil ziyaretleri de artıyor (10).
+
+**Değişiklik:** yok; trend yukarı, bozmamak için bekleniyor.
+
+**Sonraki adım:** sonraki tarama turlarında yalnızca vezir/kale kaybı veya mat bulunan adaylar seçilecek. Kuyruk:
+#83–#86 (2 gün; #83 mat, #84 kale, #85 vezir, #86 fil). Kuyruk 2 videonun altına düşmeden tarama tekrarlanacak.
+
+---
+
 ## 2026-12-13 15:37 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
