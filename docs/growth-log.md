@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-14 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #83** (14.12 15:37, Vienna Qxg7?? mat, ~7 saat) | 17 sn | 230 | **158** | 0 | 1 | 0 | 0 | 10,4 sn | **%62** |
+| Brilliant or Blunder #82 (13.12 22:38, Colle 1.d4) | 17 sn | 166 | 136 | 0 | 1 | 0 | 0 | 6,3 sn | %37 |
+| Brilliant or Blunder #81 (13.12 15:38, Danish) | 18 sn | 479 | 336 | 3 | 2 | 0 | 0 | 11,6 sn | %66 |
+
+**40 takipçi (+1).** 7 günde **15 profil ziyareti** (önceki 10, artıyor), 0 bio link tıklaması, 70 etkileşen hesap.
+
+**Paylaşım:** #84 `quiz-wing-axb4` → https://www.instagram.com/reel/Dg8iujHTvsC/
+
+**Teşhis:** #83 (1.e4 e5) izlenme oranında toparladı: %62, #82'de (1.d4) %37 idi. Bu, "tanıdık 1.e4 açılışları
+daha iyi tutar" hipoteziyle uyumlu. Erişim 7 saatte 158 ile orta seviyede, 24 saatte artacak. Profil ziyaretleri üç
+incelemedir artıyor (6 → 10 → 15) ve takipçi 40'a çıktı.
+
+**Değişiklik:** yok (içerik formatı aynı).
+
+**Kuyruk:** 1.e4 ağırlıklı yeni bir taramayla (26 çizgi) **3 quiz** eklendi. Hepsi vezir/kale kaybı veya mat,
+derinlik 20'de blunder, doğrulama 112 ders / 0 hata, kapaklar kontrol edildi:
+- #87 `quiz-philidor-bxf3`: 5.Qb3 Bxf3?? 6.Bxf7+ Ke7 7.Qe6# (2 hamlede mat). Kanca "Take the *knight*!"
+- #88 `quiz-kg-d5-fxe5`: 1.e4 e5 2.f4 d5 3.fxe5?? Qh4+ ve Qxe4+ ile h1 kalesi gider. Kanca "Take *e5*!"
+- #89 `quiz-italian-bg5-nxe4`: 7.Bg5 Nxe4?? 8.Bxd8 (açmazdaki at oynayınca vezir gider). Kanca "Grab *e4*!"
+Kuyruk: #85–#89 (2,5 gün). #85 bir 1.d4 quiz'i ve 1.e4 hipotezini test edecek.
+
+---
+
 ## 2026-12-14 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |

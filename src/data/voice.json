@@ -2915,6 +2915,72 @@
     "file": "voice/quiz-adv-cxd4/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-philidor-bxf3": {
+   "hook": {
+    "text": "Take the knight! Brilliant or blunder?",
+    "file": "voice/quiz-philidor-bxf3/hook-af13177d.mp3",
+    "seconds": 1.873
+   },
+   "step-0": {
+    "text": "White's queen comes to b3.",
+    "file": "voice/quiz-philidor-bxf3/step-0-652e95b5.mp3",
+    "seconds": 1.59
+   },
+   "step-1": {
+    "text": "Bishop takes the knight. Brilliant... Or blunder?",
+    "file": "voice/quiz-philidor-bxf3/step-1-eb2afdaa.mp3",
+    "seconds": 2.355
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-philidor-bxf3/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-kg-d5-fxe5": {
+   "hook": {
+    "text": "Take e5! Brilliant or blunder?",
+    "file": "voice/quiz-kg-d5-fxe5/hook-3b42369a.mp3",
+    "seconds": 2.011
+   },
+   "step-0": {
+    "text": "Black strikes back with d5.",
+    "file": "voice/quiz-kg-d5-fxe5/step-0-e733abb9.mp3",
+    "seconds": 1.64
+   },
+   "step-1": {
+    "text": "Pawn takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-kg-d5-fxe5/step-1-c694a7a1.mp3",
+    "seconds": 2.685
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-kg-d5-fxe5/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-italian-bg5-nxe4": {
+   "hook": {
+    "text": "Grab e4! Brilliant or blunder?",
+    "file": "voice/quiz-italian-bg5-nxe4/hook-0433a0ae.mp3",
+    "seconds": 2.059
+   },
+   "step-0": {
+    "text": "White's bishop pins our knight.",
+    "file": "voice/quiz-italian-bg5-nxe4/step-0-40d942dc.mp3",
+    "seconds": 1.449
+   },
+   "step-1": {
+    "text": "Knight grabs e4. Brilliant... Or blunder?",
+    "file": "voice/quiz-italian-bg5-nxe4/step-1-8c7f997e.mp3",
+    "seconds": 2.688
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-italian-bg5-nxe4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }
