@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-14 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #82** (13.12 22:38, Colle Bxh7?? Bxd1, ~17 saat) | 17 sn | 163 | **134** | 0 | 1 | 0 | 0 | 6,4 sn | **%37** |
+| Brilliant or Blunder #81 (13.12 15:38, Danish Bxb7?? Qxd1+) | 18 sn | 477 | 334 | 3 | 2 | 0 | 0 | 11,7 sn | %66 |
+| Brilliant or Blunder #80 (12.12 22:37, Caro exd5?? Bxd1) | 18 sn | 428 | 316 | 4 | 4 | 0 | 0 | 9,4 sn | %54 |
+| Brilliant or Blunder #79 (12.12 15:37, Vienna dxe4??) | 17 sn | 243 | 189 | 1 | 1 | 0 | 0 | 7,3 sn | %43 |
+
+39 takipçi (±0). 7 günde 10 profil ziyareti, 0 bio link tıklaması, 66 etkileşen hesap.
+
+**Paylaşım:** #83 `quiz-vienna-qxg7` → https://www.instagram.com/reel/Dg7yqE9qGqR/
+
+**Teşhis:** #82 de vezir kaybı gösteren bir çizgi, ama en zayıf video oldu (134 erişim, %37 izlenme). Bu,
+"vezir kaybı = iyi" gözlemini zayıflatıyor. Fark başka yerde olabilir: #82 bir 1.d4 açılışı (Colle), ve kapakta
+şah tarafı kalabalık, motif ilk bakışta okunmuyor. 1.e4 açılışlı quiz'ler daha tanıdık. Gürültü yüksek; tek videodan
+karar verilmiyor.
+
+**Değişiklik:** yok. Kanca kuralı (iki video üst üste < %45) tetiklenmedi; #81 %66 idi.
+
+**Sonraki hipotez:** izlenme oranı tanıdık açılışlarda (1.e4 e5) daha yüksek. Sıradaki #83 (Vienna, 1.e4 e5) ve #85
+(1.d4, Englund) bunu test edecek. #83 ≥ %50 ve #85 < %45 olursa yeni quiz seçimi 1.e4 açılışlarıyla sınırlanacak.
+Kuyruk: #84–#86 (1,5 gün); bir sonraki incelemede tarama tekrarlanmalı.
+
+---
+
 ## 2026-12-13 22:37 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
