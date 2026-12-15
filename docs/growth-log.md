@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-15 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #85** (15.12 15:38, Englund Bxg3??, 1.d4, ~7 saat) | 17 sn | 175 | **133** | 0 | 0 | 0 | 0 | 9,1 sn | %54 |
+| Brilliant or Blunder #84 (14.12 22:37, Wing Gambit, ~24 saat) | 18 sn | 267 | 207 | 2 | 0 | 3 | 1 | 10,1 sn | %57 |
+| Brilliant or Blunder #83 (14.12 15:37, Vienna Qxg7??) | 17 sn | 282 | 189 | 0 | 2 | 0 | 0 | 11,0 sn | %65 |
+
+40 takipçi (±0). 7 günde 14 profil ziyareti, 0 bio link tıklaması, 60 etkileşen hesap.
+
+**Paylaşım:** #86 `quiz-adv-cxd4` → https://www.instagram.com/reel/Dg_HffTBQKV/
+
+**Teşhis:** #85 (1.d4) izlenme oranında %54 ile kuralın (%45) üstünde kaldı, ama hiç etkileşim almadı (0 beğeni,
+0 yorum). 7 saatlik erişimi 133 ile son 1.e4 quiz'lerinin (aynı saatte ~158–196) altında. 1.d4 quiz'leri (#82, #85)
+daha az etkileşim ve erişim alıyor; fark büyük değil ama tutarlı.
+
+**Değişiklik:** yok (format aynı). Seçim kriteri olarak bundan sonraki taramalar yalnızca 1.e4 açılışlarından yapılacak;
+kuyruktaki #87–#89 zaten 1.e4.
+
+**Sonraki hipotez:** erişimi artırmanın sıradaki tek değişken adayı caption'daki soru ("Would you take it? YES/NO").
+Şu anki "Comment your answer" yerine daha kolay bir tek kelimelik yorum istenebilir. Önce #86–#87 izlenecek.
+Kuyruk: #87–#89 (1,5 gün); bir sonraki incelemede yeni tarama yapılmalı.
+
+---
+
 ## 2026-12-15 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
