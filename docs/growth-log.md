@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-15 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #84** (14.12 22:37, Wing Gambit axb4?? Qe5+, ~17 saat) | 18 sn | 254 | **196** | 2 | 0 | **3** | **1** | 10,5 sn | %60 |
+| Brilliant or Blunder #83 (14.12 15:37, Vienna Qxg7?? mat) | 17 sn | 280 | 187 | 0 | 2 | 0 | 0 | 10,9 sn | %65 |
+| Brilliant or Blunder #82 (13.12 22:38, Colle, 1.d4) | 17 sn | 166 | 137 | 0 | 1 | 0 | 0 | 6,3 sn | %37 |
+| Brilliant or Blunder #81 (13.12 15:38, Danish) | 18 sn | 479 | 336 | 3 | 2 | 0 | 0 | 11,6 sn | %66 |
+
+40 takipçi (±0). 7 günde 14 profil ziyareti, 0 bio link tıklaması, 60 etkileşen hesap.
+
+**Paylaşım:** #85 `quiz-englund-bxg3` (1.d4 testi) → https://www.instagram.com/reel/Dg-Xfiniqix/
+
+**Teşhis:** #84'te haftalardır ilk kez **3 paylaşım (send) + 1 kaydetme** var: 1.000 erişim başına ~20 paylaşım, şimdiye
+kadarki en iyi oran. Son dört 1.e4 quiz'inin izlenme oranı %60–66, 1.d4 olan #82 ise %37. Erişim 137–336 bandında
+dalgalanıyor. İzlenme oranı artık iyi; zayıf kaldıraç erişim, yani hesabın dağıtımı.
+
+**Değişiklik:** yok (iyi giden formatı bozmamak için).
+
+**Sonraki hipotez:** #85 (1.d4) %45'in altında kalırsa yeni quiz'ler yalnızca 1.e4 açılışlarından seçilecek
+(seçim kriteri, format değil). Kuyruk: #86–#89 (2 gün).
+
+---
+
 ## 2026-12-14 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
