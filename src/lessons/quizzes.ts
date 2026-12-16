@@ -1418,6 +1418,54 @@ export const quizItalianBg5Nxe4: Lesson = {
   takeaways: [],
 };
 
+export const quizTwoKnightsNxh8: Lesson = {
+  id: "quiz-twoknights-nxh8",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #90",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Take the *rook*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "Nxe4", "Nxf7", "Qh4"], say: "Our knight forks the queen and the *rook*." },
+    { moves: ["Nxh8"], say: "Knight takes the rook. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizCenterQxa7: Lesson = {
+  id: "quiz-center-qxa7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #91",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Grab *a7*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "d4", "Nxd4", "Nxd4", "exd4", "Qxd4", "Nf6", "e5", "Nd5"], say: "Our queen sits in the *centre*." },
+    { moves: ["Qxa7"], say: "Queen grabs a7. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizPhilidorBg4Nxe5: Lesson = {
+  id: "quiz-philidor-bg4-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #92",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Knight takes *e5*!", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "d6", "d4", "Bg4"], say: "Black's bishop pins our *knight*." },
+    { moves: ["Nxe5"], say: "Knight takes e5 anyway. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1507,4 +1555,7 @@ export const QUIZZES: Lesson[] = [
   quizPhilidorBxf3,
   quizKgFxe5D5,
   quizItalianBg5Nxe4,
+  quizTwoKnightsNxh8,
+  quizCenterQxa7,
+  quizPhilidorBg4Nxe5,
 ];

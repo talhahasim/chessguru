@@ -10,6 +10,39 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-16 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #86** (15.12 22:37, 1.e4 d5 2.e5 … cxd4??, ~17 saat) | 17 sn | 162 | **129** | 0 | 0 | 0 | 0 | 7,5 sn | **%44** |
+| Brilliant or Blunder #85 (15.12 15:38, Englund 1.d4, ~24 saat) | 17 sn | 175 | 133 | 0 | 0 | 0 | 0 | 9,1 sn | %54 |
+| Brilliant or Blunder #84 (14.12 22:37, Wing Gambit) | 18 sn | 268 | 208 | 2 | 0 | 3 | 1 | 10,1 sn | %57 |
+| Brilliant or Blunder #83 (14.12 15:37, Vienna 1.e4 e5) | 17 sn | 282 | 189 | 0 | 2 | 0 | 0 | 11,0 sn | %65 |
+
+40 takipçi (±0). 7 günde 12 profil ziyareti, 0 bio link tıklaması, **44 etkileşen hesap (60'tan düştü)**.
+
+**Paylaşım:** #87 `quiz-philidor-bxf3` (1.e4 e5) → https://www.instagram.com/reel/DhA8Qy1gfqs/
+
+**Teşhis:** 1.e4 e5 olmayan iki quiz (#85 1.d4, #86 1.e4 d5) üst üste ~130 erişimde kaldı ve **hiç beğeni ya da
+yorum almadı**. Son 1.e4 e5 quiz'leri (#80, #81, #83) 189–336 erişim aldı. Seçim kriterini 1.e4 e5 ile sınırlama
+kararı veriyle tutarlı. Etkileşen hesap sayısı 60'tan 44'e indi.
+
+**Değişiklik:** video formatında yok. Caption zaten "Comment your answer" diyor ve Reels izleyicisi caption'ı az okuyor;
+bu yüzden caption'a dokunulmadı. Seçim kriteri (yalnızca 1.e4 e5) bu incelemeden itibaren geçerli.
+
+**Kuyruk:** 1.e4 e5 taramasıyla (25 çizgi) **3 yeni quiz** eklendi. Hepsi mat veya vezir kaybı, derinlik 20'de
+blunder, doğrulama 115 ders / 0 hata, kapaklar kontrol edildi:
+- #90 `quiz-twoknights-nxh8`: 4.Ng5 Nxe4 5.Nxf7 Qh4 6.Nxh8?? Qxf2# (tek hamlede mat). Kanca "Take the *rook*!"
+- #91 `quiz-center-qxa7`: 7.Qxa7?? Bb4+ ve Rxa7 (açarak şah, vezir gider). Kanca "Grab *a7*!"
+- #92 `quiz-philidor-bg4-nxe5`: 3...Bg4 4.Nxe5?? Bxd1 (Legal tuzağı burada çalışmaz). Kanca "Knight takes *e5*!"
+Kuyruk: #88–#92 (2,5 gün), hepsi 1.e4 e5.
+
+**Sonraki hipotez:** #87–#89 (1.e4 e5) ortalaması ≥ 250 erişime dönerse kriter doğrulanmış olur. Dönmezse sıradaki
+tek değişken: PROFILE_CTA'yı (bio linki hâlâ yok) nötr bir "Follow for a daily puzzle" ile değiştirmek. Bunun için
+kullanıcıya sorulacak, çünkü CTA onun isteği.
+
+---
+
 ## 2026-12-15 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
