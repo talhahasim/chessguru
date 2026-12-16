@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-16 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #87** (16.12 15:37, Philidor Bxf3?? Qe6#, ~7 saat) | 16 sn | 132 | **119** | 1 | 0 | 0 | 0 | 7,0 sn | **%43** |
+| Brilliant or Blunder #86 (15.12 22:37, 1.e4 d5) | 17 sn | 162 | 129 | 0 | 0 | 0 | 0 | 7,5 sn | %44 |
+| Brilliant or Blunder #85 (15.12 15:38, 1.d4) | 17 sn | 175 | 133 | 0 | 0 | 0 | 0 | 9,1 sn | %54 |
+
+41 takipçi (+1). 7 günde 12 profil ziyareti, 0 bio link tıklaması, 45 etkileşen hesap.
+
+**Paylaşım:** #88 `quiz-kg-d5-fxe5` → https://www.instagram.com/reel/DhBsTYfMuYA/
+
+**Teşhis:** 1.e4 e5 olan #87 de düşük kaldı: 7 saatte 119 erişim, %43 izlenme. Üst üste üç video ~120–135 bandında,
+izlenme oranı son ikisinde %45'in altında. Bu, kanca değişikliği kuralını tetikliyor. Ancak #87'nin izlenmesi (132)
+150 eşiğinin altında olduğu için rutin kuralı gereği **değişiklik yapılmadı**. "1.e4 e5 daha iyi" hipotezi #87'yle
+desteklenmedi (#87'nin çözümü yine f7'de mat). Genel düşüş hesap düzeyinde de olabilir: etkileşen hesaplar 60'tan 45'e indi.
+
+**Değişiklik:** yok (veri eşiği karşılanmadı).
+
+**Bir sonraki incelemede (eşik sağlanırsa) yapılacak tek değişiklik:** sıradaki quiz'lerin kanca 1. satırı, hamleyi
+tarif etmek yerine merak sorusu olacak. Örneğin "Grab *a7*!" yerine "Would *you* take it?". Kapak ve ses yeniden
+üretilecek. Kullanıcıya ayrıca soruldu: bio linki eklenecek mi, yoksa PROFILE_CTA nötr bir çağrıyla mı değiştirilecek?
+
+---
+
 ## 2026-12-16 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
