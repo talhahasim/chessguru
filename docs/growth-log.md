@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-17 22:36 UTC — planlı inceleme
+
+| Video | Süre | İzlenme | Erişim | Ort. izlenme oranı |
+| --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #90** (17.12 22:05, Two Knights Nxh8?? Qxf2#, ~0,5 saat) | 16 sn | 65 | – | – |
+| Brilliant or Blunder #89 (17.12 15:37, Italian Nxe4?? Bxd8) | 16 sn | 143 | 120 | %37 |
+| Brilliant or Blunder #88 (16.12 22:37) | 16 sn | 141 | 117 | %41 |
+| Brilliant or Blunder #87 (16.12 15:37) | 16 sn | 135 | 122 | %43 |
+
+41 takipçi (±0). 7 günde 11 profil ziyareti, 41 etkileşen hesap.
+
+**Paylaşım:** #90 `quiz-twoknights-nxh8` 22:05'te yedek cron tarafından paylaşıldı →
+https://www.instagram.com/reel/DhENd_aJvzC/ . Tetiklenen paylaşım "son paylaşım 0,5 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** erişim 117–122 aralığında sabit; izlenme oranı düşmeye devam ediyor (%43 → %41 → %37).
+Hesap düzeyindeki durgunluk sürüyor.
+
+**Değişiklik:** yok. #89'un izlenmesi (143) 150 eşiğinin altında. Eşik artık neredeyse hiç aşılamıyor.
+Kullanıcıya yeniden soruldu: eşik ~100'e indirilsin mi (o zaman merak sorusu kancası, ör. "Would *you* take it?", test edilecek)?
+Paylaşım sıklığı 1/gün'e düşürülsün mü?
+
+**Kuyruk:** #91–#92 hazır (~1 gün). Bir sonraki incelemede yeni quiz araması yapılmalı.
+
+---
+
 ## 2026-12-17 15:37 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
