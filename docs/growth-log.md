@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-17 15:37 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #88** (16.12 22:37, KG fxe5?? Qh4+, ~17 saat) | 16 sn | 141 | **117** | 0 | 0 | 0 | 0 | 6,4 sn | **%41** |
+| Brilliant or Blunder #87 (16.12 15:37, Philidor Bxf3??) | 16 sn | 135 | 122 | 1 | 0 | 0 | 0 | 7,0 sn | %43 |
+| Brilliant or Blunder #86 (15.12 22:37) | 17 sn | 166 | 130 | 0 | 0 | 0 | 0 | 7,8 sn | %46 |
+| Brilliant or Blunder #85 (15.12 15:38) | 17 sn | 175 | 133 | 0 | 0 | 0 | 0 | 9,1 sn | %54 |
+
+41 takipçi (±0). 7 günde 11 profil ziyareti, 0 bio link tıklaması, 40 etkileşen hesap (45 → 40).
+
+**Paylaşım:** #89 `quiz-italian-bg5-nxe4` → https://www.instagram.com/reel/DhDhJOkPZdf/
+
+**Teşhis:** dört video üst üste 117–133 erişimde. İzlenme oranı her videoda düşüyor (%54 → %46 → %43 → %41),
+neredeyse hiç beğeni ve yorum yok. Açılış ya da motif fark etmiyor. Bu, içerikten çok hesap düzeyinde bir düşüş;
+Instagram videoları hep aynı küçük kitleye gösteriyor.
+
+**Değişiklik:** yok. #88'in izlenmesi (141) 150 eşiğinin altında.
+**Not (kural sorunu):** erişim kalıcı olarak ~120'ye düştüğü için "en yeni paylaşım ≥ 150 izlenme" eşiği artık hiç
+sağlanamıyor ve rutin hiçbir değişiklik yapamıyor. Kullanıcıya iki şey soruldu: eşiğin ~100'e indirilmesi
+(4 videoluk tutarlı düşük veri yeterince anlamlı) ve paylaşım sıklığının geçici olarak günde 1'e indirilmesi.
+
+**Eşik değişirse yapılacak tek değişiklik:** kanca 1. satırı merak sorusu ("Would *you* take it?") olacak.
+Kuyruk: #90–#92 (1,5 gün).
+
+---
+
 ## 2026-12-16 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Paylaşım | Kaydetme | Ort. izlenme | İzlenme oranı |
