@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-18 22:36 UTC — planlı inceleme
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #92** (18.12 22:00, "Would *you* take e5?", ~0,6 saat) | 17 sn | 85 | – | – | – | – | – |
+| **Brilliant or Blunder #91** (18.12 15:39, "Would *you* grab a7?", ~7 saat) | 18 sn | **246** | **186** | 2 | 2 | 10,4 sn | **%59** |
+| Brilliant or Blunder #90 (17.12 22:05, eski kanca) | 17 sn | 165 | 141 | 0 | 1 | 7,8 sn | %46 |
+| Brilliant or Blunder #89 (17.12 15:38, eski kanca) | 18 sn | 144 | 121 | 0 | 1 | 6,6 sn | %37 |
+
+41 takipçi (±0). 7 günde 13 profil ziyareti (11 → 13), 0 bio link tıklaması, 37 etkileşen hesap (32 → 37).
+
+**Paylaşım:** #92 `quiz-philidor-bg4-nxe5` 22:00'de yedek cron tarafından paylaşıldı →
+https://www.instagram.com/reel/DhGxsAXhZ1c/ . Tetiklenen paylaşım "0,6 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** merak sorusu kancasının ilk videosu (#91) 7 saatte son 5 videonun hepsini geçti: erişim 186 (önceki ~120–140),
+izlenme oranı %59 (önceki %37–46), beğeni/1k 10,8, yorum/1k 10,8. İlk sonuç olumlu, ama tek veri noktası.
+
+**Değişiklik:** yok. Kanca değişikliği henüz tek paylaşımda test edildi (en az 2 gerekiyor). #92 de aynı kalıpla gitti;
+bir sonraki incelemede #91 ve #92 birlikte değerlendirilecek. Kuyrukta #93–#95 var (~1,5 gün).
+
+**Sonraki hipotez:** iki videoda da izlenme oranı %50'nin üstünde kalırsa kanca kalıbı kalıcı olsun.
+Sonraki tek değişken adayı: ikinci kanca satırı ya da ilk 1 saniyedeki hareket hızı.
+
+---
+
 ## 2026-12-18 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Yorum | Ort. izlenme | İzlenme oranı |
