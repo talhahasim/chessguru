@@ -10,6 +10,35 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-18 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #90** (17.12 22:05, Two Knights Nxh8?? Qxf2#, ~17,5 saat) | 17 sn | **161** | **137** | 1 | 7,7 sn | **%46** |
+| Brilliant or Blunder #89 (17.12 15:38) | 18 sn | 144 | 121 | 1 | 6,6 sn | %37 |
+| Brilliant or Blunder #88 (16.12 22:37) | 16 sn | 141 | 117 | 0 | 6,4 sn | %41 |
+| Brilliant or Blunder #87 (16.12 15:37) | 16 sn | 135 | 122 | 0 | 7,0 sn | %43 |
+
+41 takipçi (±0). 7 günde 11 profil ziyareti, 0 bio link tıklaması, 32 etkileşen hesap (41 → 32).
+
+**Paylaşım:** #91 `quiz-center-qxa7` → https://www.instagram.com/reel/DhGGFQthJRv/
+(gece 02:45 ve 06:36'daki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis:** #90, dört videodan sonra ilk kez 150 eşiğini geçti (161 / 137 erişim, %46). Rakam hâlâ düşük,
+ama izlenme oranındaki düşüş durdu (%37 → %46). En zayıf kaldıraç ilk saniyeler: izleyici ortalama 7 sn'de çıkıyor.
+Kanca satırı 1 şimdiye kadar hep bir emirdi ("Grab the pawn!"), izleyiciyi kendine sormaya davet etmiyordu.
+
+**Değişiklik (tek değişken: kanca satırı 1 → merak sorusu):** #91 "Grab *a7*!" → "Would *you* grab a7?",
+#92 "Knight takes *e5*!" → "Would *you* take e5?". Satır 2 ("*Brilliant* or *blunder*?") aynı kaldı. Ses yeniden üretildi,
+typecheck ve validate temiz (0 hata), kapaklar kontrol edildi (metin 3:4 alanının içinde).
+Bundan sonra eklenen quiz'ler de aynı kanca kalıbını kullanacak.
+
+**Hipotez:** izleyiciye doğrudan "sen yapar mıydın?" diye sormak, 0–3 sn'deki kaybı azaltır ve yorumları artırır.
+Başarı ölçütü: #91–#92'de izlenme oranı > %50 ve/veya yorum/1k > 10 (son 4 videonun ortalaması ~%42 ve ~4).
+En az 2 paylaşım sonra değerlendirilecek.
+
+---
+
 ## 2026-12-17 22:36 UTC — planlı inceleme
 
 | Video | Süre | İzlenme | Erişim | Ort. izlenme oranı |
