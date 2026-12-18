@@ -37,6 +37,13 @@ Bundan sonra eklenen quiz'ler de aynı kanca kalıbını kullanacak.
 Başarı ölçütü: #91–#92'de izlenme oranı > %50 ve/veya yorum/1k > 10 (son 4 videonun ortalaması ~%42 ve ~4).
 En az 2 paylaşım sonra değerlendirilecek.
 
+**Kuyruk:** 3 yeni quiz eklendi, hepsi 1.e4 e5 ve yeni kanca kalıbıyla. Stockfish'e göre hepsi blunder; validate 118 ders, 0 hata; ses ve kapaklar kontrol edildi.
+- #93 `quiz-ruy-a6-nxe5`: Ruy Lopez 3...a6 4.Nxe5?? axb5
+- #94 `quiz-italian-d4-nxe4`: Italian 5.d4 Nxe4?? dxc5
+- #95 `quiz-italian-f4-exf4`: 6.f4 exf4?? Qxd4
+
+Kuyrukta #92–#95 var (~2 gün).
+
 ---
 
 ## 2026-12-17 22:36 UTC — planlı inceleme
