@@ -1442,7 +1442,7 @@ export const quizCenterQxa7: Lesson = {
   title: "Brilliant or Blunder #91",
   hero: "w",
   startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  hook: ["Grab *a7*!", "*Brilliant* or *blunder*?"],
+  hook: ["Would *you* grab a7?", "*Brilliant* or *blunder*?"],
   steps: [
     { moves: ["e4", "e5", "Nf3", "Nc6", "d4", "Nxd4", "Nxd4", "exd4", "Qxd4", "Nf6", "e5", "Nd5"], say: "Our queen sits in the *centre*." },
     { moves: ["Qxa7"], say: "Queen grabs a7. *Brilliant*... or *blunder*?" },
@@ -1458,7 +1458,7 @@ export const quizPhilidorBg4Nxe5: Lesson = {
   title: "Brilliant or Blunder #92",
   hero: "w",
   startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  hook: ["Knight takes *e5*!", "*Brilliant* or *blunder*?"],
+  hook: ["Would *you* take e5?", "*Brilliant* or *blunder*?"],
   steps: [
     { moves: ["e4", "e5", "Nf3", "d6", "d4", "Bg4"], say: "Black's bishop pins our *knight*." },
     { moves: ["Nxe5"], say: "Knight takes e5 anyway. *Brilliant*... or *blunder*?" },
