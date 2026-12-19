@@ -10,6 +10,35 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-19 22:37 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #93** (19.12 15:38, "Would *you* grab e5?", ~7 saat) | 17 sn | 227 | 166 | 0 | **0** | 1 | 9,6 sn | **%58** |
+| Brilliant or Blunder #92 (18.12 22:00) | 17 sn | 287 | 219 | 2 | 1 | 0 | 9,2 sn | %54 |
+| Brilliant or Blunder #91 (18.12 15:39) | 18 sn | 326 | 247 | 3 | 2 | 0 | 10,5 sn | %60 |
+| Brilliant or Blunder #90 (17.12 22:05, eski kanca) | 17 sn | 167 | 142 | 0 | 1 | 0 | 7,8 sn | %47 |
+
+41 takipçi (±0). 7 günde 14 profil ziyareti, 0 bio link tıklaması, 34 etkileşen hesap (30 → 34).
+
+**Paylaşım:** #94 `quiz-italian-d4-nxe4` → https://www.instagram.com/reel/DhJa16aMSMV/
+(19:58 ve 21:16'daki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis:** merak sorusu kancası üçüncü videoda da tuttu: #93 %58 izlenme oranı, 7 saatte 166 erişim.
+İzlenme artık sorun değil. Etkileşim ise çok düşük: yorum/1k 0–8, paylaşım hiç yok, takipçi artışı yok.
+Quiz formatı yoruma dayandığı için en zayıf kaldıraç **yorum**.
+
+**Değişiklik (tek değişken: kanca satırı 2 → yorum çağrısı):** #95–#97'de "*Brilliant* or *blunder*?" →
+"Comment *brilliant* or *blunder*!". Kapakta iki satıra kayıyor (y ≈ 1475, 3:4 alanının içinde); hook sesi de
+bu metni okuyor. Ses yeniden üretildi, typecheck ve validate temiz (120 ders, 0 hata), #95 kapağı kontrol edildi.
+CLAUDE.md'deki kanca kuralına test notu düşüldü. Satır 1 (merak sorusu) aynı kaldı.
+
+**Hipotez:** ilk saniyedeki açık yorum çağrısı yorum/1k'yı artırır (hedef > 15; son 4 videonun ortalaması ~5).
+İzlenme oranının %50'nin altına düşmemesi gerekir. #95 ve #96 ile değerlendirilecek.
+Kuyrukta #95–#97 var (~1,5 gün).
+
+---
+
 ## 2026-12-19 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |

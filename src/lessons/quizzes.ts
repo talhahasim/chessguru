@@ -1506,7 +1506,7 @@ export const quizItalianExf4: Lesson = {
   title: "Brilliant or Blunder #95",
   hero: "b",
   startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  hook: ["Would *you* take f4?", "*Brilliant* or *blunder*?"],
+  hook: ["Would *you* take f4?", "Comment *brilliant* or *blunder*!"],
   steps: [
     { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "d4", "Bxd4", "Nxd4", "Nxd4", "f4"], say: "White offers the *f-pawn*." },
     { moves: ["exf4"], say: "Pawn takes f4. *Brilliant*... or *blunder*?" },
@@ -1522,7 +1522,7 @@ export const quizTwoKnightsE5Nxd4: Lesson = {
   title: "Brilliant or Blunder #96",
   hero: "w",
   startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  hook: ["Would *you* take d4?", "*Brilliant* or *blunder*?"],
+  hook: ["Would *you* take d4?", "Comment *brilliant* or *blunder*!"],
   steps: [
     { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "d4", "exd4", "e5", "d5"], say: "Black strikes back with *d5*." },
     { moves: ["Nxd4"], say: "Knight takes d4. *Brilliant*... or *blunder*?" },
@@ -1538,7 +1538,7 @@ export const quizBerlinExd4: Lesson = {
   title: "Brilliant or Blunder #97",
   hero: "b",
   startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  hook: ["Would *you* grab d4?", "*Brilliant* or *blunder*?"],
+  hook: ["Would *you* grab d4?", "Comment *brilliant* or *blunder*!"],
   steps: [
     { moves: ["e4", "e5", "Nf3", "Nc6", "Bb5", "Nf6", "O-O", "Nxe4", "d4", "Nd6", "Bxc6"], say: "White takes on *c6*." },
     { moves: ["exd4"], say: "Pawn takes d4. *Brilliant*... or *blunder*?" },
