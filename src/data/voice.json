@@ -3113,6 +3113,50 @@
     "file": "voice/quiz-italian-f4-exf4/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-twoknights-e5-nxd4": {
+   "hook": {
+    "text": "Would you take d4? Brilliant or blunder?",
+    "file": "voice/quiz-twoknights-e5-nxd4/hook-d6d3b4b7.mp3",
+    "seconds": 2.353
+   },
+   "step-0": {
+    "text": "Black strikes back with d5.",
+    "file": "voice/quiz-twoknights-e5-nxd4/step-0-e733abb9.mp3",
+    "seconds": 1.64
+   },
+   "step-1": {
+    "text": "Knight takes d4. Brilliant... Or blunder?",
+    "file": "voice/quiz-twoknights-e5-nxd4/step-1-e8bf785c.mp3",
+    "seconds": 2.575
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-twoknights-e5-nxd4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-berlin-bxc6-exd4": {
+   "hook": {
+    "text": "Would you grab d4? Brilliant or blunder?",
+    "file": "voice/quiz-berlin-bxc6-exd4/hook-2059472a.mp3",
+    "seconds": 2.44
+   },
+   "step-0": {
+    "text": "White takes on c6.",
+    "file": "voice/quiz-berlin-bxc6-exd4/step-0-dfec4545.mp3",
+    "seconds": 1.339
+   },
+   "step-1": {
+    "text": "Pawn takes d4. Brilliant... Or blunder?",
+    "file": "voice/quiz-berlin-bxc6-exd4/step-1-09e46cd0.mp3",
+    "seconds": 2.671
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-berlin-bxc6-exd4/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

@@ -10,6 +10,39 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-19 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #92** (18.12 22:00, "Would *you* take e5?", ~17,5 saat) | 17 sn | **264** | **204** | 2 | 0 | 9,2 sn | **%54** |
+| **Brilliant or Blunder #91** (18.12 15:39, "Would *you* grab a7?", ~24 saat) | 18 sn | **326** | **246** | 3 | 2 | 10,5 sn | **%60** |
+| Brilliant or Blunder #90 (17.12 22:05, eski kanca) | 17 sn | 167 | 142 | 0 | 1 | 7,8 sn | %47 |
+| Brilliant or Blunder #89 (17.12 15:38, eski kanca) | 18 sn | 144 | 121 | 0 | 1 | 6,6 sn | %37 |
+
+41 takipçi (±0). 7 günde 14 profil ziyareti (13 → 14), 0 bio link tıklaması, 30 etkileşen hesap.
+
+**Paylaşım:** #93 `quiz-ruy-a6-nxe5` → https://www.instagram.com/reel/DhIqyOYR__0/
+(gece 02:40 ve 06:12'deki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis (kanca testi, 2 paylaşım):** merak sorusu kancası iki videoda da başarı ölçütünü geçti.
+İzlenme oranı %37–47'den %54–60'a, erişim ~120–140'tan 204–246'ya çıktı; beğeni/1k ~10.
+Yorum hâlâ düşük (#92'de 0) ve paylaşım/kaydetme yok; en zayıf kaldıraç artık bunlar.
+
+**Değişiklik:** yeni bir içerik değişkeni yok. Kanca kalıbı **kalıcı** yapıldı (CLAUDE.md'ye kural olarak eklendi:
+satır 1 izleyiciye soru, en fazla ~19 karakter, art arda iki quiz aynı kanca metnini kullanmaz).
+Kalıbın tutarlı olduğunu #93 ile bir kez daha doğrulamak için bu turda başka değişken eklenmedi.
+
+**Kuyruk:** 2 yeni quiz eklendi (Stockfish: blunder; validate 120 ders, 0 hata; ses ve kapaklar kontrol edildi).
+- #96 `quiz-twoknights-e5-nxd4`: 5.e5 d5 6.Nxd4?? dxc4, kanca "Would *you* take d4?"
+- #97 `quiz-berlin-bxc6-exd4`: 6.Bxc6 exd4?? (taş geri alınmıyor), kanca "Would *you* grab d4?"
+
+Kuyrukta #94–#97 var (~2 gün).
+
+**Sonraki hipotez (tek değişken):** yorumu artırmak için satır 2'yi "*Brilliant* or *blunder*?" yerine
+yorum çağrısı yapan bir soruya çevirmek. #93 de ≥ %50 kalırsa bir sonraki geçerli incelemede test edilecek.
+
+---
+
 ## 2026-12-18 22:36 UTC — planlı inceleme
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
