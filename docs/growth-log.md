@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-20 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #95** (20.12 15:38, satır 2 = "Comment *brilliant* or *blunder*!", siyah, ~7 saat) | 17 sn | 171 | 136 | 2 | **0** | 8,5 sn | %49 |
+| Brilliant or Blunder #94 (19.12 22:38, siyah) | 17 sn | 172 | 133 | 0 | 0 | 7,2 sn | %43 |
+| Brilliant or Blunder #93 (19.12 15:38, beyaz) | 17 sn | 341 | 254 | 0 | 0 | 9,7 sn | %58 |
+| Brilliant or Blunder #92 (18.12 22:00, beyaz) | 17 sn | 287 | 219 | 2 | 1 | 9,2 sn | %54 |
+
+41 takipçi (±0). 7 günde 10 profil ziyareti, 0 bio link tıklaması, 30 etkileşen hesap (27 → 30).
+
+**Paylaşım:** #96 `quiz-twoknights-e5-nxd4` (beyaz; satır 2 testinin 2. videosu) → https://www.instagram.com/reel/DhL_k4OzQO3/
+(20:19 ve 21:35'teki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis:** yorum çağrısının ilk videosu #95: 7 saatte 0 yorum, beğeni/1k 14,7, izlenme oranı %49 (#94'ten iyi,
+#91–#93'ten zayıf). Satır 2 yorum getirmedi ama izlenmeyi de belirgin biçimde düşürmedi; tek veri noktası.
+Bir örüntü dikkat çekiyor: merak kancalı videolarda siyah taraf quizler (#94 %43 / 133, #95 %49 / 136) beyaz taraf
+quizlerin (#91–#93 %54–60 / 219–254) gerisinde. İzleyici tahtayı ters (siyah altta) görünce daha erken çıkıyor olabilir.
+Bu henüz bir hipotez; #96 (beyaz) ve #97 (siyah) ile kontrol edilecek.
+
+**Değişiklik:** yok. Satır 2 testi yalnızca 1 paylaşımda ölçüldü; #96 ile 2. veri gelecek.
+
+**Sonraki hipotezler:**
+(1) Satır 2: #95 ve #96'da yorum/1k ≤ 5 kalırsa yorum çağrısı işe yaramıyor demektir; izlenmeye zarar verdiyse eski
+satıra dönülür.
+(2) Siyah taraf etkisi: doğrulanırsa sonraki quizler beyaz tarafa (beyaz alttayken yapılan hamle) ağırlık verir.
+Kuyruk: #97–#99 (~1,5 gün).
+
+---
+
 ## 2026-12-20 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
