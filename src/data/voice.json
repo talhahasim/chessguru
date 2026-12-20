@@ -3157,6 +3157,50 @@
     "file": "voice/quiz-berlin-bxc6-exd4/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-hungarian-bxf7": {
+   "hook": {
+    "text": "Would you take f7? Comment brilliant or blunder!",
+    "file": "voice/quiz-hungarian-bxf7/hook-d375c070.mp3",
+    "seconds": 2.781
+   },
+   "step-0": {
+    "text": "Black takes our d-pawn.",
+    "file": "voice/quiz-hungarian-bxf7/step-0-8ab128df.mp3",
+    "seconds": 1.256
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on f7! Brilliant... Or blunder?",
+    "file": "voice/quiz-hungarian-bxf7/step-1-01f6ab88.mp3",
+    "seconds": 3.169
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-hungarian-bxf7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-evans-bxf2": {
+   "hook": {
+    "text": "Would you take f2? Comment brilliant or blunder!",
+    "file": "voice/quiz-evans-bxf2/hook-a7999593.mp3",
+    "seconds": 2.638
+   },
+   "step-0": {
+    "text": "White offers the b-pawn.",
+    "file": "voice/quiz-evans-bxf2/step-0-87322333.mp3",
+    "seconds": 1.387
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on f2! Brilliant... Or blunder?",
+    "file": "voice/quiz-evans-bxf2/step-1-a266df11.mp3",
+    "seconds": 3.069
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-evans-bxf2/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

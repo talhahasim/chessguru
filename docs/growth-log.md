@@ -10,6 +10,39 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-20 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #94** (19.12 22:38, "Would *you* grab e4?", siyah, ~17 saat) | 17 sn | 168 | **131** | 0 | 0 | 0 | 7,3 sn | **%44** |
+| Brilliant or Blunder #93 (19.12 15:38, "Would *you* grab e5?", beyaz) | 17 sn | 341 | 254 | 0 | 0 | 1 | 9,7 sn | %58 |
+| Brilliant or Blunder #92 (18.12 22:00) | 17 sn | 287 | 219 | 2 | 1 | 0 | 9,2 sn | %54 |
+| Brilliant or Blunder #91 (18.12 15:39) | 18 sn | 326 | 247 | 3 | 2 | 0 | 10,5 sn | %60 |
+
+41 takipçi (±0). 7 günde 10 profil ziyareti, 0 bio link tıklaması, 27 etkileşen hesap (34 → 27).
+
+**Paylaşım:** #95 `quiz-italian-f4-exf4` (satır 2 yorum çağrısı testinin ilk videosu) → https://www.instagram.com/reel/DhLPkIjNGIp/
+(02:23 ve 06:20'deki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis:** #93 24 saatte 254 erişime çıktı; merak kancalı ilk 3 videonun ortalaması ~240. #94 ise 131 erişim ve %44
+ile geriledi. Yeni kancalı ilk siyah taraf quizi bu; ama #77 ve #89 gibi eski siyah quizler hem iyi hem kötü gitti,
+yani taraf tek başına açıklama değil. Tek veri noktası olduğu için tesadüf de olabilir. Yorum ve paylaşım hâlâ ~0.
+
+**Değişiklik:** yok. Satır 2 yorum çağrısı testi #95 ile daha yeni başladı; #95 ve #96 sonuçları beklenecek.
+
+**Kuyruk:** 13 yeni açılış dizisinde (Evans, Hungarian, Four Knights, Göring, Bishop's Opening, Center Game,
+Elephant vb.) quiz araması yapıldı. Çoğu aday basit taş asmaydı. En iyi iki aday, "sahte feda" tipi olduğu için
+eklendi (Stockfish: blunder; validate 122 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #98 `quiz-hungarian-bxf7` (beyaz): 4...exd4 5.Bxf7+?? Kxf7, kanca "Would *you* take f7?"
+- #99 `quiz-evans-bxf2` (siyah): 4.b4 Bxf2+?? Kxf2, kanca "Would *you* take f2?"
+
+İkisi de satır 2 test kalıbını ("Comment *brilliant* or *blunder*!") kullanıyor. Kuyrukta #96–#99 var (~2 gün).
+
+**Sonraki hipotez:** #95 ve #96'da yorum/1k > 15 ve izlenme oranı ≥ %50 olursa yorum çağrısı kalıcı olur;
+izlenme düşerse satır 2 eski haline döner.
+
+---
+
 ## 2026-12-19 22:37 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |

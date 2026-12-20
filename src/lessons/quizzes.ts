@@ -1546,6 +1546,38 @@ export const quizBerlinExd4: Lesson = {
   takeaways: [],
 };
 
+export const quizHungarianBxf7: Lesson = {
+  id: "quiz-hungarian-bxf7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #98",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take f7?", "Comment *brilliant* or *blunder*!"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Be7", "d4", "exd4"], say: "Black takes our *d-pawn*." },
+    { moves: ["Bxf7+"], say: "Bishop sacrifice on f7! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizEvansBxf2: Lesson = {
+  id: "quiz-evans-bxf2",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #99",
+  hero: "b",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take f2?", "Comment *brilliant* or *blunder*!"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4"], say: "White offers the *b-pawn*." },
+    { moves: ["Bxf2+"], say: "Bishop sacrifice on f2! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1643,4 +1675,6 @@ export const QUIZZES: Lesson[] = [
   quizItalianExf4,
   quizTwoKnightsE5Nxd4,
   quizBerlinExd4,
+  quizHungarianBxf7,
+  quizEvansBxf2,
 ];
