@@ -10,6 +10,36 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-21 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #96** (20.12 22:38, satır 2 = yorum çağrısı, beyaz, ~17 saat) | 17 sn | 197 | 161 | 0 | **0** | 6,4 sn | **%38** |
+| **Brilliant or Blunder #95** (20.12 15:38, satır 2 = yorum çağrısı, siyah) | 17 sn | 171 | 136 | 2 | **0** | 8,5 sn | %49 |
+| Brilliant or Blunder #94 (19.12 22:38, siyah) | 17 sn | 172 | 133 | 0 | 0 | 7,2 sn | %43 |
+| Brilliant or Blunder #93 (19.12 15:38, beyaz) | 17 sn | 341 | 254 | 0 | 0 | 9,7 sn | %58 |
+
+41 takipçi (±0). 7 günde 5 profil ziyareti (10 → 5), 0 bio link tıklaması, 25 etkileşen hesap (30 → 25).
+
+**Paylaşım:** #97 `quiz-berlin-bxc6-exd4` (satır 2 eski haline döndürüldü) → https://www.instagram.com/reel/DhN0aqwgnAy/
+(02:40 ve 07:16'daki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis (satır 2 testi, 2 paylaşım):** "Comment *brilliant* or *blunder*!" başarısız oldu. İki videoda da 0 yorum geldi
+(hedef > 15/1k); izlenme oranı %49 ve %38 ile merak kancalı ilk üç videonun (%54–60) altında kaldı. İki satırlık
+uzun metin ve emir kipi, soru biçimli "Brilliant or blunder?" kadar merak uyandırmıyor gibi.
+Siyah taraf hipotezi zayıfladı: #96 beyaz taraf olduğu halde en düşük izlenme oranını aldı.
+Erişim #94'ten bu yana 133–161'de sabit; #91–#93'teki 219–254 sıçraması sürmedi.
+
+**Değişiklik (tek değişken: geri alma):** #97–#99'da satır 2 yeniden "*Brilliant* or *blunder*?" oldu.
+Ses yeniden üretildi, validate temiz (122 ders, 0 hata), #97 kapağı kontrol edildi, CLAUDE.md'deki kural güncellendi.
+
+**Sonraki hipotez:** eski satır 2 ile #97 ve #98 izlenme oranını yeniden ≥ %50'ye çıkarırsa düşüşün sebebi satır 2
+denemesiydi. Çıkmazsa sorun içerikte: daha merak uyandıran pozisyonlar (#98–#99 gibi sahte fedalar) ve kancada daha
+güçlü bir vaat denenebilir. Yorum için video yerine caption/yanıt tarafı düşünülmeli.
+Kuyruk: #98–#99 (~1 gün); bir sonraki incelemede yeni quiz araması gerekli.
+
+---
+
 ## 2026-12-20 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
