@@ -69,8 +69,8 @@ The first frame of every video must be a finished cover that can be used as the 
   wrong ones a ❌ "not quite" reply (varied pools, never giving the answer away); comments with no clear answer
   are ignored. "Already replied" = one of the comment's replies is ours (no state stored).
 - Posting order: from the 8th trap+defense pair on, one quiz follows each pair (`QUIZ_AFTER_PAIRS`).
-- Quiz hook line 1 is a curiosity question to the viewer, e.g. "Would *you* grab a7?" (≤ 19 visible chars; line 2 was
-  "*Brilliant* or *blunder*?", being tested from #95 as "Comment *brilliant* or *blunder*!" for comments, see growth log). Tested Dec 18 on #91/#92: watch 37–47% → 54–60%, reach ~130 → 204–246. Avoid the same
+- Quiz hook line 1 is a curiosity question to the viewer, e.g. "Would *you* grab a7?" (≤ 19 visible chars; line 2 stays
+  "*Brilliant* or *blunder*?": "Comment *brilliant* or *blunder*!" on #95/#96 got 0 comments and 38–49% watch, reverted). Tested Dec 18 on #91/#92: watch 37–47% → 54–60%, reach ~130 → 204–246. Avoid the same
   hook text on two consecutive quizzes.
 - 3D quizzes: `quiz-3d` composition (`src/three/Quiz3D.tsx`, prop `lessonId`) renders any quiz lesson on the 3D set,
   reusing the lesson's voice clips; same no-spoiler rules. Render locally (~30 min, `--gl=swangle`), put the MP4 +

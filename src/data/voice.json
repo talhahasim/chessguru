@@ -3094,9 +3094,9 @@
   },
   "quiz-italian-f4-exf4": {
    "hook": {
-    "text": "Would you take f4? Comment brilliant or blunder!",
-    "file": "voice/quiz-italian-f4-exf4/hook-ef78b43e.mp3",
-    "seconds": 2.64
+    "text": "Would you take f4? Brilliant or blunder?",
+    "file": "voice/quiz-italian-f4-exf4/hook-00d1d319.mp3",
+    "seconds": 2.204
    },
    "step-0": {
     "text": "White offers the f-pawn.",
@@ -3116,9 +3116,9 @@
   },
   "quiz-twoknights-e5-nxd4": {
    "hook": {
-    "text": "Would you take d4? Comment brilliant or blunder!",
-    "file": "voice/quiz-twoknights-e5-nxd4/hook-2aacf6ca.mp3",
-    "seconds": 2.715
+    "text": "Would you take d4? Brilliant or blunder?",
+    "file": "voice/quiz-twoknights-e5-nxd4/hook-d6d3b4b7.mp3",
+    "seconds": 2.353
    },
    "step-0": {
     "text": "Black strikes back with d5.",
@@ -3138,9 +3138,9 @@
   },
   "quiz-berlin-bxc6-exd4": {
    "hook": {
-    "text": "Would you grab d4? Comment brilliant or blunder!",
-    "file": "voice/quiz-berlin-bxc6-exd4/hook-879ff476.mp3",
-    "seconds": 2.815
+    "text": "Would you grab d4? Brilliant or blunder?",
+    "file": "voice/quiz-berlin-bxc6-exd4/hook-2059472a.mp3",
+    "seconds": 2.44
    },
    "step-0": {
     "text": "White takes on c6.",
@@ -3160,9 +3160,9 @@
   },
   "quiz-hungarian-bxf7": {
    "hook": {
-    "text": "Would you take f7? Comment brilliant or blunder!",
-    "file": "voice/quiz-hungarian-bxf7/hook-d375c070.mp3",
-    "seconds": 2.781
+    "text": "Would you take f7? Brilliant or blunder?",
+    "file": "voice/quiz-hungarian-bxf7/hook-5fc19fd2.mp3",
+    "seconds": 2.365
    },
    "step-0": {
     "text": "Black takes our d-pawn.",
@@ -3182,9 +3182,9 @@
   },
   "quiz-evans-bxf2": {
    "hook": {
-    "text": "Would you take f2? Comment brilliant or blunder!",
-    "file": "voice/quiz-evans-bxf2/hook-a7999593.mp3",
-    "seconds": 2.638
+    "text": "Would you take f2? Brilliant or blunder?",
+    "file": "voice/quiz-evans-bxf2/hook-d5777edd.mp3",
+    "seconds": 2.253
    },
    "step-0": {
     "text": "White offers the b-pawn.",
