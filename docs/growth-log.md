@@ -10,6 +10,39 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-21 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #97** (21.12 15:39, satır 2 geri alındı, siyah, ~7 saat) | 17 sn | 166 | 127 | 0 | 0 | 9,4 sn | **%54** |
+| Brilliant or Blunder #96 (20.12 22:38, yorum çağrısı) | 17 sn | 197 | 161 | 0 | 0 | 6,4 sn | %38 |
+| Brilliant or Blunder #95 (20.12 15:38, yorum çağrısı) | 17 sn | 171 | 136 | 2 | 0 | 8,5 sn | %49 |
+| Brilliant or Blunder #94 (19.12 22:38) | 17 sn | 172 | 133 | 0 | 0 | 7,2 sn | %43 |
+
+41 takipçi (±0). 7 günde 5 profil ziyareti, 0 bio link tıklaması, 25 etkileşen hesap.
+
+**Paylaşım:** #98 `quiz-hungarian-bxf7` (sahte feda Bxf7+) → https://www.instagram.com/reel/DhOkbHCBuC6/
+
+**Teşhis:** satır 2 eski haline döndükten sonraki ilk video #97'de izlenme oranı %54'e çıktı (yorum çağrılı
+videolarda %38–49'du). Geri almanın doğru olduğuna dair ilk işaret bu, ama erişim (127) hâlâ düşük.
+Yorum, beğeni ve paylaşım neredeyse sıfır; hesap düzeyindeki etkileşim (25 hesap, 5 profil ziyareti) zayıf.
+
+**Değişiklik:** yok. Geri alma henüz 1 paylaşımda ölçüldü; #98 ile ikinci veri gelecek.
+
+**Kuyruk:** 10 yeni dizide arama yapıldı (Giuoco Pianissimo, Ruy d3, Philidor Bc4, Qh5 Bc5, Petrov Bc4 vb.).
+Adayların çoğu Bxf7+/Bxf2+ sahte fedasıydı. #98–#99 zaten bu motifte olduğu için, çeşitlilik adına farklı iki aday
+eklendi (Stockfish: blunder; validate 124 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #100 `quiz-petrov-bc4-nxe5` (beyaz): 4...Nxc3 5.Nxe5?? Nxd1, kanca "Would *you* grab e5?"
+- #101 `quiz-qh5-ng5-qxf7` (beyaz): 5...Nh6 6.Qxf7+?? Nxf7, kanca "Would *you* go Qxf7?"
+
+Kuyrukta #99–#101 var (~1,5 gün). Kullanılmayan Bxf7+/Bxf2+ adayları ileride kullanılabilir
+(scratchpad/search/out7.txt).
+
+**Sonraki hipotez:** #98 de ≥ %50 olursa format sabit kalır. Bir sonraki tek değişken, erişim için içerik seçimi olabilir:
+sahte feda (#98–#99, #101) ile açgözlü alma (#100) karşılaştırılacak.
+
+---
+
 ## 2026-12-21 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |

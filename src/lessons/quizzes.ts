@@ -1578,6 +1578,38 @@ export const quizEvansBxf2: Lesson = {
   takeaways: [],
 };
 
+export const quizPetrovBc4Nxe5: Lesson = {
+  id: "quiz-petrov-bc4-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #100",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* grab e5?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nf6", "Bc4", "Nxe4", "Nc3", "Nxc3"], say: "Black's knight jumps to *c3*." },
+    { moves: ["Nxe5"], say: "Knight grabs e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizQh5Qxf7: Lesson = {
+  id: "quiz-qh5-ng5-qxf7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #101",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* go Qxf7?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Bc4", "Bc5", "Qh5", "Qe7", "Nf3", "Nc6", "Ng5", "Nh6"], say: "Queen, bishop and knight all aim at *f7*." },
+    { moves: ["Qxf7+"], say: "Queen takes f7 with check! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1677,4 +1709,6 @@ export const QUIZZES: Lesson[] = [
   quizBerlinExd4,
   quizHungarianBxf7,
   quizEvansBxf2,
+  quizPetrovBc4Nxe5,
+  quizQh5Qxf7,
 ];
