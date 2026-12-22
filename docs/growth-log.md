@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-22 22:36 UTC — planlı inceleme (15:35 incelemesi kaçtı)
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #99** (22.12 21:43, Evans Bxf2+, ~1 saat) | 17 sn | 135 | 58 | 0 | 0 | 0 | 5,0 sn | (erken) |
+| **Brilliant or Blunder #98** (21.12 22:38, Hungarian Bxf7+, ~24 saat) | 18 sn | 237 | **178** | 1 | 1 | 1 | 9,5 sn | **%53** |
+| Brilliant or Blunder #97 (21.12 15:39, satır 2 geri alındı) | 17 sn | 172 | 133 | 0 | 0 | 0 | 9,4 sn | %54 |
+| Brilliant or Blunder #96 (20.12 22:38, yorum çağrısı) | 17 sn | 198 | 162 | 0 | 0 | 0 | 6,4 sn | %38 |
+
+41 takipçi (±0). 7 günde 9 profil ziyareti, 0 bio link tıklaması, 25 etkileşen hesap.
+
+**Paylaşım aksaklığı:** 15:35 inceleme tetikleyicisi bu oturuma ~7 saat gecikmeyle ulaştı. Yedek cron'lar
+16:47 ve 18:17'de hiç çalışmadı (GitHub zamanlanmış işleri yük altında atlayabiliyor). #99 `quiz-evans-bxf2`
+ancak 21:41'deki gecikmeli bir yedek çalışmayla paylaşıldı → https://www.instagram.com/reel/DhRC7icRV_K/ .
+22:35 dispatch "0,9 saat önce" diyerek atladı. Sonuç: bugün 2 yerine **1 paylaşım** oldu.
+
+**Teşhis:** satır 2 geri alma iki videoda doğrulandı (#97 %54, #98 %53; yorum çağrılı videolarda %38–49'du).
+Merak kancası ve "*Brilliant* or *blunder*?" kalıbı sabit kalıyor. Sahte feda #98, 24 saatte 178 erişimle son 5 videonun
+en iyilerinden. Erişim genel olarak 130–180 bandında; yorum ve paylaşım hâlâ ~0.
+
+**Değişiklik:** yok. En yeni paylaşım #99 1 saatten yeni (≥ 6 saat kuralı).
+
+**Sonraki hipotez:** sahte feda motifi (#98, #99, #101) ile açgözlü alma motifi (#100) karşılaştırılacak. Feda videoları
+erişimde belirgin şekilde öndeyse sonraki taramalar sahte fedaya ağırlık verecek
+(scratchpad/search/out7.txt'de kullanılmamış Bxf7+/Bxf2+ adayları var). Kuyruk: #100–#101 (~1 gün).
+
+---
+
 ## 2026-12-21 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
