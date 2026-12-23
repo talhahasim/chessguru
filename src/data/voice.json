@@ -3245,6 +3245,50 @@
     "file": "voice/quiz-qh5-ng5-qxf7/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-bishops-bxd5": {
+   "hook": {
+    "text": "Would you take d5? Brilliant or blunder?",
+    "file": "voice/quiz-bishops-bxd5/hook-1a1a54a0.mp3",
+    "seconds": 2.301
+   },
+   "step-0": {
+    "text": "Black builds a big centre.",
+    "file": "voice/quiz-bishops-bxd5/step-0-43b42a79.mp3",
+    "seconds": 1.369
+   },
+   "step-1": {
+    "text": "Bishop takes d5. Brilliant... Or blunder?",
+    "file": "voice/quiz-bishops-bxd5/step-1-e7de8151.mp3",
+    "seconds": 2.655
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-bishops-bxd5/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-vienna-bc4-bxf7": {
+   "hook": {
+    "text": "Would you hit f7? Brilliant or blunder?",
+    "file": "voice/quiz-vienna-bc4-bxf7/hook-5b9e6fc0.mp3",
+    "seconds": 2.29
+   },
+   "step-0": {
+    "text": "Our bishop eyes f7.",
+    "file": "voice/quiz-vienna-bc4-bxf7/step-0-d00694d9.mp3",
+    "seconds": 1.408
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on f7! Brilliant... Or blunder?",
+    "file": "voice/quiz-vienna-bc4-bxf7/step-1-01f6ab88.mp3",
+    "seconds": 3.169
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-vienna-bc4-bxf7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

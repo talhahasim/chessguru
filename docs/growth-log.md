@@ -10,6 +10,37 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-23 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #99** (22.12 21:43, Evans Bxf2+, siyah, ~18 saat) | 17 sn | 143 | 124 | 0 | 0 | 0 | 6,8 sn | **%39** |
+| Brilliant or Blunder #98 (21.12 22:38, Hungarian Bxf7+, beyaz) | 18 sn | 237 | 178 | 1 | 1 | 1 | 9,5 sn | %53 |
+| Brilliant or Blunder #97 (21.12 15:39, siyah) | 17 sn | 172 | 133 | 0 | 0 | 0 | 9,4 sn | %54 |
+| Brilliant or Blunder #96 (20.12 22:38, beyaz, yorum çağrısı) | 17 sn | 198 | 162 | 0 | 0 | 0 | 6,4 sn | %38 |
+
+41 takipçi (±0). 7 günde 9 profil ziyareti, 0 bio link tıklaması, 24 etkileşen hesap.
+
+**Paylaşım:** #100 `quiz-petrov-bc4-nxe5` (açgözlü alma, beyaz) → https://www.instagram.com/reel/DhS9_0NRCrF/
+(Gece 23:04 ve 03:39'daki yedek cron'lar doğru şekilde atladı.)
+
+**Teşhis:** sahte fedalar karışık sonuç verdi: beyaz #98 %53 / 178 erişim, siyah #99 %39 / 124. #99, cron aksaklığı yüzünden
+21:43'te (Türkiye 00:43) geç paylaşılmıştı; düşük sonuç kısmen saatten de kaynaklanıyor olabilir. Merak kancalı 9
+videonun özeti: beyaz taraf ortalama ~%54 / ~200 erişim, siyah taraf ~%47 / ~130. Siyah taraf hipotezi yeniden güçleniyor.
+
+**Değişiklik:** yok. #99'un izlenmesi (143) 150 eşiğinin altında.
+
+**Kuyruk:** 2 beyaz taraf quiz eklendi (Stockfish: blunder; validate 126 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #102 `quiz-bishops-bxd5`: Bishop's Opening 5...Bd6 6.Bxd5?? cxd5, kanca "Would *you* take d5?"
+- #103 `quiz-vienna-bc4-bxf7`: Vienna 3...Nc6 4.Bxf7+?? Kxf7, kanca "Would *you* hit f7?"
+
+Kuyrukta #101–#103 var (~1,5 gün), hepsi beyaz taraf.
+
+**Sonraki hipotez:** #100–#103'ün hepsi beyaz tarafta. Ortalamaları ≥ %50 izlenme ve ≥ 170 erişim olursa siyah taraf
+quizleri bırakılır (tek değişken: quiz tarafı). Bu kayıtla değişken fiilen test ediliyor.
+
+---
+
 ## 2026-12-22 22:36 UTC — planlı inceleme (15:35 incelemesi kaçtı)
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
