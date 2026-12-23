@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-23 22:37 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #100** (23.12 15:39, Petrov Nxe5??, beyaz, ~7 saat) | 18 sn | 154 | 120 | 2 | 0 | 9,3 sn | **%53** |
+| Brilliant or Blunder #99 (22.12 21:43, Evans Bxf2+, siyah) | 17 sn | 144 | 125 | 0 | 0 | 6,7 sn | %39 |
+| Brilliant or Blunder #98 (21.12 22:38, Hungarian Bxf7+, beyaz) | 18 sn | 237 | 178 | 1 | 1 | 9,5 sn | %53 |
+| Brilliant or Blunder #97 (21.12 15:39, siyah) | 17 sn | 172 | 133 | 0 | 0 | 9,4 sn | %54 |
+
+41 takipçi (±0). 7 günde 10 profil ziyareti, 0 bio link tıklaması, 26 etkileşen hesap.
+
+**Paylaşım:** #101 `quiz-qh5-ng5-qxf7` (beyaz, Qxf7+??) → https://www.instagram.com/reel/DhTuCbGoiwG/
+(21:37'deki yedek cron "6,0 saat" sınırında doğru şekilde atladı.)
+
+**Teşhis:** beyaz taraf testinin ilk videosu #100: 7 saatte %53 izlenme oranı ve 120 erişim; izlenme iyi, erişim henüz orta.
+Açgözlü alma (#100) ile sahte feda (#98) izlenme oranında aynı (%53).
+
+**Değişiklik:** yok. Eşik karşılandı (154 izlenme, 7 saat), ama beyaz taraf testi (#100–#103) sürüyor. İkinci bir değişken
+eklemek sonucu karıştırır.
+
+**Sonraki hipotez:** #100–#103 bittiğinde, ortalama ≥ %50 izlenme ve ≥ 170 erişim olursa yeni quizler yalnız beyaz taraftan
+seçilir. Kuyruk: #102–#103 (~1 gün); bir sonraki incelemede yeni arama gerekli.
+
+---
+
 ## 2026-12-23 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
