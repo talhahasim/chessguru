@@ -3289,6 +3289,50 @@
     "file": "voice/quiz-vienna-bc4-bxf7/cta-d129159f.mp3",
     "seconds": 4.879
    }
+  },
+  "quiz-philidor-bxf3-exd6": {
+   "hook": {
+    "text": "Would you take d6? Brilliant or blunder?",
+    "file": "voice/quiz-philidor-bxf3-exd6/hook-957b37ae.mp3",
+    "seconds": 2.353
+   },
+   "step-0": {
+    "text": "Black takes our knight.",
+    "file": "voice/quiz-philidor-bxf3-exd6/step-0-71492ecb.mp3",
+    "seconds": 1.032
+   },
+   "step-1": {
+    "text": "Pawn takes d6. Brilliant... Or blunder?",
+    "file": "voice/quiz-philidor-bxf3-exd6/step-1-f242d153.mp3",
+    "seconds": 2.67
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-philidor-bxf3-exd6/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
+  },
+  "quiz-pianissimo-bxf7": {
+   "hook": {
+    "text": "Would you go bishop takes f7? Brilliant or blunder?",
+    "file": "voice/quiz-pianissimo-bxf7/hook-85d5519b.mp3",
+    "seconds": 2.837
+   },
+   "step-0": {
+    "text": "Both sides develop calmly.",
+    "file": "voice/quiz-pianissimo-bxf7/step-0-d6fa00df.mp3",
+    "seconds": 1.483
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on f7! Brilliant... Or blunder?",
+    "file": "voice/quiz-pianissimo-bxf7/step-1-01f6ab88.mp3",
+    "seconds": 3.169
+   },
+   "cta": {
+    "text": "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-pianissimo-bxf7/cta-d129159f.mp3",
+    "seconds": 4.879
+   }
   }
  }
 }

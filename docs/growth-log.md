@@ -10,6 +10,37 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-24 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #101** (23.12 22:39, Qh5 Qxf7+??, beyaz, ~17 saat) | 17 sn | 183 | 139 | 0 | 1 | 8,5 sn | %48 |
+| **Brilliant or Blunder #100** (23.12 15:39, Petrov Nxe5??, beyaz, ~24 saat) | 18 sn | 166 | 128 | 2 | 0 | 9,3 sn | %53 |
+| Brilliant or Blunder #99 (22.12 21:43, siyah) | 17 sn | 144 | 125 | 0 | 0 | 6,7 sn | %39 |
+| Brilliant or Blunder #98 (21.12 22:38, beyaz) | 18 sn | 237 | 178 | 1 | 1 | 9,5 sn | %53 |
+
+41 takipçi (±0). 7 günde 10 profil ziyareti, 0 bio link tıklaması, 23 etkileşen hesap.
+
+**Paylaşım:** #102 `quiz-bishops-bxd5` (beyaz) → https://www.instagram.com/reel/DhViugtBqGm/
+
+**Teşhis:** beyaz taraf testinin ilk iki videosu: %53 / 128 ve %48 / 139. İzlenme oranı siyah #99'dan (%39) iyi,
+ama erişim hedefin (≥ 170) altında. Taraf izlenmeyi etkiliyor gibi, erişimi tek başına açıklamıyor.
+Yorum, paylaşım ve takipçi hâlâ ~0; hesap düzeyinde etkileşim düşük kalıyor (23 hesap).
+
+**Değişiklik:** yok. Beyaz taraf testi (#100–#103) sürüyor.
+
+**Kuyruk:** 2 beyaz taraf quiz eklendi (Stockfish: blunder; validate 128 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #104 `quiz-philidor-bxf3-exd6`: 4.dxe5 Bxf3 5.exd6?? Bxd1, kanca "Would *you* take d6?"
+- #105 `quiz-pianissimo-bxf7`: 5...d6 6.Bxf7+?? Kxf7, kanca "Would *you* go Bxf7?"
+
+Kuyrukta #103–#105 var (~1,5 gün).
+
+**Sonraki hipotez:** taraf testi bittiğinde (#103 sonrası) erişim hâlâ ~130'da kalırsa, sıradaki tek değişken içerik değil
+format olmalı: örneğin kısaltılmış video (~13 sn) ya da cevabı videonun sonunda kısa bir "reveal" ile göstermek
+(şu an cevap hiç gösterilmiyor; kural değişikliği gerektirdiği için kullanıcıya sorulacak).
+
+---
+
 ## 2026-12-23 22:37 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
