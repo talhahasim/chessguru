@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-24 22:36 UTC — planlı inceleme
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #103** (24.12 21:39, Vienna Bxf7+, beyaz, ~1 saat) | 17 sn | 148 | 102 | 1 | 0 | 8,2 sn | (erken) %48 |
+| **Brilliant or Blunder #102** (24.12 15:38, Bishop's Bxd5, beyaz, ~7 saat) | 17 sn | 166 | 134 | 2 | 0 | 7,2 sn | %43 |
+| Brilliant or Blunder #101 (23.12 22:39, Qxf7+, beyaz) | 17 sn | 186 | 142 | 0 | 1 | 8,5 sn | %49 |
+| Brilliant or Blunder #100 (23.12 15:39, Nxe5, beyaz) | 18 sn | 169 | 130 | 2 | 0 | 9,3 sn | %53 |
+
+41 takipçi (±0). 7 günde 11 profil ziyareti, 0 bio link tıklaması, 25 etkileşen hesap.
+
+**Paylaşım:** #103 `quiz-vienna-bc4-bxf7` 21:39'da yedek cron ile paylaşıldı → https://www.instagram.com/reel/DhWMDhrNQKb/ .
+22:35 dispatch "1,0 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis (beyaz taraf testi #100–#103):** izlenme oranı %43–53, ortalama ~%48; siyah taraf quizleri ~%44 (#94, #95, #97, #99).
+Erişim 130–142 ile hedefin (≥ 170) altında kaldı. Taraf ne izlenmeyi belirgin şekilde değiştiriyor ne de erişimi.
+#91–#93'teki 219–254 erişim tekrarlanmadı. Hesap ~130 erişim bandında sıkışmış durumda; yorum, paylaşım ve takipçi ~0.
+
+**Değişiklik:** yok. En yeni paylaşım #103 1 saatten yeni. Taraf testi sonuçsuz: beyaz taraf tercih edilir ama zorunlu değil.
+
+**Sonraki hipotez (format, tek değişken):** içerik ve kanca varyasyonları erişimi ~130'dan çıkarmıyor. Sıradaki aday:
+videoyu kısaltmak (17 sn → ~12–13 sn; kurulum hamlelerini daha hızlı oynatmak, geri sayımı kısaltmak). Kısa videoda
+izlenme oranı ve tekrar izleme yükselir; Instagram bunu dağıtım sinyali olarak kullanır. Bir sonraki geçerli incelemede
+(#103 ≥ 6 saat ve ≥ 150 izlenme) uygulanabilir. Kuyruk: #104–#105 (~1 gün).
+
+---
+
 ## 2026-12-24 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
