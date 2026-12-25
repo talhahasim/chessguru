@@ -10,6 +10,38 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-25 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #103** (24.12 21:39, Vienna Bxf7+, beyaz, ~18 saat) | 17 sn | **194** | 149 | 1 | 0 | 7,9 sn | %46 |
+| Brilliant or Blunder #102 (24.12 15:38, beyaz) | 17 sn | 172 | 140 | 2 | 0 | 7,2 sn | %42 |
+| Brilliant or Blunder #101 (23.12 22:39, beyaz) | 17 sn | 186 | 142 | 0 | 1 | 8,5 sn | %49 |
+| Brilliant or Blunder #100 (23.12 15:39, beyaz) | 18 sn | 169 | 131 | 2 | 0 | 9,2 sn | %52 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 0 bio link tıklaması, 19 etkileşen hesap (25 → 19).
+
+**Paylaşım:** #104 `quiz-philidor-bxf3-exd6` → https://www.instagram.com/reel/DhYHhnGB7Hi/ (eski uzunlukta, ~17,6 sn).
+
+**Teşhis:** beyaz taraf testi bitti (#100–#103: %42–52 izlenme, 131–149 erişim). Taraf erişimi değiştirmiyor.
+Ortalama izlenme süresi 7–9 sn, video ise ~17,6 sn: izleyicinin çoğu kapanıştan önce çıkıyor. Kapanış tek başına 6,5 sn
+(CTA sesi 4,9 sn); "Brilliant or blunder" bir videoda üç kez söyleniyor (kanca, soru, CTA).
+
+**Değişiklik (tek değişken: video uzunluğu, #105'ten itibaren):**
+- Quiz CTA sesi kısaltıldı: "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile." →
+  "Comment your answer! Want an AI chess coach? Tap my profile." (PROFILE_CTA korunuyor; ekrandaki kapanış aynı.)
+- Quizlerde 6 ya da daha fazla hamlelik kurulum adımları hızlı oynuyor (`T.quizFastAfter` = 5; eskiden 9+ hamle).
+- Soru adımı ve "3·2·1 DECIDE NOW" geri sayımı aynı kaldı.
+
+Sonuç: quizler ~17,6 sn yerine 14,9–16,3 sn; soru hamlesi 7–8. saniyede geliyor. Ses yeniden üretildi, typecheck ve validate
+temiz (128 ders, 0 hata), #105'in 0. kare, geri sayım ve kapanış kareleri kontrol edildi. CLAUDE.md'ye not düşüldü.
+
+**Hipotez:** daha kısa video, aynı ortalama izlenme süresiyle daha yüksek izlenme oranı (> %55) demek. Tekrar izleme de
+artarsa erişim ~130'un üstüne çıkar. #105 ve #106 ile değerlendirilecek.
+Kuyruk: yalnız #105 kaldı. Bu inceleme sonrası yeni quizler eklenecek.
+
+---
+
 ## 2026-12-24 22:36 UTC — planlı inceleme
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |

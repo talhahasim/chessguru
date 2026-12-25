@@ -106,6 +106,8 @@ The first frame of every video must be a finished cover that can be used as the 
 ## Retention & engagement (from the first stats: 13 s average watch on a 48 s video)
 
 - No title card after the hook; opening moves play fast (`T.move`, `T.quickGap`); target length 20–30 s.
+- Quizzes are shorter (test from #105, Dec 25): setups of 6+ moves play fast (`T.quizFastAfter`) and the quiz CTA voice
+  no longer repeats "Brilliant or blunder?" (~15–16 s instead of ~17.6 s). See growth log before changing.
 - The key moment (brilliant move / the mistake / mate) must land by **~12 s**: viewers leave at ~15 s on average.
   Group setup moves into one step with one short line instead of narrating every move.
 - Trap videos also pop a yellow "Send this to a friend who falls for it" sticker (screen only) right after the key

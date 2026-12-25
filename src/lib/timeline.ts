@@ -9,6 +9,7 @@ export const T = {
   move: 11, // frames a piece takes to slide
   quickGap: 4, // pause between quickly played moves in one step
   fastAfter: 8, // steps with more moves than this are a setup and play faster:
+  quizFastAfter: 5, // quizzes: setups of 6+ moves already play fast (shorter video, Dec 25 test)
   fastMove: 8,
   fastGap: 2,
   afterMove: 4, // delay before arrows / badge appear
@@ -78,7 +79,7 @@ export const buildTimeline = (lesson: Lesson): Timeline => {
     const stepMoves: MoveEvent[] = [];
     // Long setup steps (a whole opening in one go) play faster, so the key moment still lands by ~12 s
     // (the long-setup traps Stafford/Kieninger were watched far less: 35-40% vs 48-57%).
-    const fast = (step.moves?.length ?? 0) > T.fastAfter;
+    const fast = (step.moves?.length ?? 0) > (lesson.kind === "quiz" ? T.quizFastAfter : T.fastAfter);
     const moveFrames = fast ? T.fastMove : T.move;
     const gap = fast ? T.fastGap : T.quickGap;
     (step.moves ?? []).forEach((_, i, arr) => {

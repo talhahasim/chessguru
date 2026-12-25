@@ -46,7 +46,7 @@ export const narrationSegments = (lesson: Lesson): NarrationSegment[] => [
         ? SITE_IN_REELS
           ? "Brilliant or blunder? Comment your answer! Want an AI chess coach? chess senpai dot com."
           : PROFILE_CTA
-            ? "Brilliant or blunder? Comment your answer! Want an AI chess coach? Tap my profile."
+            ? "Comment your answer! Want an AI chess coach? Tap my profile."
             : "Brilliant or blunder? Comment your answer. I reply to everyone!"
         : GUIDE_CTA
           ? lesson.kind === "defense"
