@@ -10,6 +10,33 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-25 22:36 UTC — planlı inceleme
+
+Not: stats'taki "Length/Watch %" artık yeni (kısa) uzunluğu kullanıyor. Aşağıdaki oranlar gerçek uzunluklarla hesaplandı:
+#104 ve öncesi ~17,6 sn, #105 16,2 sn.
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #105** (25.12 21:41, Pianissimo Bxf7+, **kısa format**, ~1 saat) | 16,2 sn | 147 | 110 | 0 | 0 | 5,1 sn | (erken) |
+| Brilliant or Blunder #104 (25.12 15:38, Philidor exd6, eski format) | 17,6 sn | 185 | 135 | 0 | **2** | 10,2 sn | **%58** |
+| Brilliant or Blunder #103 (24.12 21:39) | 17,6 sn | 194 | 150 | 1 | 0 | 7,9 sn | %45 |
+| Brilliant or Blunder #102 (24.12 15:38) | 17,6 sn | 172 | 140 | 2 | 0 | 7,2 sn | %41 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 0 bio link tıklaması, 21 etkileşen hesap.
+
+**Paylaşım:** #105 `quiz-pianissimo-bxf7` 21:41'de yedek cron ile paylaşıldı → https://www.instagram.com/reel/DhYxBNwhv5C/ .
+22:35 dispatch "0,9 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** #104 (eski format, Philidor exd6??) 10,2 sn ortalama izlenme ve 2 yorumla son haftanın en iyi izlenme
+süresini aldı. Kısa formatın ilk videosu #105 henüz 1 saatlik; değerlendirme için erken.
+
+**Değişiklik:** yok. Kısa format testi #105 ile yeni başladı; #106 ile ikinci veri gelecek.
+
+**Sonraki hipotez:** #105 ve #106'da izlenme oranı (gerçek uzunlukla) > %55 olursa kısa format kalıcı olur.
+Kuyruk: #106–#108 (~1,5 gün).
+
+---
+
 ## 2026-12-25 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
