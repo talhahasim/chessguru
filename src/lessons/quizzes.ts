@@ -1674,6 +1674,54 @@ export const quizPianissimoBxf7: Lesson = {
   takeaways: [],
 };
 
+export const quizEvansNxe5: Lesson = {
+  id: "quiz-evans-ba5-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #106",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take e5?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "b4", "Bxb4", "c3", "Ba5"], say: "We gave a pawn for *fast attack*." },
+    { moves: ["Nxe5"], say: "Knight takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizItalianH6Bxh6: Lesson = {
+  id: "quiz-italian-h6-bxh6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #107",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take h6?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "h6", "O-O", "Nf6", "d4", "exd4"], say: "Black played the slow *h6*." },
+    { moves: ["Bxh6"], say: "Bishop sacrifice on h6! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizGiuocoNa4Bxf7: Lesson = {
+  id: "quiz-giuoco-na4-bxf7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #108",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* hit f7?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Nc3", "Bc5", "d3", "d6", "Na4", "Bb6"], say: "Our knight chases the *bishop*." },
+    { moves: ["Bxf7+"], say: "Bishop sacrifice on f7! *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1779,4 +1827,7 @@ export const QUIZZES: Lesson[] = [
   quizViennaBxf7,
   quizPhilidorExd6,
   quizPianissimoBxf7,
+  quizEvansNxe5,
+  quizItalianH6Bxh6,
+  quizGiuocoNa4Bxf7,
 ];

@@ -3333,6 +3333,72 @@
     "file": "voice/quiz-pianissimo-bxf7/cta-2b8b6c8b.mp3",
     "seconds": 3.524
    }
+  },
+  "quiz-evans-ba5-nxe5": {
+   "hook": {
+    "text": "Would you take e5? Brilliant or blunder?",
+    "file": "voice/quiz-evans-ba5-nxe5/hook-f335fcbd.mp3",
+    "seconds": 2.225
+   },
+   "step-0": {
+    "text": "We gave a pawn for fast attack.",
+    "file": "voice/quiz-evans-ba5-nxe5/step-0-a987e969.mp3",
+    "seconds": 1.609
+   },
+   "step-1": {
+    "text": "Knight takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-evans-ba5-nxe5/step-1-a2b021c4.mp3",
+    "seconds": 2.625
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-evans-ba5-nxe5/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-italian-h6-bxh6": {
+   "hook": {
+    "text": "Would you take h6? Brilliant or blunder?",
+    "file": "voice/quiz-italian-h6-bxh6/hook-5f4a05bf.mp3",
+    "seconds": 2.297
+   },
+   "step-0": {
+    "text": "Black played the slow h6.",
+    "file": "voice/quiz-italian-h6-bxh6/step-0-f69a7808.mp3",
+    "seconds": 1.409
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on h6! Brilliant... Or blunder?",
+    "file": "voice/quiz-italian-h6-bxh6/step-1-47f8d062.mp3",
+    "seconds": 3.094
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-italian-h6-bxh6/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-giuoco-na4-bxf7": {
+   "hook": {
+    "text": "Would you hit f7? Brilliant or blunder?",
+    "file": "voice/quiz-giuoco-na4-bxf7/hook-5b9e6fc0.mp3",
+    "seconds": 2.29
+   },
+   "step-0": {
+    "text": "Our knight chases the bishop.",
+    "file": "voice/quiz-giuoco-na4-bxf7/step-0-ebc002f6.mp3",
+    "seconds": 1.37
+   },
+   "step-1": {
+    "text": "Bishop sacrifice on f7! Brilliant... Or blunder?",
+    "file": "voice/quiz-giuoco-na4-bxf7/step-1-01f6ab88.mp3",
+    "seconds": 3.169
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-giuoco-na4-bxf7/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
   }
  }
 }

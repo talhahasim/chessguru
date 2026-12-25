@@ -38,7 +38,12 @@ temiz (128 ders, 0 hata), #105'in 0. kare, geri sayım ve kapanış kareleri kon
 
 **Hipotez:** daha kısa video, aynı ortalama izlenme süresiyle daha yüksek izlenme oranı (> %55) demek. Tekrar izleme de
 artarsa erişim ~130'un üstüne çıkar. #105 ve #106 ile değerlendirilecek.
-Kuyruk: yalnız #105 kaldı. Bu inceleme sonrası yeni quizler eklenecek.
+**Kuyruk:** 3 beyaz taraf quiz eklendi (Stockfish: blunder; validate 131 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #106 `quiz-evans-ba5-nxe5`: Evans 5...Ba5 6.Nxe5?? Nxe5, kanca "Would *you* take e5?"
+- #107 `quiz-italian-h6-bxh6`: 5.d4 exd4 6.Bxh6?? Rxh6, kanca "Would *you* take h6?"
+- #108 `quiz-giuoco-na4-bxf7`: 6.Na4 Bb6 7.Bxf7+?? Kxf7, kanca "Would *you* hit f7?"
+
+Kuyrukta #105–#108 var (~2 gün), hepsi kısa formatta.
 
 ---
 
