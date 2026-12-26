@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-26 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #105** (25.12 21:41, Pianissimo Bxf7+, **kısa format**, ~18 saat) | 16,2 sn | 150 | 129 | 0 | 0 | **5,4 sn** | **%33** |
+| Brilliant or Blunder #104 (25.12 15:38, Philidor exd6, eski format) | 17,6 sn | 195 | 143 | 0 | 2 | 9,9 sn | %56 |
+| Brilliant or Blunder #103 (24.12 21:39) | 17,6 sn | 195 | 151 | 1 | 0 | 7,9 sn | %45 |
+| Brilliant or Blunder #102 (24.12 15:38) | 17,6 sn | 172 | 140 | 2 | 0 | 7,2 sn | %41 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 0 bio link tıklaması, 15 etkileşen hesap (21 → 15).
+
+**Paylaşım:** #106 `quiz-evans-ba5-nxe5` (kısa format, ikinci test videosu) → https://www.instagram.com/reel/DhasS5_BBZY/
+
+**Teşhis:** kısa formatın ilk videosu #105, 5,4 sn ortalama izlenme ve %33 izlenme oranıyla son iki haftanın en zayıfı.
+Ancak #105'te hızlı oynanan kurulum 7 hamleydi ve soru hamlesi "Bxf7+" önceki iki günde zaten iki kez (#98, #103) gelmişti.
+Düşüş formattan mı yoksa tekrar eden motiften mi kaynaklanıyor, tek veriyle ayırt edilemiyor. Erişim (129) değişmedi.
+
+**Değişiklik:** yok. Kısa format yalnız 1 videoda test edildi (kural: ≥ 2 video).
+
+**Karar kuralı (#106 sonrası, ≥ 6 saat ve ≥ 150 izlenme olunca):** #106'nın ortalama izlenmesi de < 7 sn ya da oranı
+< %45 olursa kısa format geri alınır (`T.quizFastAfter` kaldırılır, CTA sesi eski haline döner). #106 ≥ %55 olursa
+format kalıcı olur ve #105 motif tekrarı sayılır. Not: #108 de bir Bxf7+ quizi; kuyruğa farklı motifler eklenmeli.
+Kuyruk: #107–#108 (~1 gün).
+
+---
+
 ## 2026-12-25 22:36 UTC — planlı inceleme
 
 Not: stats'taki "Length/Watch %" artık yeni (kısa) uzunluğu kullanıyor. Aşağıdaki oranlar gerçek uzunluklarla hesaplandı:
