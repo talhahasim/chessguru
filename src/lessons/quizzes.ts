@@ -1722,6 +1722,38 @@ export const quizGiuocoNa4Bxf7: Lesson = {
   takeaways: [],
 };
 
+export const quizTwoKnightsNxh7: Lesson = {
+  id: "quiz-twoknights-na5-nxh7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #109",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* grab h7?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Nf6", "Ng5", "d5", "exd5", "Na5"], say: "Our knight jumped to *g5*. Black hits our bishop." },
+    { moves: ["Nxh7"], say: "Knight takes h7. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizGiuocoC3Nxe5: Lesson = {
+  id: "quiz-giuoco-c3-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #110",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* grab e5?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bc4", "Bc5", "c3", "Nf6"], say: "A calm *Italian* game." },
+    { moves: ["Nxe5"], say: "Knight takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -1830,4 +1862,6 @@ export const QUIZZES: Lesson[] = [
   quizEvansNxe5,
   quizItalianH6Bxh6,
   quizGiuocoNa4Bxf7,
+  quizTwoKnightsNxh7,
+  quizGiuocoC3Nxe5,
 ];

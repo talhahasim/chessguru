@@ -32,7 +32,12 @@ Düşüş formattan mı yoksa tekrar eden motiften mi kaynaklanıyor, tek veriyl
 **Karar kuralı (#106 sonrası, ≥ 6 saat ve ≥ 150 izlenme olunca):** #106'nın ortalama izlenmesi de < 7 sn ya da oranı
 < %45 olursa kısa format geri alınır (`T.quizFastAfter` kaldırılır, CTA sesi eski haline döner). #106 ≥ %55 olursa
 format kalıcı olur ve #105 motif tekrarı sayılır. Not: #108 de bir Bxf7+ quizi; kuyruğa farklı motifler eklenmeli.
-Kuyruk: #107–#108 (~1 gün).
+**Kuyruk:** 2 beyaz taraf quiz eklendi; ikisi de f7 motifi değil (Stockfish: blunder; validate 133 ders, 0 hata;
+ses ve kapaklar kontrol edildi):
+- #109 `quiz-twoknights-na5-nxh7`: Two Knights 5...Na5 6.Nxh7?? Nxh7, kanca "Would *you* grab h7?"
+- #110 `quiz-giuoco-c3-nxe5`: Giuoco 4...Nf6 5.Nxe5?? Nxe5, kanca "Would *you* grab e5?"
+
+Kuyrukta #107–#110 var (~2 gün).
 
 ---
 

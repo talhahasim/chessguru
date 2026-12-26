@@ -3399,6 +3399,50 @@
     "file": "voice/quiz-giuoco-na4-bxf7/cta-2b8b6c8b.mp3",
     "seconds": 3.524
    }
+  },
+  "quiz-twoknights-na5-nxh7": {
+   "hook": {
+    "text": "Would you grab h7? Brilliant or blunder?",
+    "file": "voice/quiz-twoknights-na5-nxh7/hook-850c8889.mp3",
+    "seconds": 2.49
+   },
+   "step-0": {
+    "text": "Our knight jumped to g5. Black hits our bishop.",
+    "file": "voice/quiz-twoknights-na5-nxh7/step-0-80d1ce44.mp3",
+    "seconds": 2.792
+   },
+   "step-1": {
+    "text": "Knight takes h7. Brilliant... Or blunder?",
+    "file": "voice/quiz-twoknights-na5-nxh7/step-1-a008b428.mp3",
+    "seconds": 2.718
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-twoknights-na5-nxh7/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-giuoco-c3-nxe5": {
+   "hook": {
+    "text": "Would you grab e5? Brilliant or blunder?",
+    "file": "voice/quiz-giuoco-c3-nxe5/hook-c88e17cc.mp3",
+    "seconds": 2.297
+   },
+   "step-0": {
+    "text": "A calm Italian game.",
+    "file": "voice/quiz-giuoco-c3-nxe5/step-0-144f2f5b.mp3",
+    "seconds": 1.196
+   },
+   "step-1": {
+    "text": "Knight takes e5. Brilliant... Or blunder?",
+    "file": "voice/quiz-giuoco-c3-nxe5/step-1-a2b021c4.mp3",
+    "seconds": 2.625
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-giuoco-c3-nxe5/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
   }
  }
 }
