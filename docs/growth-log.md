@@ -10,6 +10,31 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-26 22:36 UTC — planlı inceleme
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #107** (26.12 21:50, Italian Bxh6, kısa format, ~45 dk) | 16,0 sn | 120 | 57 | 0 | 0 | 5,7 sn | (erken) |
+| **Brilliant or Blunder #106** (26.12 15:38, Evans Nxe5, kısa format, ~7 saat) | 15,5 sn | **224** | **160** | 0 | 1 | 8,9 sn | **%57** |
+| Brilliant or Blunder #105 (25.12 21:41, Pianissimo Bxf7+, kısa format) | 16,2 sn | 151 | 130 | 0 | 0 | 5,5 sn | %34 |
+| Brilliant or Blunder #104 (25.12 15:38, eski format) | 17,6 sn | 195 | 143 | 0 | 2 | 9,9 sn | %56 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 16 etkileşen hesap.
+
+**Paylaşım:** #107 `quiz-italian-h6-bxh6` 21:50'de yedek cron ile paylaşıldı → https://www.instagram.com/reel/DhbW7paPEEZ/ .
+22:35 dispatch "0,8 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** kısa formatın ikinci videosu #106, 7 saatte 224 izlenme ve 160 erişim aldı (#93'ten beri en yüksek erişim).
+İzlenme oranı %57. Karar kuralına göre (≥ %55) **kısa format kalıcı**. #105'in düşük sonucu büyük olasılıkla Bxf7+ motifinin
+tekrarından (#98, #103, #105). Ders: aynı soru motifi 3 gün içinde tekrar etmemeli.
+
+**Değişiklik:** yok. Kısa format 2 videoda test edildi ve kaldı; yeni değişiklik için en yeni video (#107) çok yeni.
+
+**Sonraki hipotez:** motif çeşitliliği. #108 yine Bxf7+ (#105'ten 3 video sonra); #109 Nxh7 ile yer değiştirmek bir
+seçenek. Bir sonraki incelemede #107 verisiyle birlikte karar verilecek. Kuyruk: #108–#110 (~1,5 gün).
+
+---
+
 ## 2026-12-26 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
