@@ -11822,6 +11822,204 @@
     "type": "cp",
     "value": 14
    }
+  },
+  "quiz-qgd-bg5-nxd5": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5 f8e7 c3d5",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 19
+     },
+     "best": "g8f6",
+     "bestSan": "Nf6",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 26
+     },
+     "best": "c2c4",
+     "bestSan": "c4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 28
+     },
+     "best": "e7e6",
+     "bestSan": "e6",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": 23
+     },
+     "best": "b1c3",
+     "bestSan": "Nc3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3",
+     "eval": {
+      "type": "cp",
+      "value": 22
+     },
+     "best": "f8b4",
+     "bestSan": "Bb4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkb1r/ppp2ppp/4pn2/3p4/2PP4/2N5/PP2PPPP/R1BQKBNR w KQkq - 2 4",
+     "eval": {
+      "type": "cp",
+      "value": 28
+     },
+     "best": "c4d5",
+     "bestSan": "cxd5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkb1r/ppp2ppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR b KQkq - 3 4",
+     "eval": {
+      "type": "cp",
+      "value": 22
+     },
+     "best": "f8e7",
+     "bestSan": "Be7",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk2r/ppp1bppp/4pn2/3p2B1/2PP4/2N5/PP2PPPP/R2QKBNR w KQkq - 4 5",
+     "eval": {
+      "type": "cp",
+      "value": 20
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqk2r/ppp1bppp/4pn2/3N2B1/2PP4/8/PP2PPPP/R2QKBNR b KQkq - 0 5",
+     "eval": {
+      "type": "cp",
+      "value": -647
+     },
+     "best": "e6d5",
+     "bestSan": "exd5",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": 24
+   }
+  },
+  "quiz-kingsgambit-g5-nxg5": {
+   "line": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|e2e4 e7e5 f2f4 e5f4 g1f3 g7g5 f3g5",
+   "positions": [
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 35
+     },
+     "best": "e2e4",
+     "bestSan": "e4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+     "eval": {
+      "type": "cp",
+      "value": 32
+     },
+     "best": "c7c5",
+     "bestSan": "c5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": 34
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2",
+     "eval": {
+      "type": "cp",
+      "value": -48
+     },
+     "best": "e5f4",
+     "bestSan": "exf4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3",
+     "eval": {
+      "type": "cp",
+      "value": -41
+     },
+     "best": "g1f3",
+     "bestSan": "Nf3",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq - 1 3",
+     "eval": {
+      "type": "cp",
+      "value": -41
+     },
+     "best": "g7g5",
+     "bestSan": "g5",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1p1p/8/6p1/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": -46
+     },
+     "best": "d2d4",
+     "bestSan": "d4",
+     "depth": 20
+    },
+    {
+     "fen": "rnbqkbnr/pppp1p1p/8/6N1/4Pp2/8/PPPP2PP/RNBQKB1R b KQkq - 0 4",
+     "eval": {
+      "type": "cp",
+      "value": -641
+     },
+     "best": "d8g5",
+     "bestSan": "Qxg5",
+     "depth": 20
+    }
+   ],
+   "quizAlt": {
+    "type": "cp",
+    "value": -47
+   }
   }
  }
 }

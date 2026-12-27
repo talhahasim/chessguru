@@ -10,6 +10,38 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-27 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #107** (26.12 21:50, Italian Bxh6, kısa format, ~18 saat) | 16,0 sn | 178 | 145 | 1 | 0 | 7,1 sn | %44 |
+| **Brilliant or Blunder #106** (26.12 15:38, Evans Nxe5, kısa format, ~24 saat) | 15,5 sn | **401** | **290** | 2 | 2 | 9,2 sn | **%59** |
+| Brilliant or Blunder #105 (25.12 21:41, Pianissimo Bxf7+, kısa format) | 16,2 sn | 152 | 131 | 0 | 0 | 5,5 sn | %34 |
+| Brilliant or Blunder #104 (25.12 15:38, eski format) | 17,6 sn | 195 | 143 | 0 | 2 | 9,9 sn | %56 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 18 etkileşen hesap.
+
+**Paylaşım:** #108 `quiz-twoknights-na5-nxh7` → https://www.instagram.com/reel/DhdRLDOqD_B/
+
+**Teşhis:** #106 24 saatte 401 izlenme ve 290 erişime çıktı: hesabın en iyi quiz sonucu (önceki en iyi #93: 254).
+Kısa formatta erişim üst sınırı aşıldı. Ancak #105 (%34) ve #107 (%44) zayıf; video başına fark büyük.
+Ortak nokta: iyi giden #104 ve #106'da soru hamlesi merkezi bir taş alımı (exd6, Nxe5), zayıf olanlarda kenar fedası
+(Bxf7+, Bxh6). Kenar fedalarında izleyici cevabı hemen "blunder" diye tahmin ediyor olabilir.
+
+**Değişiklik (tek, sıra):** #108 Bxf7+ (Giuoco) ile #109 Nxh7'nin (Two Knights) sırası değişti. Nxh7 öne alındı,
+Bxf7+ #109 oldu (#105'teki Bxf7+'dan 4 video sonra). Hamle ve metin değişmedi; typecheck ve validate temiz.
+
+**Kuyruk:** 2 yeni beyaz taraf quiz eklendi, ikisi de taş alımı (Stockfish: blunder; validate 135 ders, 0 hata; ses ve
+kapaklar kontrol edildi):
+- #111 `quiz-qgd-bg5-nxd5`: QGD 4...Be7 5.Nxd5?? exd5, kanca "Would *you* grab d5?"
+- #112 `quiz-kingsgambit-g5-nxg5`: King's Gambit 3...g5 4.Nxg5?? Qxg5, kanca "Would *you* take g5?"
+(Exchange French Bxh7 elendi: #36'da yayınlanmış French Bxh7+ "brilliant" quizine çok benziyordu.)
+
+**Sonraki hipotez:** merkezi "bedava taş alımı" quizleri (Nxe5, Nxd5, Nxg5) kenar fedalarından daha iyi izleniyor.
+#108–#112 ile izlenecek. Kuyrukta #109–#112 var (~2 gün).
+
+---
+
 ## 2026-12-26 22:36 UTC — planlı inceleme
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
