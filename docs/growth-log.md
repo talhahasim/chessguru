@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-27 22:36 UTC — planlı inceleme
+
+| Video | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #109** (27.12 22:16, Giuoco Bxf7+, ~20 dk) | 0 | 0 | 0 | 0 | 0 | – | (erken) |
+| **Brilliant or Blunder #108** (27.12 15:39, Two Knights Nxh7, ~7 saat) | 173 | 133 | 0 | 1 | **2** | 7,2 sn | %46 |
+| Brilliant or Blunder #107 (26.12 21:50, Bxh6) | 178 | 145 | 1 | 0 | 0 | 7,1 sn | %44 |
+| Brilliant or Blunder #106 (26.12 15:38, Evans Nxe5) | 401 | 291 | 2 | 2 | 0 | 9,2 sn | %59 |
+
+41 takipçi (±0). 7 günde 8 profil ziyareti, 21 etkileşen hesap.
+
+**Paylaşım:** #109 `quiz-giuoco-na4-bxf7` 22:16'da yedek cron ile paylaşıldı → https://www.instagram.com/reel/Dhd-q_hSxyG/ .
+22:35 dispatch "0,3 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** #108 (Nxh7, kenar taşı alımı) %46 izlenme oranıyla #107 (Bxh6) ile aynı bantta. İlk kez 2 kaydetme geldi.
+"Merkezi taş alımı" hipotezini destekliyor: kenar (h7, h6, f7) soruları %34–46, merkez (e5, d6) soruları %56–59.
+
+**Değişiklik:** yok. En yeni video #109 20 dakikalık; #108'den sonra tek değişkenli test için yeterli veri yok.
+
+**Sonraki hipotez:** #110 (Nxe5), #111 (Nxd5) ve #112 (Nxg5) merkezi ya da merkeze yakın taş alımları. Bu üçü %55'in
+üstündeyse yeni quizler yalnız merkez alımlarından seçilecek ve kural CLAUDE.md'ye yazılacak. Kuyruk: #110–#112 (~1,5 gün).
+
+---
+
 ## 2026-12-27 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
