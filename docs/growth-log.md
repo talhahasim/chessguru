@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-28 22:36 UTC — planlı inceleme + paylaşım
+
+| Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #110** (28.12 15:38, Giuoco Nxe5, ~7 saat) | merkez alımı | 146 | 106 | 1 | 0 | 0 | 6,9 sn | %46 |
+| Brilliant or Blunder #109 (27.12 22:16, Giuoco Bxf7+) | kenar fedası | 159 | 125 | 1 | 0 | 0 | 6,9 sn | %41 |
+| Brilliant or Blunder #108 (27.12 15:39, Two Knights Nxh7) | kenar | 177 | 137 | 0 | 1 | 2 | 7,0 sn | %45 |
+| Brilliant or Blunder #106 (26.12 15:38, Evans Nxe5) | merkez alımı | 401 | 291 | 2 | 2 | 0 | 9,2 sn | %59 |
+
+41 takipçi (±0). 7 günde 6 profil ziyareti, 19 etkileşen hesap.
+
+**Paylaşım:** bu slotta yedek cron paylaşmamıştı. #111 `quiz-qgd-bg5-nxd5` dispatch ile paylaşıldı →
+https://www.instagram.com/reel/DhgmC8BvDkG/
+
+**Teşhis:** merkez alımı #110 (Nxe5) 7 saatte %46 ve 106 erişimde; kenar videolarından farkı yok. "Merkez alımı" hipotezi
+zayıfladı: #106'nın 290 erişimi büyük olasılıkla tek seferlik bir dağıtım artışıydı, soru tipinden değil. Kısa formatta
+izlenme oranı ~%41–46 bandında sabit; erişim 105–145.
+
+**Değişiklik:** yok. #110 < 150 izlenme ve merkez testi henüz #111–#112 ile sürüyor.
+
+**Sonraki hipotez:** #111 ve #112 de ~%45'te kalırsa soru tipi bir kaldıraç değil. Sıradaki aday, kanca kartının ilk
+saniyesi: izleyicinin yarısı ~7. saniyede, soru hamlesinden hemen sonra çıkıyor. Kanca → soru arasını daha da kısaltmak ya
+da geri sayımı hemen soru hamlesiyle başlatmak denenebilir. Kuyruk: #112–#114 (~1,5 gün).
+
+---
+
 ## 2026-12-28 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
