@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-28 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #109** (27.12 22:16, Giuoco Bxf7+, ~17 saat) | kenar fedası | 159 | 125 | 1 | 0 | 0 | 6,9 sn | %41 |
+| Brilliant or Blunder #108 (27.12 15:39, Two Knights Nxh7) | kenar | 176 | 137 | 0 | 1 | 2 | 7,0 sn | %45 |
+| Brilliant or Blunder #107 (26.12 21:50, Italian Bxh6) | kenar fedası | 178 | 145 | 1 | 0 | 0 | 7,1 sn | %44 |
+| Brilliant or Blunder #106 (26.12 15:38, Evans Nxe5) | merkez alımı | 401 | 291 | 2 | 2 | 0 | 9,2 sn | %59 |
+
+41 takipçi (±0). 7 günde 6 profil ziyareti, 18 etkileşen hesap.
+
+**Paylaşım:** #110 `quiz-giuoco-c3-nxe5` (merkez alımı) → https://www.instagram.com/reel/Dhf13Y3RkGC/
+
+**Teşhis:** #109 (Bxf7+) %41 ile yine kenar bandında. Kısa formatta kenar soruları %34–45 (4 video), tek merkez sorusu
+%59. Hipotez güçleniyor ama merkez tarafında hâlâ tek veri var (#106); #110–#114 hepsi merkez alımı, testin kendisi.
+
+**Değişiklik:** yok. Merkez alımı testi kuyruğun kendisiyle sürüyor; ikinci bir değişken eklemiyorum.
+
+**Kuyruk:** 2 yeni beyaz taraf merkez alımı quizi eklendi (Stockfish: blunder; validate 137 ders, 0 hata; ses ve kapaklar
+kontrol edildi):
+- #113 `quiz-scotch-nc6-qxd4`: Scotch 3...exd4 4.Qxd4?? Nxd4, kanca "Would *you* take d4?"
+- #114 `quiz-french-nc3-nxd5`: French 3...Nf6 4.Nxd5?? exd5, kanca "Would *you* grab d5?"
+
+**Sonraki hipotez:** #110–#112'nin ortalaması ≥ %55 olursa "soru hamlesi merkezde bedava görünen bir alım" kuralı
+CLAUDE.md'ye yazılır. Kuyrukta #111–#114 var (~2 gün).
+
+---
+
 ## 2026-12-27 22:36 UTC — planlı inceleme
 
 | Video | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |

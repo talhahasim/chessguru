@@ -3487,6 +3487,50 @@
     "file": "voice/quiz-kingsgambit-g5-nxg5/cta-2b8b6c8b.mp3",
     "seconds": 3.524
    }
+  },
+  "quiz-scotch-nc6-qxd4": {
+   "hook": {
+    "text": "Would you take d4? Brilliant or blunder?",
+    "file": "voice/quiz-scotch-nc6-qxd4/hook-d6d3b4b7.mp3",
+    "seconds": 2.353
+   },
+   "step-0": {
+    "text": "The Scotch game. Black takes on d4.",
+    "file": "voice/quiz-scotch-nc6-qxd4/step-0-11d92d3a.mp3",
+    "seconds": 2.344
+   },
+   "step-1": {
+    "text": "Queen takes d4. Brilliant... Or blunder?",
+    "file": "voice/quiz-scotch-nc6-qxd4/step-1-f32605cd.mp3",
+    "seconds": 2.621
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-scotch-nc6-qxd4/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-french-nc3-nxd5": {
+   "hook": {
+    "text": "Would you grab d5? Brilliant or blunder?",
+    "file": "voice/quiz-french-nc3-nxd5/hook-608f100f.mp3",
+    "seconds": 2.44
+   },
+   "step-0": {
+    "text": "The French defense.",
+    "file": "voice/quiz-french-nc3-nxd5/step-0-67237985.mp3",
+    "seconds": 1
+   },
+   "step-1": {
+    "text": "Knight takes d5. Brilliant... Or blunder?",
+    "file": "voice/quiz-french-nc3-nxd5/step-1-59ee8300.mp3",
+    "seconds": 2.697
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-french-nc3-nxd5/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
   }
  }
 }
