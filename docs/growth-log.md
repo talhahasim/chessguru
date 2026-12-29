@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-29 22:36 UTC — planlı inceleme
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #113** (29.12 22:28, Scotch Qxd4, ~8 dk) | 14,3 sn | 0 | 0 | 0 | 0 | – | (erken) |
+| **Brilliant or Blunder #112** (29.12 15:39, King's Gambit Nxg5, **hızlı kurulum**, ~7 saat) | 14,4 sn | **212** | **167** | 2 | 1 | 8,1 sn | **%56** |
+| Brilliant or Blunder #111 (28.12 22:39, QGD Nxd5) | 15,0 sn | 162 | 126 | 1 | 0 | 7,5 sn | %50 |
+| Brilliant or Blunder #110 (28.12 15:38, Giuoco Nxe5) | 15,0 sn | 150 | 108 | 1 | 0 | 6,9 sn | %46 |
+
+41 takipçi (±0). 7 günde 5 profil ziyareti, 25 etkileşen hesap (22 → 25).
+
+**Paylaşım:** #113 `quiz-scotch-nc6-qxd4` 22:28'de yedek cron ile paylaşıldı → https://www.instagram.com/reel/DhjJoc3A_V7/ .
+22:35 dispatch "0,1 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** hızlı kurulumun ilk videosu #112, 7 saatte 212 izlenme ve 167 erişim aldı (#106'dan sonra en iyi). Ortalama
+izlenme 8,1 sn (önceki ~7), oran %56, hedef %52'nin üstünde. Soru hamlesi 6,5. saniyede gelince izleyici biraz daha uzun
+kalıyor. Tek veri; #113 ikinci test videosu.
+
+**Değişiklik:** yok. Hızlı kurulum yalnız 1 videoda test edildi; #113 8 dakikalık.
+
+**Sonraki hipotez:** #113 de ≥ %52 olursa hızlı kurulum kalıcı. Sonraki tek değişken adayı: kanca süresi (`T.hook`
+96 kare ve kanca sesi ~2,5–3 sn). Kanca kapağı ilk karede zaten görünüyor; kanca sesi bitince hemen hamlelere geçmek soruyu
+~0,5 sn daha erkene çekebilir. Kuyruk: #114–#116 (~1,5 gün).
+
+---
+
 ## 2026-12-29 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
