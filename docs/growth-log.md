@@ -10,6 +10,38 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-29 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #111** (28.12 22:39, QGD Nxd5, ~17 saat) | merkez alımı | 159 | 125 | 1 | 0 | 0 | 7,4 sn | **%50** |
+| Brilliant or Blunder #110 (28.12 15:38, Giuoco Nxe5) | merkez alımı | 150 | 108 | 1 | 0 | 0 | 6,9 sn | %47 |
+| Brilliant or Blunder #109 (27.12 22:16, Giuoco Bxf7+) | kenar fedası | 159 | 125 | 1 | 0 | 0 | 6,9 sn | %41 |
+| Brilliant or Blunder #108 (27.12 15:39, Two Knights Nxh7) | kenar | 177 | 137 | 0 | 1 | 2 | 7,0 sn | %45 |
+
+41 takipçi (±0). 7 günde 5 profil ziyareti, 22 etkileşen hesap.
+
+**Paylaşım:** #112 `quiz-kingsgambit-g5-nxg5` (yeni hızlı kurulumla ilk video) → https://www.instagram.com/reel/DhiayfdB5dL/
+
+**Teşhis:** merkez alımları (#110 %47, #111 %50) kenar sorularından (%41–45) birkaç puan iyi ama erişim aynı (108–125).
+Merkez alımı varsayılan seçim olarak kalıyor (kural yazmak için fark küçük). Ortalama izlenme süresi hep ~7 sn; soru
+hamlesi tam bu civarda (6,5–8 sn) geliyor. İzleyici soruyu görmeden çıkıyor olabilir.
+
+**Değişiklik (tek değişken: soru hamlesinin geliş zamanı, #112'den itibaren):** quiz kurulum hamleleri daha hızlı kayıyor
+(`T.quizFastMove` 6 kare, `T.quizFastGap` 1 kare; eskiden 8 ve 2). Pozisyon zaten kancada gösterildiği için hamleleri tek
+tek takip etmek gerekmiyor. Soru hamlesi artık 5,9–6,6. saniyede (önceden 6,5–8). Videolar 13,7–14,4 sn. Typecheck ve
+validate temiz; #112'nin kapak ve ara kareleri kontrol edildi. CLAUDE.md'ye not düşüldü.
+
+**Kuyruk:** 2 yeni beyaz taraf merkez alımı quizi eklendi (Stockfish: blunder; validate 139 ders, 0 hata; ses ve kapaklar
+kontrol edildi):
+- #115 `quiz-qga-e6-bxe6`: QGA 4...e6 5.Bxe6?? fxe6, kanca "Would *you* take e6?"
+- #116 `quiz-vienna-gambit-nxd5`: Vienna Gambit 4...Nxe4 5.Nxd5?? Qxd5, kanca "Would *you* take d5?"
+
+**Hipotez:** soru 1 saniye erken gelirse aynı ~7 sn izlenmede soruyu görüp karar veren izleyici artar. Hedef: #112–#113'te
+izlenme oranı > %52. Kuyrukta #113–#116 var (~2 gün).
+
+---
+
 ## 2026-12-28 22:36 UTC — planlı inceleme + paylaşım
 
 | Video | Soru tipi | İzlenme | Erişim | Beğeni | Yorum | Kaydetme | Ort. izlenme | İzlenme oranı |
