@@ -12,6 +12,8 @@ export const T = {
   quizFastAfter: 5, // quizzes: setups of 6+ moves already play fast (shorter video, Dec 25 test)
   fastMove: 8,
   fastGap: 2,
+  quizFastMove: 6, // quiz setups slide even faster (the hook already showed the position), Dec 29 test
+  quizFastGap: 1,
   afterMove: 4, // delay before arrows / badge appear
   outro: 165,
   voiceLead: 3, // frames between a segment starting and its voice starting
@@ -80,8 +82,9 @@ export const buildTimeline = (lesson: Lesson): Timeline => {
     // Long setup steps (a whole opening in one go) play faster, so the key moment still lands by ~12 s
     // (the long-setup traps Stafford/Kieninger were watched far less: 35-40% vs 48-57%).
     const fast = (step.moves?.length ?? 0) > (lesson.kind === "quiz" ? T.quizFastAfter : T.fastAfter);
-    const moveFrames = fast ? T.fastMove : T.move;
-    const gap = fast ? T.fastGap : T.quickGap;
+    const quiz = lesson.kind === "quiz";
+    const moveFrames = fast ? (quiz ? T.quizFastMove : T.fastMove) : T.move;
+    const gap = fast ? (quiz ? T.quizFastGap : T.fastGap) : T.quickGap;
     (step.moves ?? []).forEach((_, i, arr) => {
       const played = line.moves[ply++];
       const ev = { ...played, start: t, end: t + moveFrames };
