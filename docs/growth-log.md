@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-30 22:36 UTC — planlı inceleme
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #115** (30.12 22:33, QGA Bxe6, **kısa kanca**, ~3 dk) | 13,4 sn | 0 | 0 | 0 | 0 | – | (erken) |
+| **Brilliant or Blunder #114** (30.12 15:38, French Nxd5, hızlı kurulum, ~7 saat) | 13,7 sn | 154 | 115 | 2 | 0 | 8,3 sn | **%61** |
+| Brilliant or Blunder #113 (29.12 22:28, Scotch Qxd4, hızlı kurulum) | 14,3 sn | 264 | 192 | 1 | 2 | 9,4 sn | %66 |
+| Brilliant or Blunder #112 (29.12 15:39, King's Gambit Nxg5, hızlı kurulum) | 14,4 sn | 217 | 171 | 2 | 1 | 8,0 sn | %56 |
+
+40 takipçi (−1). 7 günde 5 profil ziyareti, 28 etkileşen hesap (25 → 28).
+
+**Paylaşım:** #115 `quiz-qga-e6-bxe6` (kısa kancanın ilk videosu) 22:33'te yedek cron ile paylaşıldı →
+https://www.instagram.com/reel/Dhlu_1WTMJs/ . 22:35 dispatch "0,1 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** hızlı kurulumun 3. videosu #114 de 7 saatte %61 (ortalama 8,3 sn). Hızlı kurulumlu üç videonun ortalaması
+~%61, öncesi %41–50: net iyileşme. Erişim 115–192; #113 dışında hâlâ ~120–170 bandında. Takipçi 41 → 40 (−1), büyüme yok.
+
+**Değişiklik:** yok. Kısa kanca testi #115 ile yeni başladı.
+
+**Sonraki hipotez:** #115–#116 ≥ %60 kalırsa kısa kanca kalıcı. İzlenme oranı artık iyi; zayıf kaldıraç **takipçi
+dönüşümü** (7 günde 5 profil ziyareti). Bir sonraki aday: quiz kapanışındaki "Want an AI chess coach? Tap my profile"
+yerine takip sebebi veren bir çağrı (ör. "Follow for a new quiz every day!"). PROFILE_CTA kullanıcının isteğiyle eklendi;
+değiştirmeden önce kullanıcıya sorulmalı. Kuyruk: #116–#118 (~1,5 gün).
+
+---
+
 ## 2026-12-30 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
