@@ -3575,6 +3575,50 @@
     "file": "voice/quiz-vienna-gambit-nxd5/cta-2b8b6c8b.mp3",
     "seconds": 3.524
    }
+  },
+  "quiz-scotch-bxc6-qxd7": {
+   "hook": {
+    "text": "Would you take d7? Brilliant or blunder?",
+    "file": "voice/quiz-scotch-bxc6-qxd7/hook-55c701e9.mp3",
+    "seconds": 2.44
+   },
+   "step-0": {
+    "text": "We traded knights in the Scotch.",
+    "file": "voice/quiz-scotch-bxc6-qxd7/step-0-77d67534.mp3",
+    "seconds": 1.446
+   },
+   "step-1": {
+    "text": "Queen takes d7, check! Brilliant... Or blunder?",
+    "file": "voice/quiz-scotch-bxc6-qxd7/step-1-5ef50dff.mp3",
+    "seconds": 2.983
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-scotch-bxc6-qxd7/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-alapin-nc6-qxd4": {
+   "hook": {
+    "text": "Would you grab d4? Brilliant or blunder?",
+    "file": "voice/quiz-alapin-nc6-qxd4/hook-2059472a.mp3",
+    "seconds": 2.44
+   },
+   "step-0": {
+    "text": "The Sicilian. Black took on d4.",
+    "file": "voice/quiz-alapin-nc6-qxd4/step-0-29d8244d.mp3",
+    "seconds": 2.152
+   },
+   "step-1": {
+    "text": "Queen takes d4. Brilliant... Or blunder?",
+    "file": "voice/quiz-alapin-nc6-qxd4/step-1-f32605cd.mp3",
+    "seconds": 2.621
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-alapin-nc6-qxd4/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
   }
  }
 }

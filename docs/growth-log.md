@@ -34,7 +34,14 @@ değişmedi. Kanca ~0,5 sn kısaldı; soru hamlesi 5,4–6,1. saniyede, videolar
 #114'ün 0., 76. ve 86. kareleri (kanca → hamle geçişi) kontrol edildi, geçiş yumuşak. CLAUDE.md'ye not düşüldü.
 
 **Hipotez:** soru ~0,5 sn daha erken gelince ortalama izlenme aynı kalsa bile oran > %60'a çıkar. #115–#116 ile
-değerlendirilecek. Kuyruk: #115–#116 (~1 gün), yeni quiz eklenecek.
+değerlendirilecek.
+
+**Kuyruk:** 2 yeni beyaz taraf merkez alımı quizi eklendi (Stockfish: blunder; validate 141 ders, 0 hata; ses ve kapaklar
+kontrol edildi):
+- #117 `quiz-scotch-bxc6-qxd7`: Scotch 5...bxc6 6.Qxd7+?? Bxd7, kanca "Would *you* take d7?"
+- #118 `quiz-alapin-nc6-qxd4`: Alapin 5...Nc6 6.Qxd4?? Nxd4 (en iyi giden #113'ün motifi), kanca "Would *you* grab d4?"
+
+Kuyrukta #115–#118 var (~2 gün).
 
 ---
 
