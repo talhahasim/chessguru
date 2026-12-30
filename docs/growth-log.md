@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-30 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #113** (29.12 22:28, Scotch Qxd4, hızlı kurulum, ~17 saat) | 14,3 sn | **256** | **189** | 1 | 1 | **9,3 sn** | **%65** |
+| Brilliant or Blunder #112 (29.12 15:39, King's Gambit Nxg5, hızlı kurulum) | 14,4 sn | 217 | 171 | 2 | 1 | 8,0 sn | %56 |
+| Brilliant or Blunder #111 (28.12 22:39, QGD Nxd5) | 15,0 sn | 162 | 126 | 1 | 0 | 7,5 sn | %50 |
+| Brilliant or Blunder #110 (28.12 15:38, Giuoco Nxe5) | 15,0 sn | 150 | 108 | 1 | 0 | 6,9 sn | %46 |
+
+41 takipçi (±0). 7 günde 5 profil ziyareti, 25 etkileşen hesap.
+
+**Paylaşım:** #114 `quiz-french-nc3-nxd5` → https://www.instagram.com/reel/Dhk_hrXgI-2/ (dispatch değişiklikten önce
+tetiklendi; #114 hızlı kurulumla ama eski kanca süresiyle çıktı, hızlı kurulumun 3. verisi olacak).
+
+**Teşhis:** hızlı kurulum iki videoda da hedefin üstünde: #112 %56 / 171 erişim, #113 **%65 / 189 erişim** (ortalama
+izlenme 9,3 sn, son 3 haftanın en iyisi). Soru hamlesini öne çekmek hem izlenme süresini hem erişimi artırıyor.
+**Hızlı kurulum kalıcı.**
+
+**Değişiklik (tek değişken: kanca süresi, #115'ten itibaren):** quiz kancası artık 96 karelik alt sınırı beklemiyor;
+kanca sesi bitince 6 kare sonra hamlelere geçiliyor (`T.quizHook` 72 kare alt sınır, `T.quizHookTail` 6). İlk kare (kapak)
+değişmedi. Kanca ~0,5 sn kısaldı; soru hamlesi 5,4–6,1. saniyede, videolar 13,2–13,9 sn. Typecheck ve validate temiz;
+#114'ün 0., 76. ve 86. kareleri (kanca → hamle geçişi) kontrol edildi, geçiş yumuşak. CLAUDE.md'ye not düşüldü.
+
+**Hipotez:** soru ~0,5 sn daha erken gelince ortalama izlenme aynı kalsa bile oran > %60'a çıkar. #115–#116 ile
+değerlendirilecek. Kuyruk: #115–#116 (~1 gün), yeni quiz eklenecek.
+
+---
+
 ## 2026-12-29 22:36 UTC — planlı inceleme
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
