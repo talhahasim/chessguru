@@ -3619,6 +3619,50 @@
     "file": "voice/quiz-alapin-nc6-qxd4/cta-2b8b6c8b.mp3",
     "seconds": 3.524
    }
+  },
+  "quiz-sicilian-nc6-nxe6": {
+   "hook": {
+    "text": "Would you hit e6? Brilliant or blunder?",
+    "file": "voice/quiz-sicilian-nc6-nxe6/hook-3eed42a6.mp3",
+    "seconds": 2.239
+   },
+   "step-0": {
+    "text": "The Sicilian. Our knight sits on d4.",
+    "file": "voice/quiz-sicilian-nc6-nxe6/step-0-3306eb0c.mp3",
+    "seconds": 2.323
+   },
+   "step-1": {
+    "text": "Knight takes e6. Brilliant... Or blunder?",
+    "file": "voice/quiz-sicilian-nc6-nxe6/step-1-dd69c9f2.mp3",
+    "seconds": 2.625
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-sicilian-nc6-nxe6/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
+  },
+  "quiz-london-nf6-bxc7": {
+   "hook": {
+    "text": "Would you grab c7? Brilliant or blunder?",
+    "file": "voice/quiz-london-nf6-bxc7/hook-c1740f0e.mp3",
+    "seconds": 2.49
+   },
+   "step-0": {
+    "text": "The London system.",
+    "file": "voice/quiz-london-nf6-bxc7/step-0-9e29ed44.mp3",
+    "seconds": 1.024
+   },
+   "step-1": {
+    "text": "Bishop takes c7. Brilliant... Or blunder?",
+    "file": "voice/quiz-london-nf6-bxc7/step-1-620a773b.mp3",
+    "seconds": 2.624
+   },
+   "cta": {
+    "text": "Comment your answer! Want an AI chess coach? Tap my profile.",
+    "file": "voice/quiz-london-nf6-bxc7/cta-2b8b6c8b.mp3",
+    "seconds": 3.524
+   }
   }
  }
 }

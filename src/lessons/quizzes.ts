@@ -1882,6 +1882,38 @@ export const quizAlapinQxd4: Lesson = {
   takeaways: [],
 };
 
+export const quizSicilianNxe6: Lesson = {
+  id: "quiz-sicilian-nc6-nxe6",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #119",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* hit e6?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "c5", "Nf3", "e6", "d4", "cxd4", "Nxd4", "Nc6"], say: "The *Sicilian*. Our knight sits on d4." },
+    { moves: ["Nxe6"], say: "Knight takes e6. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizLondonBxc7: Lesson = {
+  id: "quiz-london-nf6-bxc7",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #120",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* grab c7?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["d4", "d5", "Bf4", "Nf6"], say: "The *London* system." },
+    { moves: ["Bxc7"], say: "Bishop takes c7. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -2000,4 +2032,6 @@ export const QUIZZES: Lesson[] = [
   quizViennaNxd5,
   quizScotchQxd7,
   quizAlapinQxd4,
+  quizSicilianNxe6,
+  quizLondonBxc7,
 ];

@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-31 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #115** (30.12 22:33, QGA Bxe6, **kısa kanca**, ~17 saat) | 13,4 sn | 175 | 141 | 0 | 0 | 7,4 sn | %55 |
+| Brilliant or Blunder #114 (30.12 15:38, French Nxd5, hızlı kurulum) | 13,7 sn | 156 | 117 | 2 | 0 | 8,2 sn | %60 |
+| Brilliant or Blunder #113 (29.12 22:28, Scotch Qxd4, hızlı kurulum) | 14,3 sn | 266 | 194 | 1 | 2 | 9,3 sn | %65 |
+| Brilliant or Blunder #112 (29.12 15:39, King's Gambit Nxg5, hızlı kurulum) | 14,4 sn | 218 | 172 | 2 | 1 | 8,0 sn | %56 |
+
+40 takipçi (±0). 7 günde 4 profil ziyareti, 27 etkileşen hesap.
+
+**Paylaşım:** #116 `quiz-vienna-gambit-nxd5` (kısa kancanın ikinci videosu) → https://www.instagram.com/reel/DhnkSCjTpPl/
+
+**Teşhis:** kısa kancanın ilk videosu #115 %55 ve 141 erişim aldı; hızlı kurulumlu videoların bandında (%56–65), ortalama
+izlenme biraz düşük (7,4 sn). Tek veri, karar için erken.
+
+**Değişiklik:** yok. Kısa kanca yalnız 1 videoda test edildi. Kapanış çağrısını takip odaklı yapma önerisi kullanıcının
+onayını bekliyor (PROFILE_CTA kullanıcının isteğiydi).
+
+**Kuyruk:** 2 yeni beyaz taraf quiz eklendi (Stockfish: blunder; validate 143 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #119 `quiz-sicilian-nc6-nxe6`: Sicilian 4...Nc6 5.Nxe6?? dxe6, kanca "Would *you* hit e6?"
+- #120 `quiz-london-nf6-bxc7`: London 2...Nf6 3.Bxc7?? Qxc7, kanca "Would *you* grab c7?"
+
+**Sonraki hipotez:** #116 de < %55 olursa kısa kanca geri alınır (96 karelik alt sınır geri gelir). Kuyrukta #117–#120 var
+(~2 gün).
+
+---
+
 ## 2026-12-30 22:36 UTC — planlı inceleme
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
