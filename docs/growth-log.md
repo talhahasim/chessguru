@@ -10,6 +10,34 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2026-12-31 22:36 UTC — planlı inceleme
+
+| Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #117** (31.12 22:20, Scotch Qxd7+, kısa kanca, ~15 dk) | – | 0 | 0 | 0 | 0 | – | (erken) |
+| **Brilliant or Blunder #116** (31.12 15:38, Vienna Gambit Nxd5, kısa kanca, ~7 saat) | 13,9 sn | 147 | 110 | 1 | 0 | 7,4 sn | %53 |
+| Brilliant or Blunder #115 (30.12 22:33, QGA Bxe6, kısa kanca) | 13,4 sn | 176 | 142 | 0 | 0 | 7,3 sn | %54 |
+| Brilliant or Blunder #114 (30.12 15:38, French Nxd5, hızlı kurulum, eski kanca) | 13,7 sn | 156 | 117 | 2 | 0 | 8,2 sn | %60 |
+| Brilliant or Blunder #113 (29.12 22:28, Scotch Qxd4, hızlı kurulum, eski kanca) | 14,3 sn | 266 | 195 | 1 | 2 | 9,3 sn | %65 |
+
+40 takipçi (±0). 7 günde 4 profil ziyareti, 28 etkileşen hesap.
+
+**Paylaşım:** #117 `quiz-scotch-bxc6-qxd7` 22:20'de yedek cron ile paylaşıldı → https://www.instagram.com/reel/DhoSPmfNzcd/ .
+22:35 dispatch "0,3 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** kısa kancalı iki video (#115 %54, #116 %53) ortalama izlenmede 7,3–7,4 sn. Eski kancalı hızlı kurulum
+videoları (#112–#114) 8,0–9,3 sn ve %56–65 aldı. Kısa kanca izlenme süresini düşürüyor gibi: kanca sesi bitince araya
+nefes payı kalmadan geçmek izleyiciyi kaybettiriyor olabilir. Önceden konan kurala göre (#116 < %55) **kısa kanca geri
+alınacak**.
+
+**Değişiklik:** bu turda yok. En yeni video (#117) 15 dakikalık ve #116 henüz 147 izlenmede (koşul: ≥ 6 saat ve ≥ 150).
+Geri alma, bir sonraki incelemede (01.01 15:35) #116 ≥ 150 izlenmeye ulaşınca, #118 paylaşılmadan önce yapılacak.
+
+**Sonraki hipotez:** eski kanca süresine dönüldüğünde (#118'den itibaren) izlenme yine %56+ bandına çıkar. Kuyruk:
+#118–#120 (~1,5 gün).
+
+---
+
 ## 2026-12-31 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
