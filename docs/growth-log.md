@@ -10,6 +10,32 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2027-01-01 22:36 UTC — planlı inceleme
+
+| Video | Ayar | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #119** (01.01 22:30, Sicilian Nxe6, ~6 dk) | takip çağrısı | 0 | 0 | 0 | 0 | – | (erken) |
+| **Brilliant or Blunder #118** (01.01 15:38, Alapin Qxd4, ~7 saat) | takip çağrısı, eski kanca | 128 | 108 | 1 | 0 | **5,6 sn** | %41 |
+| Brilliant or Blunder #117 (31.12 22:20, Scotch Qxd7+) | kısa kanca | 139 | 124 | 0 | 0 | 6,3 sn | ~%45 |
+| Brilliant or Blunder #116 (31.12 15:38, Vienna Gambit Nxd5) | kısa kanca | 147 | 110 | 1 | 0 | 7,4 sn | %53 |
+
+41 takipçi (**+1**). 7 günde 4 profil ziyareti, 27 etkileşen hesap.
+
+**Paylaşım:** #119 `quiz-sicilian-nc6-nxe6` 22:30'da yedek cron ile paylaşıldı → https://www.instagram.com/reel/Dhq4M6eg7n3/ .
+22:35 dispatch "0,1 saat önce" diyerek atladı (beklenen davranış).
+
+**Teşhis:** #118 7 saatte 5,6 sn ortalama izlenme ve %41 ile zayıf başladı. Eski kanca süresine dönülmesine rağmen
+hızlı kurulum bandına (%56–65) dönmedi. Olası nedenler: (a) yılbaşı günü, platform geneli düşük etkileşim; (b) Alapin
+pozisyonu #113 (Scotch Qxd4) ile aynı motif, tekrar etkisi; (c) takip çağrısı. Takip çağrısı kapanışta olduğu için
+~5,6 sn'lik ortalama izlenmeyi (kapanıştan önce) açıklayamaz; düşüş soru öncesinde oluyor. Takipçi +1 (40 → 41).
+
+**Değişiklik:** yok. Takip çağrısı testi #118–#121 boyunca sürecek (en az 4 video, kullanıcı kararı).
+
+**Sonraki hipotez:** #119–#120'de izlenme %56+ bandına dönerse #118'in düşüşü yılbaşı ve motif tekrarından. Dönmezse
+hızlı kurulum etkisi zayıflamış olabilir; o zaman kanca metinleri ("Would *you* …") yenilenmeli. Kuyruk: #120–#122 (~1,5 gün).
+
+---
+
 ## 2027-01-01 15:36 UTC — planlı inceleme + paylaşım
 
 | Video | Kanca | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
