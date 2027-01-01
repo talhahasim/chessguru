@@ -10,6 +10,35 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2027-01-01 15:36 UTC — planlı inceleme + paylaşım
+
+| Video | Kanca | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Brilliant or Blunder #117** (31.12 22:20, Scotch Qxd7+, ~17 saat) | kısa | 139 | 124 | 0 | 0 | **6,3 sn** | ~%45 |
+| Brilliant or Blunder #116 (31.12 15:38, Vienna Gambit Nxd5) | kısa | 147 | 110 | 1 | 0 | 7,4 sn | %53 |
+| Brilliant or Blunder #115 (30.12 22:33, QGA Bxe6) | kısa | 180 | 144 | 0 | 0 | 7,3 sn | %54 |
+| Brilliant or Blunder #114 (30.12 15:38, French Nxd5) | eski | 156 | 117 | 2 | 0 | 8,2 sn | %60 |
+
+40 takipçi (±0). 7 günde 4 profil ziyareti, 26 etkileşen hesap.
+
+**Paylaşım:** #118 `quiz-alapin-nc6-qxd4`, **takip çağrısının ilk videosu** (eski kanca süresiyle) →
+https://www.instagram.com/reel/DhqJFrqttoV/
+
+**Teşhis:** kısa kancanın 3. videosu #117 6,3 sn ortalama izlenmeyle en zayıfı oldu: geri alma kararı doğrulandı.
+Kısa kancalı 3 video ortalama 7,0 sn, eski kancalı hızlı kurulum videoları 8,0–9,3 sn.
+
+**Değişiklik:** bu turda yok. Bugün (kullanıcı kararıyla) takip çağrısı açıldı ve kısa kanca geri alındı (bkz. bir
+önceki kayıt); #118 bu ikisinin ilk videosu.
+
+**Kuyruk:** 2 yeni beyaz taraf quiz eklendi (Stockfish: blunder; validate 145 ders, 0 hata; ses ve kapaklar kontrol edildi):
+- #121 `quiz-steinitz-nf6-nxe5`: Ruy Steinitz 5...Nf6 6.Nxe5?? dxe5, kanca "Would *you* take e5?"
+- #122 `quiz-scotch-gambit-nxd4`: Scotch Gambit 4...Bc5 5.Nxd4?? Nxd4, kanca "Would *you* take d4?"
+
+**Sonraki hipotez:** takip çağrısıyla takipçi ve profil ziyareti artar; izlenme oranı %56+ bandına döner. #118–#121
+ile değerlendirilecek. Kuyrukta #119–#122 var (~2 gün).
+
+---
+
 ## 2027-01-01 — kullanıcı kararı: takip çağrısı testi + kısa kanca geri alındı
 
 **Kullanıcı kararı:** quiz kapanışındaki "Want an AI chess coach? Tap my profile" çağrısı yerine takip çağrısı denenecek

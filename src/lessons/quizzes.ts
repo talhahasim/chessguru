@@ -1914,6 +1914,38 @@ export const quizLondonBxc7: Lesson = {
   takeaways: [],
 };
 
+export const quizSteinitzNxe5: Lesson = {
+  id: "quiz-steinitz-nf6-nxe5",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #121",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take e5?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "Bb5", "d6", "d4", "Bd7", "Nc3", "Nf6"], say: "A solid *Spanish* game." },
+    { moves: ["Nxe5"], say: "Knight takes e5. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
+export const quizScotchGambitNxd4: Lesson = {
+  id: "quiz-scotch-gambit-nxd4",
+  kind: "quiz",
+  answer: "blunder",
+  band: "0-300",
+  title: "Brilliant or Blunder #122",
+  hero: "w",
+  startFen: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  hook: ["Would *you* take d4?", "*Brilliant* or *blunder*?"],
+  steps: [
+    { moves: ["e4", "e5", "Nf3", "Nc6", "d4", "exd4", "Bc4", "Bc5"], say: "The *Scotch Gambit*." },
+    { moves: ["Nxd4"], say: "Knight takes d4. *Brilliant*... or *blunder*?" },
+  ],
+  takeaways: [],
+};
+
 export const QUIZZES: Lesson[] = [
   quizScholarsNf6,
   quizNoahsArkQxd4,
@@ -2034,4 +2066,6 @@ export const QUIZZES: Lesson[] = [
   quizAlapinQxd4,
   quizSicilianNxe6,
   quizLondonBxc7,
+  quizSteinitzNxe5,
+  quizScotchGambitNxd4,
 ];
