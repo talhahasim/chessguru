@@ -85,7 +85,9 @@ The first frame of every video must be a finished cover that can be used as the 
   UTM link (`SITE_CTA`). The site in the Reel itself (outro + voice + IG caption, `SITE_IN_REELS`) is OFF: the two
   Reels with it (#61, #62) were held at ~200 reach vs ~1150, although #62 was watched 86%. Don't turn it back on
   without a deliberate test; send Instagram viewers to the site via the bio link. Instead, quiz Reels carry a link-free
-  CTA "Want an AI chess coach? Tap my profile" (outro + voice + caption, `PROFILE_CTA`, user's request Dec 7).
+  CTA "Want an AI chess coach? Tap my profile" (outro + voice + caption, `PROFILE_CTA`, user's request Dec 7). Since
+  Jan 1 (#118, user's choice) `PROFILE_CTA` is off and quizzes end with "Follow for a new quiz every day!" (`FOLLOW_CTA`,
+  outro + voice) to test follower growth; the caption's coach line is off with it.
   Once the Meta app can read comments, the planned upgrade is "Comment COACH" → link by DM (`reply-comments.ts`). Quizzes also show a
   "3·2·1 DECIDE NOW!" countdown after the question move (`DecideCountdown`, second hook, never hints at the answer).
 - Per-Reel reposts / follows / profile visits and a per-second retention curve are NOT in the Instagram API;
@@ -108,8 +110,8 @@ The first frame of every video must be a finished cover that can be used as the 
 - No title card after the hook; opening moves play fast (`T.move`, `T.quickGap`); target length 20–30 s.
 - Quizzes are shorter (test from #105, Dec 25): setups of 6+ moves play fast (`T.quizFastAfter`) and the quiz CTA voice
   no longer repeats "Brilliant or blunder?" (~15–16 s instead of ~17.6 s). From #112 (Dec 29) quiz setups slide faster still (`T.quizFastMove`/`quizFastGap`) so the
-  question move lands ~1 s earlier (#112/#113: watch 56–65%). From #115 (Dec 30) the quiz hook ends right after its voice
-  (`T.quizHook`/`quizHookTail`, ~0.5 s shorter). See growth log before changing.
+  question move lands ~1 s earlier (#112/#113: watch 56–65%). A shorter quiz hook (ending right after its voice,
+  #115–#117) cut average watch to ~7.3 s and was reverted. See growth log before changing.
 - The key moment (brilliant move / the mistake / mate) must land by **~12 s**: viewers leave at ~15 s on average.
   Group setup moves into one step with one short line instead of narrating every move.
 - Trap videos also pop a yellow "Send this to a friend who falls for it" sticker (screen only) right after the key

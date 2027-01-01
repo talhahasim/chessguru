@@ -22,7 +22,12 @@ export const SITE_IN_REELS = false;
  * Link-free call to action in quiz Reels: "Want an AI chess coach? Tap my profile" (outro + voice + caption).
  * No URL or site name, so the Reel doesn't send viewers off the app; the profile's bio link does that.
  */
-export const PROFILE_CTA = true;
+export const PROFILE_CTA = false;
+/**
+ * Quiz Reels end with a follow reason instead of the coach ask: "Follow for a new quiz every day!" (outro + voice).
+ * User's choice, Jan 1 (follower growth had stalled at ~40 with 4-5 profile visits a week). Test from #118.
+ */
+export const FOLLOW_CTA = true;
 /** Site link with UTM tags, so visits from each platform show up separately in the site's analytics. */
 export const siteUrl = (source: "instagram" | "youtube", campaign: string) =>
   `https://${SITE}/?utm_source=${source}&utm_medium=social&utm_campaign=${encodeURIComponent(campaign)}`;

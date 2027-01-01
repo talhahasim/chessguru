@@ -10,6 +10,30 @@ Kurallar (inceleme oturumu için):
 
 ---
 
+## 2027-01-01 — kullanıcı kararı: takip çağrısı testi + kısa kanca geri alındı
+
+**Kullanıcı kararı:** quiz kapanışındaki "Want an AI chess coach? Tap my profile" çağrısı yerine takip çağrısı denenecek
+(kullanıcı "Follow CTA dene" dedi). Gerekçe: izlenme oranı %55–65'e çıktı ama takipçi ~40'ta sabit, 7 günde 4–5 profil
+ziyareti.
+
+**Değişiklikler (#118'den itibaren):**
+1. `PROFILE_CTA = false`, yeni `FOLLOW_CTA = true` (`src/brand.ts`). Quiz kapanış sesi: "Comment your answer! Follow for a
+   new quiz every day!" (eskisi "... Want an AI chess coach? Tap my profile."). Ekranda FOLLOW düğmesinin yanında
+   "A new quiz / every day 👉". Açıklamadaki "🤖 Want an AI chess coach? Tap @checksmatedaily" satırı da kalktı
+   (açıklamada zaten "Follow @checksmatedaily for a new chess puzzle and trap every day!" var). chessenpai.com'a
+   yönlendirme artık yalnız bio linkinden ve YouTube açıklamalarından.
+2. Kısa kanca geri alındı (31.12 22:36 kaydındaki karar): #115–#117 ortalama izlenme 7,3–7,4 sn, eski kancalı #112–#114
+   8,0–9,3 sn. Quiz kancası yine 96 karelik alt sınırla. Böylece takip çağrısı, bilinen iyi ayara (hızlı kurulum + eski
+   kanca) karşı ölçülüyor.
+
+Ses yeniden üretildi, typecheck ve validate temiz (143 ders, 0 hata). #118'in kapağı ve kapanış karesi kontrol edildi.
+Video 13,8 sn. CLAUDE.md güncellendi.
+
+**Ölçüm:** takipçi sayısı (40'tan), 7 günlük profil ziyareti (4) ve izlenme oranı (%56+ korunmalı). En az 4 video
+(#118–#121) beklenecek; takipçi sayısı küçük olduğu için tek videoya göre karar verilmeyecek.
+
+---
+
 ## 2026-12-31 22:36 UTC — planlı inceleme
 
 | Video | Gerçek süre | İzlenme | Erişim | Beğeni | Yorum | Ort. izlenme | İzlenme oranı |

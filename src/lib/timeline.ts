@@ -6,8 +6,6 @@ export const FPS = 30;
 
 export const T = {
   hook: 96,
-  quizHook: 72, // quizzes: the hook ends right after its voice (cover is already on frame 0), test from #115
-  quizHookTail: 6,
   move: 11, // frames a piece takes to slide
   quickGap: 4, // pause between quickly played moves in one step
   fastAfter: 8, // steps with more moves than this are a setup and play faster:
@@ -70,11 +68,9 @@ export const buildTimeline = (lesson: Lesson): Timeline => {
   };
 
   let t = 0;
-  const quizHook = lesson.kind === "quiz";
-  const hookVoiceEnd = say("hook", 2);
-  const hookEnd = quizHook
-    ? Math.max(T.quizHook, hookVoiceEnd - T.voiceTail + T.quizHookTail)
-    : Math.max(T.hook, hookVoiceEnd);
+  // (A shorter quiz hook that ended right after its voice was tested on #115-#117 and reverted: 7.3 s average watch
+  // vs 8.0-9.3 s with this hold.)
+  const hookEnd = Math.max(T.hook, say("hook", 2));
   const hook = { start: t, end: (t = hookEnd) };
   // No title card: the hook goes straight into the moves (viewers dropped off here).
   const intro = { start: t, end: t };
